@@ -1,0 +1,185 @@
+{
+  "id": 149,
+  "slug": "como-pinchar-con-ipad-o-iphone-y-controladora-usb",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Cómo Pinchar con iPad o iPhone Conectado a una Controladora DJ",
+  "metaDescription": "Requisitos de adaptador USB-C Power Delivery, carga simultánea para no quedarte sin batería y apps compatibles (djay Pro y Rekordbox Mobile).",
+  "primaryKeyword": "como pinchar con ipad controladora dj",
+  "secondaryKeywords": [
+    "como pinchar con ipad controladora dj guia",
+    "como pinchar con ipad controladora dj paso a paso",
+    "como pinchar con ipad controladora dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver como pinchar con ipad controladora dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Reloop Buddy",
+    "AlphaTheta DDJ-FLX2"
+  ],
+  "gearSpecBadge": {
+    "category": "Cabina Móvil iOS / iPadOS",
+    "connectivity": "USB-C con Power Delivery (PD) o Lightning Camera Adapter",
+    "softwareOrFormat": "Algoriddim djay Pro, Rekordbox for iOS",
+    "idealVenue": "Viajes, preparación de sets, cócteles y cabinas ultracompactas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1269,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pinchar con un iPad o iPhone y una controladora DJ sin quedarte sin batería a mitad de sesión, conecta la controladora mediante un hub USB-C con Power Delivery (PD) —o el adaptador Lightning a USB 3 con toma de carga en modelos antiguos— y alimenta el conjunto con un cargador de al menos 30 W. En software, Algoriddim djay Pro y Rekordbox Mobile ofrecen integración plug-and-play y acceso a streaming.",
+  "products": [
+    {
+      "name": "Reloop Buddy",
+      "badge": "Diseñada para iOS y djay Pro",
+      "bestFor": "DJs que quieren usar un iPad o iPhone como pantalla principal con ranura integrada",
+      "priceRange": "220 - 250 € / $249 - $279",
+      "keySpecs": [
+        "Ranura física superior pensada para apoyar iPad o iPhone con comodidad",
+        "Puerto USB-A dedicado para dispositivos iOS y puerto USB-B para ordenador",
+        "Controles directos para Neural Mix (Stems) de Algoriddim djay Pro y salidas RCA"
+      ],
+      "pros": [
+        "Sujeta la tablet en ángulo ergonómico sin necesidad de comprar un soporte aparte",
+        "Mapeo nativo inmediato con djay Pro incluyendo efectos en palancas tipo mixer de batalla"
+      ],
+      "cons": [
+        "La ranura no admite iPads de 12,9 pulgadas con funda gruesa en vertical"
+      ],
+      "analysis": "La Reloop Buddy nació específicamente para exprimir Algoriddim djay Pro en iOS y iPadOS. Su punto fuerte frente a mesas genéricas es la ergonomía: apoyas el iPad en la ranura superior, conectas un solo cable y tienes acceso físico a los Neural Mix Stems sin depender de un portátil.",
+      "queryES": "Reloop Buddy controladora DJ",
+      "queryUS": "Reloop Buddy DJ controller"
+    },
+    {
+      "name": "AlphaTheta DDJ-FLX2",
+      "badge": "Ultracompacta USB-C y Bluetooth",
+      "bestFor": "Sesiones en viaje y compatibilidad directa con Rekordbox Mobile y djay",
+      "priceRange": "175 - 195 € / $179 - $199",
+      "keySpecs": [
+        "Conexión USB-C directa o Bluetooth MIDI con iPhone y iPad",
+        "Tarjeta de sonido integrada con salidas Master y auriculares en 3,5 mm",
+        "Compatible con Rekordbox for iOS, djay Pro y Serato DJ Lite en ordenador"
+      ],
+      "pros": [
+        "Cabe en cualquier mochila y pesa solo 1,2 kg",
+        "Funciona directamente por USB-C con iPhone 15/16 y iPads modernos sin adaptadores extra"
+      ],
+      "cons": [
+        "No tiene segundo puerto USB-C dedicado solo para corriente; exige hub PD si quieres cargar el iPad a la vez"
+      ],
+      "analysis": "La AlphaTheta DDJ-FLX2 simplifica el montaje móvil si ya trabajas con bibliotecas de Rekordbox en la nube o Apple Music dentro de djay. Eso sí, al tener un único puerto USB-C, conviene añadir un pequeño adaptador USB-C con Power Delivery para alimentar tanto la mesa como la tablet durante sesiones largas.",
+      "queryES": "AlphaTheta DDJ-FLX2",
+      "queryUS": "AlphaTheta DDJ-FLX2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-hardware-y-alimentacion",
+      "heading": "1. El problema real: energía y adaptadores según tu iPad o iPhone",
+      "level": 2,
+      "paragraphs": [
+        "Conectar una controladora USB directamente al puerto de un iPhone o iPad suele fallar por dos motivos: la tablet no entrega suficiente amperaje para encender los LEDs y la tarjeta de sonido de la mesa, o la batería del dispositivo iOS se agota en menos de dos horas alimentando ambos equipos.",
+        "La solución cambia según el conector de tu dispositivo. En iPad Pro, iPad Air, iPad mini recientes y iPhone 15 en adelante (con puerto USB-C), basta un hub USB-C que incluya al menos un puerto USB-A/USB-C de datos y una entrada USB-C Power Delivery (PD) de 30 W a 65 W. En iPhones o iPads antiguos con puerto Lightning, es obligatorio usar el adaptador oficial de Apple Lightning a USB 3 Camera Adapter, que incorpora un puerto Lightning adicional para enchufar el cargador de pared."
+      ],
+      "bullets": [
+        "Evita adaptadores Lightning genéricos sin entrada de corriente: iOS mostrará el error 'Este accesorio consume demasiada energía'.",
+        "Usa un cargador de pared USB-C de al menos 30 W (o una powerbank PD de 30 W+) para cargar iPad y controladora a la vez.",
+        "Comprueba en las especificaciones de la mesa si cuenta con doble puerto USB-C (como la Pioneer DJ DDJ-FLX4), lo que ahorra comprar hubs externos."
+      ]
+    },
+    {
+      "id": "apps-compatibles-djay-pro-vs-rekordbox",
+      "heading": "2. Qué aplicación elegir: Algoriddim djay Pro frente a Rekordbox Mobile",
+      "level": 2,
+      "paragraphs": [
+        "En iOS y iPadOS existen dos plataformas dominantes para pinchar con controladora física. Algoriddim djay Pro es la referencia en rendimiento táctil, estabilidad de audio a baja latencia y separación de Stems (Neural Mix) gracias a los procesadores Apple Silicon de los iPad M1/M2/M4 o chips A15 en adelante. Además, se integra de forma oficial con Apple Music, TIDAL, SoundCloud Go+ y Beatport.",
+        "Rekordbox for iOS/Android resulta la opción lógica si tu flujo principal pasa por cabinas Pioneer DJ / AlphaTheta. Te permite preparar cues, loops y beatgrids en el sofá desde el iPad y sincronizarlos por Cloud Library Sync con tu ordenador, aunque su soporte de controladoras está más limitado a modelos de Pioneer DJ y AlphaTheta."
+      ]
+    },
+    {
+      "id": "tabla-conexion-dispositivos-ios",
+      "heading": "3. Tabla de conexión recomendada según dispositivo y controladora",
+      "level": 2,
+      "paragraphs": [
+        "Esta matriz resume qué cable o adaptador necesitas para que la señal de audio de la tarjeta de sonido interna funcione sin cortes ni avisos de batería baja."
+      ],
+      "table": {
+        "caption": "Esquema de cableado y carga para cabinas iOS / iPadOS",
+        "headers": [
+          "Dispositivo Apple",
+          "Controladora con 1 puerto USB",
+          "Controladora con 2 puertos (ej. DDJ-FLX4)",
+          "Fuente recomendada"
+        ],
+        "rows": [
+          [
+            "iPad / iPhone USB-C",
+            "Hub USB-C con puerto PD + cable USB a controladora",
+            "Cable USB-C a USB-C directo al puerto de dispositivo + cargador al puerto DC",
+            "Cargador USB-C PD 30W–45W"
+          ],
+          [
+            "iPhone / iPad Lightning",
+            "Apple Lightning a USB 3 Camera Adapter + cargador conectado",
+            "Apple Lightning a USB 3 Camera Adapter + cargador en la mesa",
+            "Cargador Apple 20W–30W"
+          ],
+          [
+            "Conexión Bluetooth (FLX2 / Mix)",
+            "Solo MIDI inalámbrico; audio por salida del iPad o splitter",
+            "No aplica (usa cable para tarjeta de sonido interna)",
+            "Batería interna o powerbank"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-audio-y-preescucha",
+      "heading": "4. Cómo configurar la salida Master y la preescucha por auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente al empezar con iPad es por qué sigue sonando la música por los altavoces de la tablet tras enchufar la mesa. Cuando conectas una controladora con interfaz de audio integrada por USB, iOS enruta automáticamente el sonido hacia la controladora; conecta tus altavoces activos a las salidas Master (RCA o 3,5 mm) de la mesa y tus auriculares a la toma Cue frontal.",
+        "Si utilizas una conexión por Bluetooth MIDI (como en la Hercules DJControl Mix o el modo inalámbrico de la DDJ-FLX2), no estás enviando audio a la controladora: en ese caso debes activar el modo Split Output en los ajustes de djay Pro y usar un cable divisor estéreo a doble mono en la salida del dispositivo o un adaptador USB-C a Jack."
+      ],
+      "callout": {
+        "label": "Evita cortes en directo con el modo Avión",
+        "text": "Si pinchas con música descargada localmente en tu iPhone o iPad, activa el modo Avión y desactiva las notificaciones antes de empezar. Una llamada entrante o una alarma puede interrumpir el flujo CoreAudio de iOS durante varios segundos en plena mezcla."
+      }
+    },
+    {
+      "id": "limitaciones-y-cuando-usar-portatil",
+      "heading": "5. Límites reales del iPad frente a un portátil tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Pinchar con iPad es comodísimo para practicar en casa, viajar ligero, amenizar cócteles o llevar un respaldo de emergencia en la mochila. Sin embargo, para bodas largas o clubs con iluminación DMX sincronizada y grabaciones multipista, un portátil sigue ofreciendo mejor gestión de carpetas enormes, mayor estabilidad térmica bajo el sol y acceso completo a Serato DJ Pro o Rekordbox Performance sin restricciones de suscripción móvil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Spotify en djay Pro para iPad?",
+      "answer": "No. Spotify retiró el soporte para aplicaciones de DJ hace años. Las plataformas compatibles actualmente en djay Pro para iOS incluyen Apple Music (sin posibilidad de grabar ni usar Stems en streaming según restricciones de licencia), TIDAL con complemento DJ, SoundCloud Go+, Beatport y Beatsource."
+    },
+    {
+      "question": "¿Necesito suscripción de pago en djay Pro para usar una controladora?",
+      "answer": "Muchas controladoras oficiales como la Reloop Buddy o la AlphaTheta DDJ-FLX2 desbloquean funciones básicas de mezcla al conectarlas, pero para usar Neural Mix (Stems), efectos avanzados y mapeo MIDI personalizado necesitarás la suscripción mensual o anual de djay Pro."
+    },
+    {
+      "question": "¿Sirve un hub USB-C barato de ordenador para pinchar con iPad?",
+      "answer": "Sí, siempre que sea un hub USB-C con entrada de alimentación Power Delivery (PD) real y soporte de datos USB 2.0/3.0. Evita los adaptadores que solo sirven para cargar o los hubs sin paso de corriente, porque la batería del iPad caerá rápido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

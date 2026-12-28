@@ -1,0 +1,199 @@
+{
+  "id": 160,
+  "slug": "impedancia-ohmios-y-sensibilidad-db-en-auriculares-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitoreo-dj",
+  "title": "Impedancia (Ohmios) y Sensibilidad (dB SPL) en Auriculares DJ Explicadas",
+  "metaDescription": "Por qué unos auriculares de 250 Ω suenan flojos en una controladora USB de 5V y por qué el rango óptimo DJ está entre 32 y 70 Ω.",
+  "primaryKeyword": "impedancia ohmios auriculares dj",
+  "secondaryKeywords": [
+    "impedancia ohmios auriculares dj guia",
+    "impedancia ohmios auriculares dj paso a paso",
+    "impedancia ohmios auriculares dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver impedancia ohmios auriculares dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Sennheiser HD 25",
+    "Audio-Technica ATH-M50x"
+  ],
+  "gearSpecBadge": {
+    "category": "Ingeniería de Monitorización y Auriculares",
+    "connectivity": "Minijack 3,5 mm / Jack 6,35 mm en salidas de 5V USB y mesas AC",
+    "softwareOrFormat": "Rango óptimo DJ: 32–70 ohmios y >100 dB/mW de sensibilidad",
+    "idealVenue": "Controladoras alimentadas por bus USB, cabinas de club ruidosas y estudio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1338,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rango óptimo de impedancia para auriculares DJ está entre 32 y 70 ohmios (Ω), combinado con una sensibilidad mínima de 100 dB/mW (o SPL). Unos auriculares de estudio de 250 Ω necesitan mucho voltaje para sonar fuerte y quedarán muy bajos en una controladora alimentada por puerto USB de 5V, mientras que modelos de 32 a 70 Ω entregan volumen sobrado en cualquier mesa o portátil.",
+  "products": [
+    {
+      "name": "Sennheiser HD 25",
+      "badge": "Equilibrio Perfecto 70 Ω / 120 dB",
+      "bestFor": "DJs que pinchan tanto con controladoras USB portátiles como en mesas de club de alta potencia",
+      "priceRange": "135 - 165 € / $149 - $179",
+      "keySpecs": [
+        "Impedancia nominal de 70 ohmios ideal para salidas DJ de todo tipo",
+        "Sensibilidad extrema de 120 dB SPL máximo para superar monitores de cabina fuertes",
+        "Capacidad de entrada máxima de 200 mW sin distorsión audible",
+        "Peso ultraligero de 140 gramos con cable desmontable y piezas reemplazables"
+      ],
+      "pros": [
+        "Alcanza un volumen altísimo y nítido incluso conectado a una controladora básica USB",
+        "Su resistencia de 70 Ω protege las bobinas frente a picos brutales en mesas de club"
+      ],
+      "cons": [
+        "Diseño supraaural (sobre la oreja) que aprieta tras varias horas si usas gafas"
+      ],
+      "analysis": "El Sennheiser HD 25 es el mejor ejemplo de cómo combinar impedancia y sensibilidad. Sus 70 ohmios son lo bastante bajos como para que una controladora de 5 voltios los mueva sin esfuerzo, pero su enorme sensibilidad de 120 dB hace que al subir la ganancia en una Pioneer DJM o Allen & Heath Xone tengas claridad instantánea sin forzar el amplificador.",
+      "queryES": "Sennheiser HD 25 auriculares DJ",
+      "queryUS": "Sennheiser HD 25 DJ headphones"
+    },
+    {
+      "name": "Audio-Technica ATH-M50x",
+      "badge": "38 Ω Versátil Cabina y Estudio",
+      "bestFor": "Productores y DJs que buscan un auricular cerrado de 38 Ω con gran detalle en graves",
+      "priceRange": "139 - 165 € / $149 - $169",
+      "keySpecs": [
+        "Impedancia baja de 38 ohmios compatible con portátiles, móviles y controladoras",
+        "Sensibilidad de 99 dB/mW con transductores de 45 mm e imanes de neodimio",
+        "Potencia máxima de entrada de 1.600 mW a 1 kHz",
+        "Copas circumaurales giratorias a 90 grados con tres cables intercambiables"
+      ],
+      "pros": [
+        "Funciona con solvencia en interfaces de audio pequeñas y equipos portátiles",
+        "Respuesta equilibrada que sirve tanto para preescucha como para editar sesiones en casa"
+      ],
+      "cons": [
+        "Con 99 dB/mW tiene algo menos de empuje bruto que auriculares DJ específicos de 105–120 dB"
+      ],
+      "analysis": "Con 38 ohmios y 99 dB/mW, los ATH-M50x demuestran que una impedancia baja facilita mover el driver con poco voltaje, aunque la sensibilidad sigue mandando en el volumen final. Son excelentes para casa, streaming y cabinas controladas, pero en un festival muy ruidoso requieren subir más el potenciómetro de Cue que unos HD 25 o HDJ-X7.",
+      "queryES": "Audio Technica ATH M50x auriculares",
+      "queryUS": "Audio Technica ATH M50x headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-impedancia-ohmios",
+      "heading": "1. Qué es la impedancia (Ω) y qué exige al amplificador de tu mesa",
+      "level": 2,
+      "paragraphs": [
+        "La impedancia, medida en ohmios (Ω), representa la oposición que ofrece la bobina del auricular al paso de la corriente eléctrica alterna que envía tu mesa de mezclas o controladora. Cuanto mayor es el número de ohmios, más voltaje necesita el amplificador de auriculares para empujar el diafragma y generar la misma presión sonora.",
+        "En auriculares de estudio de alta impedancia (como unos Beyerdynamic DT 770 Pro de 250 Ω o unos Sennheiser HD 600 de 300 Ω), esa bobina fina ofrece un control de frecuencia muy preciso, pero exige un amplificador alimentado a red eléctrica con oscilación de voltaje alta. En cambio, los auriculares DJ de entre 32 y 70 Ω piden mucha menos tensión para moverse con energía."
+      ],
+      "bullets": [
+        "Baja impedancia (16–38 Ω): pide poco voltaje; ideal para controladoras USB, portátiles y tablets.",
+        "Impedancia media DJ (45–70 Ω): punto dulce para soportar la potencia de mesas profesionales sin saturar.",
+        "Alta impedancia (150–600 Ω): diseñada para amplificadores de estudio dedicados, nunca para cabinas portátiles."
+      ]
+    },
+    {
+      "id": "por-que-importan-los-5v-de-una-controladora-usb",
+      "heading": "2. Por qué unos auriculares de 250 Ω suenan flojos en una controladora USB",
+      "level": 2,
+      "paragraphs": [
+        "Una controladora de iniciación o gama media alimentada exclusivamente por el cable USB del ordenador (como una Pioneer DDJ-FLX4 o una Hercules Inpulse 500) recibe un máximo teórico de 5 voltios y 500 mA a 900 mA de corriente. Con ese presupuesto energético limitado, su amplificador interno de auriculares tiene muy poco margen de voltaje de salida.",
+        "Si enchufas unos auriculares de 250 ohmios a esa controladora, la resistencia eléctrica es tan alta que el amplificador no logra entregar suficiente potencia (mW). El resultado es una preescucha apagada incluso con el potenciómetro de Cue al máximo, obligándote a forzar la mezcla sin oír los bombos con claridad. Con unos auriculares de 32 a 45 ohmios en esa misma controladora, el volumen se multiplica de inmediato."
+      ],
+      "callout": {
+        "label": "No confundas impedancia con calidad de sonido",
+        "text": "Tener 250 ohmios no hace que un auricular suene automáticamente «mejor» en cabina. El rango de 32 a 70 ohmios existe por una razón de ingeniería: garantizar compatibilidad eléctrica con tarjetas de sonido USB de 5V y mesas de club al mismo tiempo."
+      }
+    },
+    {
+      "id": "sensibilidad-db-el-dato-que-de-verdad-marca-el-volumen",
+      "heading": "3. Sensibilidad (dB/mW vs dB/V): el dato que decide el volumen real",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs miran solo los ohmios y olvidan la sensibilidad, que es en realidad el parámetro que indica cuán fuerte suena un auricular con una cantidad mínima de energía. Se expresa habitualmente en decibelios por milivatio (dB/mW) o decibelios por voltio (dB/V).",
+        "Dos auriculares pueden tener exactamente la misma impedancia de 32 ohmios y sonar a volúmenes muy distintos. Un modelo con sensibilidad de 96 dB/mW necesitará el doble de potencia eléctrica para igualar la sensación sonora de otro modelo con 99 dB/mW (+3 dB equivale a duplicar la potencia requerida). Para uso DJ en bares o clubs, busca siempre una sensibilidad igual o superior a 102 dB/mW."
+      ]
+    },
+    {
+      "id": "tabla-impedancia-sensibilidad-y-fuentes",
+      "heading": "4. Tabla práctica: qué combinación funciona según tu equipo DJ",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla relaciona la impedancia y sensibilidad del auricular con el tipo de fuente eléctrica de tu cabina para evitar sorpresas antes de comprar."
+      ],
+      "table": {
+        "caption": "Compatibilidad eléctrica entre auriculares y equipos DJ habituales",
+        "headers": [
+          "Rango de impedancia",
+          "Sensibilidad recomendada",
+          "Controladora USB (5V)",
+          "Mesa de club (Xone / DJM)",
+          "Ejemplo real"
+        ],
+        "rows": [
+          [
+            "32 – 38 Ω",
+            "≥ 100 dB/mW",
+            "Excelente volumen y pegada",
+            "Muy alto (cuidado con pasarse de ganancia)",
+            "Pioneer HDJ-X7 (36 Ω) / ATH-M50x (38 Ω)"
+          ],
+          [
+            "45 – 70 Ω",
+            "≥ 102 dB/mW o dB SPL",
+            "Muy bueno si sensibilidad ≥ 105 dB",
+            "Equilibrio óptimo sin distorsión",
+            "Sennheiser HD 25 (70 Ω, 120 dB)"
+          ],
+          [
+            "80 – 120 Ω",
+            "≥ 100 dB/mW",
+            "Justo en entornos ruidosos",
+            "Correcto en mesas con fuente AC",
+            "Modelos híbridos de estudio/directo"
+          ],
+          [
+            "250 – 300 Ω",
+            "96 – 102 dB/mW",
+            "Insuficiente (muy bajo)",
+            "Aceptable solo al 80–100 % de volumen",
+            "Beyerdynamic DT 770 Pro 250 Ω"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "aislamiento-pasivo-y-potencia-soportada",
+      "heading": "5. El tercer factor invisible: aislamiento pasivo y potencia máxima (mW)",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve tener unos auriculares de 32 Ω y 108 dB/mW si sus almohadillas dejan pasar todo el estruendo del monitor Booth de la cabina. Cuanto mejor sea el aislamiento pasivo cerrado (entre 15 y 22 dB de atenuación física), menos tendrás que subir el volumen de preescucha y menos cansancio auditivo sufrirás al terminar la noche.",
+        "Por último, revisa la potencia máxima admisible en milivatios (mW). Un auricular diseñado para club suele soportar entre 1.500 y 3.500 mW de entrada antes de dañar la bobina. En cabinas profesionales, donde un DJ anterior puede haber dejado el Cue al máximo, esa reserva térmica evita que el altavoz del auricular empiece a vibrar o romperse."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo dañar unos auriculares de 32 ohmios si los conecto a una Pioneer DJM?",
+      "answer": "No se dañan por conectarlos, ya que las mesas profesionales están preparadas para cargas desde 16 o 32 ohmios. El único riesgo es subir el volumen de auriculares demasiado rápido: empieza siempre con la perilla al mínimo y súbela poco a poco para proteger tanto tus oídos como los drivers."
+    },
+    {
+      "question": "¿Por qué los Sennheiser HD 25 suenan tan fuerte teniendo 70 ohmios?",
+      "answer": "Porque compensan esos 70 ohmios con una sensibilidad altísima (120 dB SPL máximo) y un transductor muy eficiente. Además, están pensados para recibir la señal de mesas de mezclas potentes sin distorsionar en frecuencias graves."
+    },
+    {
+      "question": "¿Qué versión de Beyerdynamic DT 770 Pro me conviene si también los uso con mi controladora?",
+      "answer": "Si quieres usar unos DT 770 Pro para editar sesiones y pinchar ocasionalmente en casa con una controladora USB, elige la versión de 32 ohmios o como máximo la de 80 ohmios. Descarta la de 250 ohmios salvo que tengas un amplificador de auriculares dedicado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-dj-cerrados",
+    "sennheiser-hd-25-analisis",
+    "pioneer-hdj-cue1-analisis",
+    "audio-technica-ath-m50x-para-dj-analisis"
+  ]
+}

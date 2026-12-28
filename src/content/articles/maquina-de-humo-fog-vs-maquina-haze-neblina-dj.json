@@ -1,0 +1,229 @@
+{
+  "id": 299,
+  "slug": "maquina-de-humo-fog-vs-maquina-haze-neblina-dj",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Máquina de Humo (Fog) vs Máquina Haze (Neblina) para DJ: Diferencias",
+  "metaDescription": "Comparamos densidad visual, tiempo en suspensión, riesgo con detectores ópticos de incendios y cuándo compensa dar el salto a un hazer.",
+  "primaryKeyword": "maquina de humo vs maquina haze dj",
+  "secondaryKeywords": [
+    "maquina de humo vs maquina haze dj opiniones",
+    "maquina de humo vs maquina haze dj amazon",
+    "maquina de humo vs maquina haze dj precio",
+    "comprar maquina de humo vs maquina haze dj"
+  ],
+  "searchIntentSummary": "Intención comercial directa para maquina de humo vs maquina haze dj con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Chauvet DJ Hurricane 700",
+    "Chauvet DJ Hurricane Haze 1DX"
+  ],
+  "gearSpecBadge": {
+    "category": "Efectos Atmosféricos para Iluminación DJ",
+    "connectivity": "Mando con cable / inalámbrico o control DMX-512 (3 pines) en Haze",
+    "softwareOrFormat": "Líquido base agua estándar (Fog) vs Líquido Haze base agua",
+    "idealVenue": "Bodas, fiestas privadas, salas de conciertos, pistas de baile y directos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "9 min de lectura",
+  "wordCount": 1844,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una máquina Haze (neblina) es muy superior para eventos profesionales y bodas porque genera una bruma fina, uniforme e invisible al ojo que permanece suspendida en el aire durante mucho más tiempo, haciendo brillar los haces de cabezas móviles y láseres sin tapar a los invitados ni molestar en las fotos. La máquina de humo convencional (Fog) solo compensa si tienes un presupuesto muy bajo (< 90 €) o buscas nubes densas puntuales para Halloween o drops agresivos.",
+  "comparisonTable": {
+    "caption": "Diferencias prácticas entre máquina de humo tradicional (Fog) y máquina Haze (Neblina)",
+    "headers": [
+      "Criterio técnico",
+      "Máquina de Humo (Fog)",
+      "Máquina de Neblina (Haze)"
+    ],
+    "rows": [
+      [
+        "Aspecto visual en sala",
+        "Nubes blancas espesas que tapan visibilidad al disparar",
+        "Bruma uniforme y casi transparente que realza haces LED"
+      ],
+      [
+        "Tiempo en suspensión",
+        "Corto (se disipa rápido o queda a ráfagas)",
+        "Largo y homogéneo con emisión continua silenciosa"
+      ],
+      [
+        "Riesgo con detectores de humo",
+        "Alto en disparo directo hacia detectores ópticos",
+        "Menor si se dosifica al mínimo, pero exige verificar siempre"
+      ],
+      [
+        "Impacto en fotografía de bodas",
+        "Suele arruinar fotos con manchas blancas densas",
+        "Favorece la iluminación cinematográfica sin velar rostros"
+      ],
+      [
+        "Precio de entrada fiable",
+        "55 - 120 € (ej. Chauvet Hurricane 700)",
+        "230 - 350 € (ej. Chauvet Hurricane Haze 1DX)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chauvet DJ Hurricane Haze 1DX",
+      "badge": "Ganadora para Iluminación Profesional",
+      "bestFor": "DJs de bodas, eventos y salas que usan cabezas móviles o barras GigBAR y quieren haces definidos sin nubes molestas",
+      "priceRange": "240 - 285 € / $249 - $299",
+      "keySpecs": [
+        "Hazer base agua de flujo continuo con ventilador interno silencioso para dispersión homogénea",
+        "Control DMX-512 de 1 canal + mando temporizador digital con pantalla LCD trasera",
+        "Depósito de 1,5 litros de bajo consumo con indicador LED de nivel bajo y apagado automático",
+        "Tiempo de calentamiento rápido (~2 minutos) y boquilla orientable",
+        "Peso ligero de 3,3 kg ideal para transportar en cabina móvil"
+      ],
+      "pros": [
+        "Crea una atmósfera limpia donde los haces de luz se recortan en el aire sin nublar la pista",
+        "Permite regular el flujo de salida y el intervalo exacto desde su controlador digital o DMX",
+        "Funciona con líquido Haze base agua sin dejar residuos aceitosos en lentes ni suelos"
+      ],
+      "cons": [
+        "Cuesta unas cuatro veces más que una máquina de humo básica de 700 W",
+        "Exige usar líquido específico Haze (no líquido de humo espeso estándar)"
+      ],
+      "analysis": "La Chauvet DJ Hurricane Haze 1DX marca un antes y un después en el aspecto visual de cualquier montaje de iluminación DJ. En lugar de lanzar chorros ruidosos de humo blanco que asustan a los invitados cerca de la cabina, su ventilador mezcla una neblina finísima que se reparte por todo el salón de manera casi imperceptible. Cuando enciendes tus focos Spot o láseres, los rayos cobran volumen tridimensional en el aire mientras las caras de la gente y las fotos del fotógrafo permanecen nítidas.",
+      "queryES": "Chauvet DJ Hurricane Haze 1DX",
+      "queryUS": "Chauvet DJ Hurricane Haze 1DX"
+    },
+    {
+      "name": "Chauvet DJ Hurricane 700",
+      "badge": "Mejor Humo Económico",
+      "bestFor": "Fiestas privadas económicas, Halloween, entradas teatrales o salas pequeñas con presupuesto ajustado",
+      "priceRange": "55 - 75 € / $59 - $69",
+      "keySpecs": [
+        "Calentador de 470–700 W con salida aproximada de 42 m³/min de humo denso",
+        "Depósito integrado de 0,6 litros con ventana indicadora de nivel",
+        "Mando a distancia con cable incluido y tiempo de calentamiento de 2,5 minutos",
+        "Peso muy compacto de 1,8 kg con asa superior de transporte"
+      ],
+      "pros": [
+        "Precio imbatible para empezar a ver haces de luces en fiestas caseras o locales pequeños",
+        "Incluye un bote de líquido de prueba en muchas ofertas de Amazon y calienta en menos de 3 minutos"
+      ],
+      "cons": [
+        "Emite por ráfagas con pausas de recalentamiento y hace bastante ruido al disparar",
+        "No tiene control DMX ni temporizador automático: depende de pulsar el botón manualmente"
+      ],
+      "analysis": "La Chauvet DJ Hurricane 700 es la opción honesta cuando el presupuesto no alcanza para un hazer. Frente a máquinas sin marca que pierden la bomba tras tres fiestas, Chauvet ofrece un termostato fiable y repuestos estándar. Su humo es denso y teatral, ideal para crear impacto puntual en un subidón electrónico o en fiestas temáticas, aunque exige disparar en ráfagas muy cortas de 1 o 2 segundos para no saturar la visibilidad de la sala.",
+      "queryES": "Chauvet DJ Hurricane 700 maquina humo",
+      "queryUS": "Chauvet DJ Hurricane 700 fog machine"
+    },
+    {
+      "name": "BeamZ S1500 DMX",
+      "badge": "Alternativa Humo Potente DMX",
+      "bestFor": "Salas amplias o exteriores donde necesitas mucho volumen de humo con control DMX a bajo precio",
+      "priceRange": "115 - 140 € / $129 - $149",
+      "keySpecs": [
+        "Elemento calefactor de 1500 W con gran caudal de salida para espacios grandes",
+        "Control DMX de 1 canal + mando inalámbrico y con cable incluidos",
+        "Depósito amplio de 2 litros para sesiones largas sin rellenar"
+      ],
+      "pros": [
+        "Mucha potencia de chorro para cubrir carpas o pistas grandes al aire libre",
+        "Incluye DMX y mando inalámbrico por poco más de 100 euros"
+      ],
+      "cons": [
+        "Genera nubes muy espesas poco recomendables para bodas elegantes o salones con alarmas sensibles"
+      ],
+      "analysis": "Si trabajas en exteriores, naves o fiestas juveniles donde el humo denso forma parte del espectáculo y necesitas potencia bruta controlada por DMX sin gastar lo que cuesta un hazer profesional, la BeamZ S1500 ofrece un caudal generoso a precio contenido.",
+      "queryES": "BeamZ S1500 DMX maquina humo",
+      "queryUS": "BeamZ S1500 fog machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-fog-vs-haze",
+      "heading": "Diferencia física entre humo denso (Fog) y neblina fina (Haze)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas máquinas vaporizan un líquido compuesto por agua destilada y glicoles seguros para uso escénico, la forma en que expulsan y dispersan esas microgotas es completamente opuesta. Una máquina de humo (Fog) proyecta una nube concentrada y caliente a presión por una boquilla estrecha; esa nube tarda segundos o minutos en expandirse, dejando zonas de la pista completamente blancas y otras vacías.",
+        "Una máquina Haze (neblina) combina una vaporización mucho más fina (o atomización neumática en modelos de aceite) con un ventilador interno constante que diluye la partícula antes de salir al salón. El resultado es un velo atmosférico casi invisible que flota de forma uniforme durante 30 o 45 minutos."
+      ],
+      "bullets": [
+        "Fog: efecto visual protagonista (nubes blancas, misterio, entradas de espectáculo).",
+        "Haze: herramienta invisible al servicio de las luces (haces definidos, cero molestias)."
+      ]
+    },
+    {
+      "id": "detectores-de-incendios-y-hoteles",
+      "heading": "El gran problema en bodas y hoteles: los detectores ópticos de incendios",
+      "level": 2,
+      "paragraphs": [
+        "Antes de encender cualquier máquina en un hotel o salón de banquetes, pregunta siempre al responsable técnico qué tipo de detectores tienen instalados. Los detectores ópticos de humo funcionan mediante un haz infrarrojo interno que salta cuando partículas suspendidas dispersan la luz; una ráfaga de máquina de humo tradicional disparada cerca del techo activará la alarma del edificio en cuestión de segundos.",
+        "Con un hazer dosificado al 10–20 % de salida situado a ras de suelo y lejos de los sensores del techo, el riesgo es mucho menor porque la concentración por metro cúbico permanece muy baja. Aun así, nunca operes sin autorización expresa del recinto para evitar evacuaciones o multas de bomberos."
+      ],
+      "callout": {
+        "label": "Advertencia sobre líquidos",
+        "text": "Nunca intercambies líquidos entre máquinas ni rellenes con mezclas caseras. Usar líquido de humo denso dentro de un hazer obstruye la resistencia en pocas horas, y usar líquidos baratos con impurezas deja un residuo pegajoso sobre las mesas de mezclas y las lentes de tus focos."
+      }
+    },
+    {
+      "id": "por-que-fotografos-odian-el-humo",
+      "heading": "Por qué los fotógrafos agradecen el Haze y odian el humo tradicional",
+      "level": 2,
+      "paragraphs": [
+        "En bodas y eventos corporativos, el flash de la cámara del fotógrafo rebota violentamente contra las nubes densas de una máquina de humo convencional, devolviendo fotos blanquecinas donde los novios desaparecen tras una cortina opaca.",
+        "La neblina fina de un hazer actúa justo al revés: suaviza el contraste de las luces LED y crea rayos cinematográficos definidos detrás de la pareja o el DJ sin robar nitidez a los rostros en primer plano."
+      ]
+    },
+    {
+      "id": "fluido-base-agua-limpieza-calentador-y-dmx",
+      "heading": "Fluidos compatibles, limpieza del bloque térmico y control de salida en cabina",
+      "level": 2,
+      "paragraphs": [
+        "La química del líquido determina tanto el efecto visual como la vida útil de la máquina. La Chauvet DJ Hurricane 700 utiliza fluido de humo estándar base agua para ráfagas densas, mientras que la Chauvet DJ Hurricane Haze 1DX trabaja con fluido específico de neblina base agua formulado para suspender partículas finas sin dejar película aceitosa sobre lentes de cabezas móviles ni faders de mesas de mezclas. Verter líquidos base aceite en calentadores diseñados para base agua obstruye el bloque de aluminio y anula la garantía.",
+        "En cabina, la gestión térmica y el mantenimiento preventivo marcan la fiabilidad durante eventos largos. Una máquina de humo alterna ciclos de calentamiento y disparo mediante mando con cable, mientras que un hazer mantiene emisión continua y regulable combinando velocidad de ventilador y control DMX o potenciómetro frontal. Pasar solución limpiadora específica o agua destilada por la bomba cada 40 horas de uso disuelve depósitos minerales y evita taponamientos en la boquilla."
+      ],
+      "bullets": [
+        "Utiliza siempre líquido base agua homologado por el fabricante (HFG para fog o fluido Haze específico) para evitar residuos grasos en los faders de tu mesa.",
+        "Deja enfriar la máquina al menos 20 minutos antes de guardarla en su funda o furgoneta para no dañar la bomba ni quemar el cableado.",
+        "Purga el circuito con solución limpiadora o agua destilada cada 40 horas de funcionamiento, especialmente si la máquina pasa meses parada.",
+        "Posiciona el hazer en el suelo cerca de un ventilador de escenario o bajo las cabezas móviles, nunca apuntando directamente hacia el portátil o los platos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar humo tradicional y cuándo dar el salto a Haze",
+    "paragraphs": [
+      "Si estás empezando con fiestas pequeñas en casas, locales privados o carpas al aire libre y acabas de comprar tus primeros focos LED, una máquina de humo fiable de 60 a 75 euros como la Chauvet DJ Hurricane 700 cumple sobradamente si la usas con cabeza: colócala en el suelo a un lado de la pista y da toques muy breves de un segundo cada diez minutos.",
+      "En el momento en que empieces a cobrar por bodas, eventos de empresa o trabajes con cabezas móviles y barras tipo GigBAR Move + ILS, dar el salto a una máquina Haze como la Chauvet DJ Hurricane Haze 1DX es una de las mejoras visuales más rentables que puedes hacer. Tus luces parecerán el doble de caras y evitarás que los invitados se aparten de la cabina por el ruido o la nube blanca.",
+      "Recuerda incluir en tu pedido una garrafa de 5 litros de líquido oficial base agua específico para el tipo de máquina elegida y limpiar los conductos periódicamente con líquido limpiador si guardas la máquina varios meses sin usar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El humo o la neblina dañan las controladoras DJ o los altavoces?",
+      "answer": "Los líquidos modernos base agua de marcas reconocidas (Chauvet, ADJ, Antari) no dejan residuos aceitosos si se usan con moderación. No obstante, evita colocar la boquilla apuntando directamente hacia los faders de tu mesa de mezclas o hacia las rejillas de ventilación de un amplificador."
+    },
+    {
+      "question": "¿Puedo usar líquido de humo normal en una máquina Haze?",
+      "answer": "No. El líquido de humo estándar tiene mayor concentración de glicol y una viscosidad distinta que obstruirá rápidamente los conductos estrechos y el vaporizador de un hazer, anulando además la garantía del fabricante."
+    },
+    {
+      "question": "¿Es tóxico respirar humo de discoteca o neblina Haze?",
+      "answer": "Los líquidos homologados base agua cumplen las normativas sanitarias para espacios públicos y no son tóxicos, aunque pueden resecar ligeramente la garganta en espacios sin ventilación si se abusa de una máquina de humo denso. El hazer resulta mucho más agradable al trabajar en concentraciones mínimas."
+    },
+    {
+      "question": "¿Sirve una máquina Haze en exteriores con viento?",
+      "answer": "Al aire libre con brisa, cualquier neblina fina se disipa en segundos. Para escenarios completamente abiertos o carpas sin paredes laterales suelen ser necesarias máquinas de humo de alta potencia (1500 W o más) o hazers profesionales de gran caudal colocados a barlovento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "como-funciona-protocolo-dmx512-para-dj-guia-basica",
+    "donde-colocar-luces-dj-en-fiestas-y-bodas-pequenas",
+    "como-sincronizar-luces-con-rekordbox-lighting-y-ddj-flx10"
+  ]
+}

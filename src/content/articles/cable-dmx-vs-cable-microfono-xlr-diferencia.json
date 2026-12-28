@@ -1,0 +1,170 @@
+{
+  "id": 162,
+  "slug": "cable-dmx-vs-cable-microfono-xlr-diferencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cable DMX (110 Ω) vs Cable de Micrófono XLR: Por Qué Parpadean tus Luces",
+  "metaDescription": "Impedancia real, terminador DMX de 120 ohmios al final de la cadena y cómo eliminar parpadeos aleatorios en tiradas largas.",
+  "primaryKeyword": "cable dmx vs cable xlr microfono",
+  "secondaryKeywords": [
+    "cable dmx vs cable xlr microfono guia",
+    "cable dmx vs cable xlr microfono paso a paso",
+    "cable dmx vs cable xlr microfono dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver cable dmx vs cable xlr microfono en cabina DJ.",
+  "amazonBrandsModels": [
+    "Cable DMX 3 pines 110 ohmios"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación DMX512 y Cableado",
+    "connectivity": "XLR 3 pines / 5 pines de 110 Ω + Terminador DMX de 120 Ω",
+    "softwareOrFormat": "Protocolo digital RS-485 a 250 kbps para cabezas móviles y focos LED",
+    "idealVenue": "Eventos móviles, escenarios con tiradas largas, bodas y salas de fiesta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque un cable DMX de 3 pines y un cable de micrófono XLR parezcan idénticos por fuera, por dentro son muy distintos: el cable de micrófono tiene una impedancia de 45 a 75 ohmios y alta capacitancia para audio analógico, mientras que el cable DMX está fabricado a 110 ohmios y baja capacitancia para transmitir datos digitales DMX512 a 250 kbps. Usar cables de micro en tiradas largas provoca rebotes de señal y parpadeos aleatorios en tus luces.",
+  "products": [
+    {
+      "name": "Cable DMX 3 pines 110 ohmios (Pack profesional)",
+      "badge": "Estándar 110 Ω sin Parpadeos",
+      "bestFor": "DJs móviles y técnicos que enlazan focos PAR LED, barras y cabezas móviles sin errores de señal",
+      "priceRange": "18 - 35 € / $20 - $38",
+      "keySpecs": [
+        "Impedancia característica exacta de 110 ohmios para protocolo DMX512 / AES-EBU",
+        "Baja capacitancia entre conductores y doble apantallamiento (lámina + malla)",
+        "Conectores XLR de 3 pines metálicos con bloqueo firme y alivio de tensión",
+        "Cubierta flexible de PVC mate pensada para enrollar rápido tras el bolo"
+      ],
+      "pros": [
+        "Elimina destellos erráticos, movimientos locos de cabezas móviles y pérdida de dirección DMX",
+        "Soporta tiradas largas encadenando 10 o más aparatos con estabilidad total"
+      ],
+      "cons": [
+        "Ligeramente más rígido que un cable de micrófono flexible por el aislamiento interno del par trenzado"
+      ],
+      "analysis": "Invertir en cables certificados de 110 ohmios es el seguro más barato para tu show de iluminación. A diferencia de un cable de micro barato que degrada los pulsos cuadrados de datos tras unos pocos metros, el par trenzado de baja capacitancia de un cable DMX real entrega cada paquete de 512 canales intacto hasta el último foco del puente.",
+      "queryES": "cable DMX 3 pines 110 ohmios",
+      "queryUS": "DMX cable 3 pin 110 ohm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-electrica-110-ohmios-vs-microfono",
+      "heading": "1. Qué ocurre dentro del cable: audio analógico frente a datos digitales a 250 kbps",
+      "level": 2,
+      "paragraphs": [
+        "Un micrófono envía una señal analógica de audio que se mueve en frecuencias audibles (de 20 Hz a 20.000 Hz). Para ese trabajo, un cable XLR estándar funciona de maravilla con una impedancia característica de entre 45 y 75 ohmios y una capacitancia relativamente alta.",
+        "El protocolo DMX512, en cambio, no transporta sonido sino paquetes digitales de alta velocidad basados en el estándar eléctrico RS-485 a 250.000 bits por segundo (250 kbps), con frecuencias en el rango de los megahercios. Si envías esa señal digital cuadrada por un cable de micrófono de alta capacitancia, las esquinas de los pulsos digitales se redondean, la señal pierde definición y los microprocesadores de tus focos LED empiezan a leer comandos falsos: colores que cambian solos o cabezas móviles que se reinician."
+      ],
+      "bullets": [
+        "Cable de micrófono XLR: 45–75 Ω, alta capacitancia (~100–150 pF/m), pensado para audio analógico.",
+        "Cable DMX real: 110 Ω nominales, baja capacitancia (~40–55 pF/m), apantallamiento doble para datos RS-485."
+      ]
+    },
+    {
+      "id": "por-que-a-veces-funciona-y-de-repente-falla",
+      "heading": "2. Por qué en casa te funcionaba con cable de micro y en el bolo parpadea",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs aseguran que han usado cables de micrófono para sus luces durante años sin problemas. Esto ocurre cuando conectas solo dos o tres focos en una mesa de pruebas usando cables cortos de 1 o 2 metros: en distancias tan breves, la reflexión de señal apenas alcanza a corromper los datos.",
+        "El problema estalla el día que montas un puente de luces grande en una boda o sala: tiras 15 metros desde tu interfaz USB-DMX o mesa hasta el trípode izquierdo, subes por el truss, bajas otros 10 metros y encadenas seis aparatos distintos. En cuanto la suma total de cable supera los 12 o 15 metros o pasa cerca de cables de corriente eléctrica y balastros, la desadaptación de impedancia del cable de micrófono provoca interferencias y parpadeos aleatorios imposibles de controlar durante el evento."
+      ],
+      "callout": {
+        "label": "Regla inversa: ¿sirve un cable DMX para un micrófono?",
+        "text": "Sí. Un cable DMX de 110 ohmios puede transportar audio de micrófono o señal de línea balanceada de tu mesa a los altavoces perfectamente sin pérdida de calidad en distancias normales. En cambio, un cable de micrófono nunca debe usarse para largas cadenas DMX."
+      }
+    },
+    {
+      "id": "el-terminador-dmx-120-ohmios",
+      "heading": "3. El gran olvidado: el terminador DMX de 120 ohmios al final de la cadena",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando cables DMX auténticos de 110 ohmios, una cadena de iluminación sin terminador queda eléctricamente abierta al final. Cuando el pulso digital llega a la salida DMX Out del último foco y no encuentra resistencia, parte de esa energía eléctrica rebota hacia atrás por el mismo cable, chocando contra los datos nuevos que salen de la controladora.",
+        "La solución cuesta menos de diez euros: un terminador DMX. No es más que un conector XLR macho con una resistencia de 120 ohmios (1/4 W o 1/2 W) soldada entre el pin 2 (Data -) y el pin 3 (Data +) que se enchufa en la salida libre del último foco de la cadena. Esa resistencia absorbe la señal al llegar al final y elimina el rebote de raíz."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-dmx-vs-xlr-micro",
+      "heading": "4. Comparativa técnica rápida: cable DMX vs cable de micrófono XLR",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las especificaciones eléctricas y el comportamiento real de ambos cables en cabina y eventos."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre cable DMX512 y cable de micrófono XLR",
+        "headers": [
+          "Parámetro",
+          "Cable DMX (3 o 5 pines)",
+          "Cable de Micrófono XLR"
+        ],
+        "rows": [
+          [
+            "Impedancia característica",
+            "110 ohmios (estándar AES/DMX)",
+            "45 – 75 ohmios"
+          ],
+          [
+            "Capacitancia típica",
+            "Baja (40 – 55 pF/m)",
+            "Alta (100 – 160 pF/m)"
+          ],
+          [
+            "Tipo de señal óptima",
+            "Datos digitales RS-485 (250 kbps) y audio AES",
+            "Audio analógico balanceado (20 Hz – 20 kHz)"
+          ],
+          [
+            "Distancia fiable en DMX",
+            "Hasta 300 metros con terminador de 120 Ω",
+            "Impredecible a partir de 8–12 metros"
+          ],
+          [
+            "Compatibilidad inversa",
+            "Funciona bien como cable de micro o señal PA",
+            "No recomendado para iluminación DMX"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "xlr-3-pines-vs-5-pines-y-buenas-practicas",
+      "heading": "5. XLR de 3 pines frente a 5 pines y buenas prácticas en cabina",
+      "level": 2,
+      "paragraphs": [
+        "El estándar oficial DMX512 especifica conectores de 5 pines precisamente para que nadie los confunda por accidente con cables de micrófono de 3 pines. Sin embargo, la inmensa mayoría de equipos para DJ móvil (Chauvet DJ, ADJ, Cameo, Betopper o Eurolite) monta conectores de 3 pines por economía y practicidad, dejando los pines 4 y 5 sin uso.",
+        "Para evitar mezclar cables en la bolsa al desmontar a las cuatro de la mañana, marca tus cables DMX con bridas o cinta aislante de un color distinto (por ejemplo azul o amarillo) o compra cables DMX con funda marcada de fábrica. Y recuerda: si tu sistema mezcla audio y luces, jamás pases los cables DMX paralelos pegados a cables de corriente trifásica o regletas de máquinas de humo; crúzalos en ángulo de 90 grados cuando sea inevitable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si un cable XLR que tengo en casa es DMX o de micrófono?",
+      "answer": "Lee la inscripción impresa en la cubierta de goma del cable. Si es DMX, suele indicar claramente «DMX», «110 Ohm» o «AES/EBU». Si pone «Microphone Cable», «Low Noise Audio» o no indica impedancia de 110 Ω, casi con seguridad es un cable de micrófono estándar."
+    },
+    {
+      "question": "¿Necesito un terminador DMX si solo conecto dos barras LED?",
+      "answer": "Con dos aparatos cerca de la cabina puede funcionar sin terminador, pero llevar siempre uno en la mochila y enchufarlo en el último foco cuesta dos segundos y previene parpadeos inesperados si cambia la temperatura o hay interferencias eléctricas en la sala."
+    },
+    {
+      "question": "¿Puedo usar un transmisor DMX inalámbrico en lugar de tirar cables?",
+      "answer": "Sí, los transmisores DMX inalámbricos de 2,4 GHz son muy prácticos para puentes lejanos o focos de uplighting en paredes. Aun así, necesitarás cables DMX cortos de 110 ohmios para enlazar varios focos entre sí en el mismo trípode."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ]
+}

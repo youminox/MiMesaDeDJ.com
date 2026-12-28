@@ -1,0 +1,198 @@
+{
+  "id": 42,
+  "slug": "como-calibrar-brazo-giradiscos-dj-contrapeso-antiskating",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cómo Calibrar el Brazo de un Giradiscos DJ: Contrapeso, VTA y Antiskating",
+  "metaDescription": "Guía práctica para equilibrar el brazo en cero, aplicar los gramos exactos de la cápsula (3–4 g) y ajustar antiskating para que la aguja jamás salte.",
+  "primaryKeyword": "calibrar brazo giradiscos dj contrapeso",
+  "secondaryKeywords": [
+    "calibrar brazo giradiscos dj contrapeso guia",
+    "calibrar brazo giradiscos dj contrapeso paso a paso",
+    "calibrar brazo giradiscos dj contrapeso dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver calibrar brazo giradiscos dj contrapeso en cabina DJ.",
+  "amazonBrandsModels": [
+    "Audio-Technica AT-LP140XP",
+    "Ortofon Concorde MKII Mix"
+  ],
+  "gearSpecBadge": {
+    "category": "Calibración de Giradiscos y Vinilo",
+    "connectivity": "Salida Phono RCA, Toma de tierra (GND), Portacápsulas SME",
+    "softwareOrFormat": "Vinilo analógico y DVS (código de tiempo)",
+    "idealVenue": "Cabinas de vinilo, scratch, hip-hop y home studio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar el brazo de un giradiscos DJ correctamente, primero coloca el antiskating en 0, ajusta la altura del brazo (VTA) para que quede paralelo al disco y equilibra el contrapeso hasta que el brazo flote horizontalmente. Luego gira solo la anilla numérica a 0, aplica la fuerza recomendada por el fabricante de tu cápsula (habitualmente entre 3 y 4 gramos en uso DJ) e iguala el antiskating.",
+  "products": [
+    {
+      "name": "Audio-Technica AT-LP140XP",
+      "badge": "Giradiscos Profesional Calidad-Precio",
+      "bestFor": "Aprender y pinchar con vinilo o DVS gracias a su brazo en S con VTA y antiskating reales",
+      "priceRange": "449 - 499 € / $449 - $499",
+      "keySpecs": [
+        "Motor de tracción directa de alto par (2,2 kgf·cm)",
+        "Brazo en forma de S con ajuste de altura VTA, contrapeso y antiskating",
+        "Plato de aluminio fundido amortiguado y luz estroboscópica",
+        "Rango de pitch seleccionable de ±8 %, ±16 % y ±24 %"
+      ],
+      "pros": [
+        "Incluye todos los ajustes mecánicos de un plato de club clásico",
+        "Estabilidad sólida frente a cueing repetitivo y back-cueing",
+        "Portacápsulas desmontable estándar SME compatible con Ortofon Concorde"
+      ],
+      "cons": [
+        "No incorpora preamplificador Phono integrado; requiere entrada Phono en la mesa",
+        "Menor aislamiento de graves extremos que un Technics SL-1200MK7 o PLX-1000"
+      ],
+      "analysis": "El Audio-Technica AT-LP140XP es uno de los platos de tracción directa más recomendados para entrar al mundo del vinilo DJ porque no recorta en la geometría del brazo. Su anillo de ajuste de altura (VTA), su dial de antiskating graduado y su contrapeso preciso permiten calibrar cualquier cápsula DJ con rigor para evitar saltos y desgaste prematuro.",
+      "queryES": "Audio-Technica AT-LP140XP giradiscos DJ",
+      "queryUS": "Audio-Technica AT-LP140XP DJ turntable"
+    },
+    {
+      "name": "Ortofon Concorde MKII Mix",
+      "badge": "Cápsula Estándar Todo Terreno",
+      "bestFor": "Mezcla de club, back-cueing y DVS con seguimiento estable a 3 gramos",
+      "priceRange": "105 - 125 € / $115 - $135",
+      "keySpecs": [
+        "Montaje directo tipo Concorde sin tornillos ni alineación de overhang",
+        "Aguja esférica diseñada para soportar retrocesos en el surco",
+        "Fuerza de apoyo recomendada de 3,0 g (rango 2,0 a 4,0 g)",
+        "Voltaje de salida de 6 mV con buena relación señal/ruido"
+      ],
+      "pros": [
+        "Instalación inmediata en cualquier brazo en S con bayoneta SME",
+        "Visibilidad clara de la punta de la aguja en cabinas oscuras",
+        "Equilibrio excelente entre tracción en el surco y cuidado del vinilo"
+      ],
+      "cons": [
+        "Menor nivel de salida que la variante Scratch o Club (6 mV frente a 8–10 mV)",
+        "No sustituye a una cápsula elíptica Hi-Fi para audición audiófila"
+      ],
+      "analysis": "La Ortofon Concorde MKII Mix simplifica la calibración porque su cuerpo de una pieza ya viene prealineado para brazos estándar DJ en S. Trabajando a 3,0 gramos de contrapeso ofrece un agarre muy fiable al buscar puntos de cue con la mano sin lijar los surcos de tus discos favoritos.",
+      "queryES": "Ortofon Concorde MKII Mix",
+      "queryUS": "Ortofon Concorde MKII Mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-nivelacion-y-ajuste-vta",
+      "heading": "Paso 1: Nivelar el plato y ajustar la altura del brazo (VTA)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar el contrapeso, asegúrate de que el giradiscos está completamente plano sobre la mesa usando un nivel de burbuja pequeño colocado sobre el plato. Si la superficie está inclinada, la gravedad tirará del brazo hacia un lado independientemente de cómo ajustes el antiskating. Regula las patas roscadas del chasis hasta centrar la burbuja.",
+        "A continuación coloca un vinilo estándar sobre el slipmat, posa la aguja suavemente sobre el disco con la palanca elevadora y observa el tubo del brazo desde un lateral. El tubo debe quedar totalmente paralelo a la superficie del vinilo. Si sube o baja hacia el portacápsulas, desbloquea el anillo de altura (VTA) alrededor de la base del brazo y súbelo o bájalo hasta dejarlo horizontal."
+      ],
+      "bullets": [
+        "Altura VTA típica para cápsulas Ortofon Concorde con slipmat estándar: entre 0 y 1 mm.",
+        "Si montas un portacápsulas tradicional con cápsula más alta, suele ser necesario subir el VTA entre 2 y 4 mm."
+      ]
+    },
+    {
+      "id": "equilibrar-el-brazo-a-cero-flotante",
+      "heading": "Paso 2: Poner el brazo en equilibrio cero (punto flotante)",
+      "level": 2,
+      "paragraphs": [
+        "Retira el protector plástico de la aguja, pon el dial de antiskating en 0 y baja la palanca del elevador del brazo. Libera el brazo de su soporte de descanso y sujétalo con cuidado por la pestaña del portacápsulas mientras giras el contrapeso trasero hasta lograr que el brazo flote en el aire completamente paralelo al plato, sin caer hacia el disco ni levantarse hacia arriba.",
+        "Cuando encuentres ese punto exacto de equilibrio neutro, vuelve a sujetar el brazo en su clip de reposo sin mover el peso principal. Ahora gira únicamente el anillo negro numerado que va delante del contrapeso hasta que la línea blanca o el 0 coincidan con la marca superior del eje. Ya has calibrado el cero real para el peso específico de esa cápsula."
+      ],
+      "callout": {
+        "label": "No confundas los dos giros",
+        "text": "Al poner el 0 en su sitio debes sujetar la masa metálica trasera para que no rote, moviendo solo la anilla graduada delantera. Si giras todo el bloque entero volverás a desequilibrar el brazo y la lectura de gramos será falsa."
+      }
+    },
+    {
+      "id": "aplicar-fuerza-de-apoyo-exacta",
+      "heading": "Paso 3: Aplicar la fuerza de apoyo recomendada según tu estilo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez fijado el cero, gira todo el conjunto del contrapeso (peso metálico y anillo numerado a la vez) en sentido contrario a las agujas del reloj visto desde delante, hasta alinear el valor recomendado por el fabricante de tu cápsula. En DJing nunca se utilizan los 1,5 gramos habituales de alta fidelidad doméstica porque la aguja saltaría al primer retroceso manual del disco.",
+        "Cada cápsula tiene un rango seguro de trabajo. Trabajar por debajo del mínimo recomendado hace que la aguja rebote en las paredes del surco (lo que daña más el vinilo que un peso ligeramente alto), mientras que pasarse de 4,5 o 5 gramos aplasta la suspensión interna de goma de la aguja y acelera el desgaste del disco."
+      ],
+      "table": {
+        "caption": "Valores de fuerza de apoyo y antiskating recomendados por uso DJ",
+        "headers": [
+          "Tipo de sesión / Cápsula",
+          "Fuerza de apoyo (Contrapeso)",
+          "Antiskating recomendado",
+          "Observaciones de cabina"
+        ],
+        "rows": [
+          [
+            "Mezcla House / Techno (Concorde Mix / Club)",
+            "3,0 g",
+            "Igual al peso (3,0) o ligeramente menor (2,5)",
+            "Seguimiento limpio sin desgaste excesivo"
+          ],
+          [
+            "DVS código de tiempo (Digital / Rekordbox / Serato)",
+            "3,5 g – 4,0 g",
+            "1,5 – 2,0 (o 0 en scratch)",
+            "Lectura estable de la señal portadora sin saltos"
+          ],
+          [
+            "Scratch y Turntablism intenso (Concorde Scratch)",
+            "4,0 g",
+            "0",
+            "Evita que el antiskating empuje la aguja hacia fuera al hacer backspin"
+          ],
+          [
+            "Escucha Hi-Fi doméstica (cápsula elíptica)",
+            "1,5 g – 2,0 g",
+            "Igual al peso (1,5 – 2,0)",
+            "No apto para hacer cueing manual ni retroceder el disco"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-de-antiskating-para-mezcla-vs-scratch",
+      "heading": "Paso 4: Cómo regular el antiskating para mezcla o scratch",
+      "level": 2,
+      "paragraphs": [
+        "Debido a la geometría angular de un brazo en S o en J, la fricción del surco genera una fuerza centrípeta natural que empuja la aguja hacia el centro de la etiqueta. El dial de antiskating aplica un pequeño muelle en sentido contrario hacia el borde exterior para compensar ese empuje y repartir la presión por igual en ambos flancos del surco estéreo.",
+        "Si mezclas música electrónica de forma continua (house, techno, disco), ajusta el antiskating al mismo número que el contrapeso o medio punto por debajo. Si haces scratch o back-cueing agresivo tirando del vinilo hacia atrás, pon el antiskating en 0: en dirección inversa, la fuerza de patinaje cambia de sentido y un antiskating alto haría saltar la aguja hacia el exterior del disco."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-mantenimiento-de-aguja",
+      "heading": "Errores frecuentes que hacen saltar la aguja aunque esté bien calibrada",
+      "level": 2,
+      "paragraphs": [
+        "Si tras calibrar el brazo la aguja sigue saltando al hacer cue, revisa primero el agujero central del vinilo: si baila demasiado sobre el eje metálico, un trozo pequeño de cinta de papel en el orificio elimina la holgura. Comprueba también que el slipmat no esté pegado al disco por electricidad estática o humedad y que la goma de la aguja no tenga pelusas acumuladas en la punta de diamante.",
+        "Por último, nunca des la vuelta al contrapeso para ganar más peso ni pegues monedas sobre el portacápsulas. Ese viejo truco de emergencia destruye los surcos en pocas reproducciones y rompe el cantilever de la aguja en cuestión de semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar una báscula digital para calibrar el contrapeso?",
+      "answer": "No es obligatorio si sigues correctamente el método de equilibrio cero en el brazo, cuya escala suele tener un margen de error mínimo de ±0,1 gramos. No obstante, una báscula digital económica para agujas resulta muy útil para comprobar el peso real cuando usas cápsulas pesadas o cambias de portacápsulas."
+    },
+    {
+      "question": "¿Qué pasa si pongo 4 gramos en una cápsula recomendada para 3 gramos?",
+      "answer": "Superar el máximo especificado por el fabricante comprime en exceso la suspensión elastomérica de la aguja, distorsiona las frecuencias graves y acelera el desgaste tanto del diamante como de tus vinilos. Respeta siempre la horquilla oficial indicada en la caja de la cápsula."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo recalibrar el brazo del giradiscos?",
+      "answer": "Cada vez que cambies de cápsula, traslades el giradiscos en flightcase o notes que la aguja empieza a perder estabilidad en el primer beat. Un golpe durante el transporte puede desplazar ligeramente el contrapeso o el anillo de altura VTA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

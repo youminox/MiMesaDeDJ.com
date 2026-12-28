@@ -1,0 +1,204 @@
+{
+  "id": 99,
+  "slug": "como-usar-performance-pads-hot-cue-beat-loop-slicer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Guía de Performance Pads: Hot Cue, Pad FX, Beat Jump y Sampler",
+  "metaDescription": "Saca partido a los 8 pads por canal de tu controladora para saltar estrofas, crear redobles, disparar samples y rescatar transiciones.",
+  "primaryKeyword": "como usar performance pads dj",
+  "secondaryKeywords": [
+    "como usar performance pads dj guia",
+    "como usar performance pads dj paso a paso",
+    "como usar performance pads dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver como usar performance pads dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Hercules DJControl Inpulse 300 MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Mezcla y Performance",
+    "connectivity": "8 pads retroiluminados RGB por deck",
+    "softwareOrFormat": "Rekordbox, Serato DJ, VirtualDJ, Engine DJ",
+    "idealVenue": "Cabina de casa, sesiones abiertas, mashups y club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los 8 performance pads de cada deck permiten controlar funciones en tiempo real sin tocar el ratón: Hot Cue guarda saltos instantáneos a puntos clave del track, Beat Loop crea bucles automáticos sincronizados al compás, Beat Jump adelanta o retrocede compases sin perder el ritmo, Pad FX aplica efectos momentáneos al mantener pulsado un botón y Sampler dispara efectos de sonido o acapellas.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Flujo Estándar Rekordbox/Serato",
+      "bestFor": "DJs que quieren dominar los 8 modos de pads de Rekordbox y Serato con etiquetado claro",
+      "priceRange": "289 - 319 € / $299 - $329",
+      "keySpecs": [
+        "16 pads de goma retroiluminados (8 por canal) con modo secundario vía botón Shift",
+        "Acceso directo a Hot Cue, Pad FX 1, Beat Jump y Sampler en la fila superior",
+        "Modos secundarios para Keyboard, Pad FX 2, Beat Loop y Key Shift en Rekordbox",
+        "Función Smart Fader y Smart CFX integradas para transiciones rápidas"
+      ],
+      "pros": [
+        "Disposición idéntica a la de las controladoras profesionales de Pioneer DJ",
+        "Tacto firme y respuesta rápida incluso al disparar Hot Cues seguidos (finger drumming)"
+      ],
+      "cons": [
+        "La retroiluminación de los pads es monocromática/bicolor frente a los RGB completos de gamas superiores"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX4 organiza sus ocho pads por canal siguiendo exactamente el flujo de trabajo estándar de la industria. Con una sola pulsación cambias entre Hot Cue, Pad FX, Beat Jump y Sampler, mientras que pulsando Shift accedes a Beat Loop o Keyboard. Aprender sus atajos prepara tus dedos para cualquier cabina superior.",
+      "queryES": "Pioneer DJ DDJ FLX4 controladora",
+      "queryUS": "Pioneer DJ DDJ FLX4 controller"
+    },
+    {
+      "name": "Hercules DJControl Inpulse 300 MK2",
+      "badge": "Ideal para Aprender Modos de Pads",
+      "bestFor": "Principiantes que desean practicar Hot Cue, Roll, Slicer y Sampler en Serato y DJUCED",
+      "priceRange": "185 - 210 € / $199 - $219",
+      "keySpecs": [
+        "16 pads retroiluminados RGB con 8 modos de interpretación en DJUCED y Serato DJ Lite",
+        "Guías luminosas Beatmatch Guide integradas en tempo y jog wheels",
+        "Ecualización de 3 bandas, ganancia y filtro dedicado por canal",
+        "Salida Master RCA y toma de auriculares de 3,5 mm"
+      ],
+      "pros": [
+        "Pads RGB con códigos de color muy visuales para distinguir Hot Cues y Loops",
+        "Excelente relación entre tamaño de superficie de control y precio para empezar"
+      ],
+      "cons": [
+        "No incluye salida balanceada XLR ni entrada de línea auxiliar para equipos externos"
+      ],
+      "analysis": "La Hercules DJControl Inpulse 300 MK2 ofrece ocho modos completos de pads con iluminación RGB real a un precio contenido. Poder distinguir por colores el punto de entrada de un estribillo frente a un bucle de salida o un efecto Roll facilita mucho la lectura visual durante las primeras sesiones en directo.",
+      "queryES": "Hercules DJControl Inpulse 300 MK2",
+      "queryUS": "Hercules DJControl Inpulse 300 MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hot-cue-saltar-estrofas-y-rescatar-mezclas",
+      "heading": "1. Hot Cue: marcadores instantáneos para estructurar tus sets",
+      "level": 2,
+      "paragraphs": [
+        "El modo Hot Cue es el primer botón que debes dominar. Permite guardar hasta ocho puntos exactos dentro de una canción (A hasta H) para saltar a ellos al instante con un toque. A diferencia del botón Cue principal, que detiene la pista al soltarlo si no estás en reproducción, un Hot Cue dispara el audio directamente mientras el tema sigue sonando.",
+        "La técnica profesional consiste en usar siempre el mismo código de colores o posiciones en toda tu biblioteca: por ejemplo, Pad 1 para el inicio del primer beat (intro), Pad 2 para el punto donde entra la voz o melodía principal, Pad 3 para el drop o estribillo, y Pad 4 para el outro o punto de salida ideal."
+      ],
+      "bullets": [
+        "Usa Hot Cues de memoria para saltarte introducciones largas de 64 tiempos en sesiones dinámicas.",
+        "Activa la cuantización (Quantize) en tu software para que los saltos caigan exactamente a compás aunque pulses unas milésimas tarde."
+      ]
+    },
+    {
+      "id": "beat-loop-y-roll-crear-tensión",
+      "heading": "2. Beat Loop y Loop Roll: extender salidas y crear redobles",
+      "level": 2,
+      "paragraphs": [
+        "En el modo Beat Loop, cada uno de los ocho pads activa un bucle automático de distinta duración matemática: normalmente desde 1/4 o 1/2 beat hasta 16 o 32 beats. Resulta indispensable cuando una canción termina demasiado pronto y necesitas repetir los últimos 4 u 8 compases instrumentales mientras terminas de cuadrar y subir el fader del tema entrante.",
+        "Por su parte, el modo Roll (Loop Roll) crea un bucle temporal solo mientras mantienes el dedo apoyado sobre el pad. Por debajo, la canción original sigue avanzando en silencio (Slip Mode), de modo que al soltar el pad la música retoma exactamente en el compás donde debería estar, perfecto para hacer redobles de 1/2, 1/4 y 1/8 justo antes de un drop."
+      ]
+    },
+    {
+      "id": "beat-jump-rescate-en-directo",
+      "heading": "3. Beat Jump: el salvavidas silencioso de cualquier transición",
+      "level": 2,
+      "paragraphs": [
+        "El modo Beat Jump es uno de los recursos menos explotados por principiantes y más valorados en cabina. Sus pads permiten saltar hacia delante o hacia atrás un número exacto de compases (1, 2, 4, 8 o 16 beats) manteniendo el pulso intacto. Si lanzaste la canción nueva 4 compases tarde y notas que los estribillos no van a coincidir, dos toques en el pad de +4 beats corrigen el fraseo al instante sin que el público note ningún corte."
+      ],
+      "callout": {
+        "label": "Truco para alargar drops cortos",
+        "text": "Cuando un tema comercial tenga un estribillo demasiado corto, pulsa Beat Jump -8 beats justo al terminar la última frase del drop. Repetirás la parte más explosiva sin alterar la energía de la pista."
+      }
+    },
+    {
+      "id": "tabla-modos-performance-pads",
+      "heading": "4. Tabla resumen de modos de Performance Pads",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante cambia ligeramente el orden de las etiquetas secundarias, casi todos los programas modernos comparten estos seis modos fundamentales."
+      ],
+      "table": {
+        "caption": "Funciones prácticas de cada modo en los 8 pads por deck",
+        "headers": [
+          "Modo de Pad",
+          "Comportamiento al pulsar",
+          "¿Mantiene el fraseo?",
+          "Uso recomendado en directo"
+        ],
+        "rows": [
+          [
+            "Hot Cue",
+            "Salta al marcador guardado y reproduce",
+            "Depende de tu timing (usa Quantize)",
+            "Saltar intros, lanzar drops o hacer tone play"
+          ],
+          [
+            "Beat Loop",
+            "Activa bucle fijo de 1/4 a 32 beats",
+            "Sí, se queda ciclando hasta salir",
+            "Alargar outros instrumentales para mezclar"
+          ],
+          [
+            "Roll (Loop Roll)",
+            "Bucle momentáneo mientras mantienes pulsado",
+            "Sí (la pista avanza en segundo plano)",
+            "Redobles rápidos antes de una ruptura"
+          ],
+          [
+            "Beat Jump",
+            "Desplaza el cabezal X beats atrás o delante",
+            "Sí, mantiene el pulso exacto",
+            "Corregir errores de fraseo o acortar breaks"
+          ],
+          [
+            "Pad FX",
+            "Aplica efectos DSP al mantener pulsado",
+            "Sí, afecta solo al canal activo",
+            "Cortes con Echo Out, Trans o Filter"
+          ],
+          [
+            "Sampler",
+            "Dispara audio corto cargado en ranuras",
+            "Independiente del deck",
+            "Sirenas, drops vocales, acapellas y jingles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pad-fx-slicer-y-sampler",
+      "heading": "5. Pad FX, Slicer y Sampler: cuándo usarlos sin saturar la mezcla",
+      "level": 2,
+      "paragraphs": [
+        "El modo Pad FX asigna efectos concretos (como Echo Out, Reverb, Pitch Up o Trans) a cada botón para aplicarlos momentáneamente con un dedo sin girar perillas. Es ideal para cerrar un tema de golpe dejando una cola de eco mientras entra el siguiente. El modo Slicer, en cambio, trocea un compás en ocho porciones iguales que avanzan visualmente por los pads, permitiéndote reordenar ritmos de batería en vivo como si fuera un secuenciador.",
+        "Por último, el Sampler dispara pequeños clips de audio cargados en los bancos del software. Úsalo con moderación: reservarlo para un corte vocal puntual o una percusión de apoyo eleva el set, mientras que abusar de bocinas o efectos de transición cada dos minutos rompe el ambiente de la pista."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borran mis Hot Cues si cambio de ordenador o pincho en un CDJ?",
+      "answer": "Los Hot Cues se guardan dentro de la base de datos de tu programa (Rekordbox o Serato) o en las etiquetas del archivo según el software. Si exportas tu música desde Rekordbox a un pendrive USB, todos tus Hot Cues y loops guardados aparecerán automáticamente en cualquier CDJ o sistema standalone Pioneer."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Loop Roll y Beat Loop?",
+      "answer": "Beat Loop deja el bucle activo de forma permanente hasta que vuelves a pulsar el pad para salir, deteniendo el avance de la canción. Loop Roll solo dura mientras mantienes el dedo presionado y deja que la línea de tiempo siga corriendo en silencio por debajo."
+    },
+    {
+      "question": "¿Necesito Quantize activado para usar los Performance Pads?",
+      "answer": "Para Hot Cues musicales, Beat Loop y Beat Jump es muy recomendable tener Quantize activado (al menos en 1/4 o 1 beat) para que los saltos caigan cuadrados al ritmo. Solo conviene desactivarlo si haces scratch rápido o finger drumming libre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

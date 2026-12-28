@@ -1,0 +1,193 @@
+{
+  "id": 95,
+  "slug": "como-ajustar-sensibilidad-jog-wheels-controladora",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Cómo Ajustar la Sensibilidad y Modo Vinilo de los Jog Wheels",
+  "metaDescription": "Diferencia entre jogs capacitivos y mecánicos, calibración de tacto, modo Vinyl vs CDJ y cómo solucionar jogs que se frenan o no responden al tacto.",
+  "primaryKeyword": "ajustar sensibilidad jog wheels dj",
+  "secondaryKeywords": [
+    "ajustar sensibilidad jog wheels dj guia",
+    "ajustar sensibilidad jog wheels dj paso a paso",
+    "ajustar sensibilidad jog wheels dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ajustar sensibilidad jog wheels dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Numark Mixtrack Platinum FX"
+  ],
+  "gearSpecBadge": {
+    "category": "Calibración de Controladoras DJ",
+    "connectivity": "USB-C / USB-B, sensores capacitivos o mecánicos",
+    "softwareOrFormat": "Rekordbox, Serato DJ, VirtualDJ, Traktor Pro",
+    "idealVenue": "Cabina doméstica, clubs y sesiones móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1423,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la sensibilidad de los jog wheels en una controladora DJ debes configurar tres elementos: activar o desactivar el modo Vinyl según quieras parar la pista al tocar el plato superior, regular la resistencia física (Jog Adjust) si tu equipo incluye dial mecánico, y calibrar el umbral táctil o la velocidad de backspin desde las preferencias de Rekordbox, Serato o VirtualDJ. En jogs capacitivos, además, es clave la toma de tierra del portátil.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Referencia de Tacto Capacitivo",
+      "bestFor": "DJs que buscan jogs ligeros y precisos con modo Vinyl conmutable en Rekordbox y Serato",
+      "priceRange": "289 - 319 € / $299 - $329",
+      "keySpecs": [
+        "Platos capacitivos de doble zona (superficie superior táctil y aro lateral de pitch bend)",
+        "Botón dedicado de Smart CFX y compatibilidad nativa con Rekordbox y Serato DJ",
+        "Alimentación por USB-C con opción de fuente externa para estabilizar sensores",
+        "Salida Master RCA y toma de auriculares minijack de 3,5 mm"
+      ],
+      "pros": [
+        "Respuesta táctil inmediata para cueing y backspins sin fatiga en la muñeca",
+        "Ajuste fino de latencia de plato y comportamiento Vinyl directamente desde Rekordbox"
+      ],
+      "cons": [
+        "Carece de dial físico de tensión mecánica (Jog Feel Adjust) en el chasis"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX4 monta jog wheels capacitivos de tamaño compacto que responden a la conductividad eléctrica del dedo. Esto permite hacer scratch básico y frenar pistas con precisión sin necesidad de presionar hacia abajo como en un CDJ clásico. Si pinchas en entornos con humedad alta o cables sin toma de tierra, conectar un cargador USB-C certificado mejora de inmediato la estabilidad del sensor táctil.",
+      "queryES": "Pioneer DJ DDJ FLX4 controladora",
+      "queryUS": "Pioneer DJ DDJ FLX4 controller"
+    },
+    {
+      "name": "Numark Mixtrack Platinum FX",
+      "badge": "Mejor Jog Grande Económico",
+      "bestFor": "Quienes prefieren platos capacitivos de 6 pulgadas con pantalla central de BPM y posición",
+      "priceRange": "249 - 279 € / $249 - $279",
+      "keySpecs": [
+        "Jog wheels capacitivos de 6 pulgadas con anillo de alta resolución",
+        "Pantallas LCD integradas en el centro de cada plato con BPM y aguja virtual",
+        "Palancas metálicas de efectos FX y 8 pads multifunción por canal",
+        "Interfaz de audio de 24 bits con salidas RCA y doble toma de auriculares"
+      ],
+      "pros": [
+        "El diámetro de 6 pulgadas ofrece mayor margen de error al corregir el tempo con el borde",
+        "La pantalla central reduce la dependencia visual del portátil al cuadrar mezclas"
+      ],
+      "cons": [
+        "Sus platos capacitivos pueden volverse hipersensibles si se usan sobre mesas metálicas sin aislamiento"
+      ],
+      "analysis": "La Numark Mixtrack Platinum FX destaca en su rango de precio por montar platos capacitivos de 6 pulgadas con pantalla central. Al tener mayor circunferencia que las controladoras compactas, los microajustes desde el aro lateral resultan mucho más suaves y naturales. Es una excelente plataforma para entrenar la memoria muscular del beatmatching antes de dar el salto a cabinas de club.",
+      "queryES": "Numark Mixtrack Platinum FX",
+      "queryUS": "Numark Mixtrack Platinum FX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-jogs-capacitivos-vs-mecanicos",
+      "heading": "1. Diferencia entre jog wheels capacitivos y mecánicos",
+      "level": 2,
+      "paragraphs": [
+        "No todos los platos de una controladora detectan la mano del mismo modo. Las controladoras de gama de entrada y media (como la DDJ-FLX4, la Hercules Inpulse 500 o la Numark Mixtrack Platinum FX) utilizan sensores capacitivos. Una placa metálica bajo la superficie superior mide el cambio eléctrico cuando tu dedo toca el plato, por lo que basta un roce suave para detener el audio en modo vinilo.",
+        "Por el contrario, los reproductores de club como el CDJ-3000 y controladoras superiores como la DDJ-FLX10 o la DDJ-1000 incorporan jog wheels mecánicos con microinterruptores y resortes internos. En estos equipos debes ejercer una ligera presión física hacia abajo para activar el plato superior, evitando paradas accidentales si rozas la superficie mientras ajustas el tempo desde el lateral."
+      ],
+      "bullets": [
+        "Jog capacitivo: ultra ligero, ideal para scratch rápido, pero sensible a estática, sudor y falta de toma de tierra.",
+        "Jog mecánico: sensación sólida cercana al giradiscos, resistente a roces involuntarios y suele incluir dial físico de dureza."
+      ]
+    },
+    {
+      "id": "modo-vinyl-vs-modo-cdj",
+      "heading": "2. Modo Vinyl vs. Modo CDJ: cuándo activar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las controladoras cuentan con un botón etiquetado como Vinyl o Jog Mode (a veces accesible pulsando Shift + Jog). Cuando el modo Vinyl está activo, el plato se comporta en dos zonas independientes: tocar la parte superior detiene o rasca el audio como la galleta de un vinilo, mientras que girar el borde lateral acelera o frena momentáneamente el tempo (pitch bend) sin cortar la reproducción.",
+        "Si desactivas el modo Vinyl (entrando en modo CDJ), toda la superficie del jog wheel pasa a funcionar únicamente como pitch bend. Este ajuste resulta muy útil en sesiones de house o techno donde no haces scratch y quieres evitar que un roce accidental en la parte superior congele la pista en pleno directo."
+      ],
+      "callout": {
+        "label": "Consejo de cabina para evitar cortes en directo",
+        "text": "Si estás empezando a mezclar en un club o fiesta y notas que a veces paras la música sin querer al corregir el tempo, desactiva el modo Vinyl en el deck que está sonando por los altavoces y déjalo activo solo en el canal preescuchado."
+      }
+    },
+    {
+      "id": "calibracion-software-rekordbox-serato-virtualdj",
+      "heading": "3. Cómo calibrar la sensibilidad y tensión desde el software",
+      "level": 2,
+      "paragraphs": [
+        "Si tu controladora carece de dial físico Jog Adjust en el frontal, el ajuste se realiza dentro del programa. En Rekordbox, abre Preferencias > Controlador > Deck y busca los parámetros de Jog Wheel: puedes regular la velocidad de rotación virtual y el tiempo de frenado (Vinyl Speed Adjust) para que el backspin dure más o se detenga en seco.",
+        "En Serato DJ Pro, la pestaña Setup > DJ Preferences incluye el deslizador de Jog Wheel Sensitivity (o Touch Sensitivity en equipos compatibles) para definir cuánta variación aplica cada giro. En VirtualDJ, el menú Opciones > Controladores permite ajustar el parámetro jogSensitivity y activar el filtro anti-rebote si el plato envía saltos erráticos."
+      ]
+    },
+    {
+      "id": "tabla-solucion-problemas-jogs",
+      "heading": "4. Tabla de diagnóstico: por qué fallan los jogs y cómo solucionarlo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un jog wheel deja de responder al tacto, se queda bloqueado en modo scratch o frena la pista sin que nadie lo toque, casi siempre responde a una causa eléctrica o de calibración concreta. Consulta esta tabla antes de llevar el equipo al servicio técnico."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de fallos en jog wheels capacitivos y mecánicos",
+        "headers": [
+          "Síntoma en cabina",
+          "Causa habitual",
+          "Solución inmediata",
+          "Prevención"
+        ],
+        "rows": [
+          [
+            "La pista se para sola al acercar la mano",
+            "Falta de toma de tierra o estática en el portátil",
+            "Conecta el cargador con toma de tierra o toca una parte metálica del chasis",
+            "Evita usar el portátil solo con batería en cabinas húmedas"
+          ],
+          [
+            "El plato superior no frena en modo Vinyl",
+            "Piel muy seca o modo CDJ activado por error",
+            "Pulsa el botón Vinyl y verifica el LED indicador del deck",
+            "Limpia el plato con gamuza seca sin productos abrasivos"
+          ],
+          [
+            "El jog gira duro o rasca al moverse",
+            "Dial Jog Adjust al máximo o polvo bajo el aro",
+            "Gira el potenciómetro Jog Adjust hacia Light",
+            "Usa cubierta protectora Decksaver cuando no pinches"
+          ],
+          [
+            "Saltos en la forma de onda sin tocar el plato",
+            "Sensor capacitivo descalibrado por cambio de fuente USB",
+            "Reinicia la controladora sin tocar los platos durante el arranque",
+            "No apoyes los dedos sobre los jogs al encender el equipo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-fisico-y-limpieza-cabina",
+      "heading": "5. Calibración física al encender y mantenimiento básico",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico que muchos DJs pasan por alto ocurre durante los primeros tres segundos tras conectar el cable USB. La mayoría de controladoras con platos capacitivos ejecutan una autocalibración de capacitancia base justo al recibir corriente. Si tienes la mano apoyada sobre un jog wheel o un cable metálico descansa encima del plato mientras enciendes el equipo, el sensor tomará esa carga como punto cero y perderá sensibilidad durante toda la sesión.",
+        "Para mantener la precisión de fábrica, limpia periódicamente la superficie superior y el hueco perimetral con una brocha suave o aire comprimido a baja presión, evitando siempre sprays limpiacristales o alcohol isopropílico directo sobre serigrafías y recubrimientos conductores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis jog wheels funcionan bien en casa pero fallan en un evento?",
+      "answer": "En eventos con generadores o regletas antiguas suele faltar una toma de tierra real. Los sensores capacitivos dependen de la referencia eléctrica entre tu cuerpo y el chasis del equipo; si el portátil funciona solo con batería o con un adaptador de dos clavijas sin tierra, la lectura táctil se vuelve inestable."
+    },
+    {
+      "question": "¿Cómo se ajusta la dureza física del jog wheel si mi controladora no tiene rueda Jog Adjust?",
+      "answer": "En controladoras compactas sin regulación mecánica no puedes cambiar la fricción física del rodamiento sin abrir el chasis, pero sí puedes compensar la respuesta modificando la sensibilidad de rotación y la curva de frenado (Vinyl Speed) en las preferencias de Rekordbox, Serato o VirtualDJ."
+    },
+    {
+      "question": "¿Es mejor pinchar con el modo Vinyl activado o desactivado?",
+      "answer": "Depende de tu estilo. Si haces scratch, backspins o lanzas tracks soltando el plato desde un cue, necesitas el modo Vinyl activo. Si mezclas sesiones largas de techno o progressive y solo corriges el beatmatching desde el borde, el modo CDJ evita paradas accidentales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

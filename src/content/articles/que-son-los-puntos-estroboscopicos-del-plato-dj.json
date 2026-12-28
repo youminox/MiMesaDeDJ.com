@@ -1,0 +1,172 @@
+{
+  "id": 264,
+  "slug": "que-son-los-puntos-estroboscopicos-del-plato-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Para Qué Sirven los Puntos Estroboscópicos del Borde del Giradiscos",
+  "metaDescription": "Aprende a leer las cuatro filas de puntos bajo la luz de neón/LED para comprobar a simple vista si el plato gira exactamente a 0%, +3.3%, +6% o -3.3%.",
+  "primaryKeyword": "puntos estroboscopicos plato giradiscos",
+  "secondaryKeywords": [
+    "puntos estroboscopicos plato giradiscos guia",
+    "puntos estroboscopicos plato giradiscos paso a paso",
+    "puntos estroboscopicos plato giradiscos dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver puntos estroboscopicos plato giradiscos en cabina DJ.",
+  "amazonBrandsModels": [
+    "Audio-Technica AT-LP140XP"
+  ],
+  "gearSpecBadge": {
+    "category": "Física y Calibración de Giradiscos DJ",
+    "connectivity": "Iluminación estroboscópica LED/Neón sobre borde del plato de aluminio",
+    "softwareOrFormat": "Lectura óptica de velocidad a 33 1/3 y 45 RPM",
+    "idealVenue": "Cabinas de vinilo, sistemas DVS y calibración de pitch en casa o club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los puntos estroboscópicos grabados en el borde del plato sirven para comprobar ópticamente la exactitud de la velocidad de giro (33 1/3 o 45 RPM) y la calibración del fader de pitch. Bajo la luz roja o azul parpadeante de la torre de encendido, cuando una de las cuatro filas de puntos parece quedarse completamente quieta, significa que el plato gira exactamente al porcentaje indicado (+6%, +3,3%, 0% o -3,3%).",
+  "products": [
+    {
+      "name": "Audio-Technica AT-LP140XP",
+      "badge": "Giradiscos Direct Drive con Estrobo",
+      "bestFor": "DJs que buscan un plato de tracción directa fiable con lectura estroboscópica clásica y alto par",
+      "priceRange": "460 - 520 € / $499 - $549",
+      "keySpecs": [
+        "Motor de tracción directa de alto par (2,2 kgf·cm) con plato de aluminio fundido",
+        "Borde estroboscópico de 4 filas iluminado por LED de alta visibilidad",
+        "Fader de pitch con rangos seleccionables de ±8%, ±16% y ±24% y botón Quartz Lock",
+        "Brazo en S profesional con ajuste de altura (VTA), contrapeso y anti-skating"
+      ],
+      "pros": [
+        "Permite verificar al instante la estabilidad del motor y la calibración del pitch ±8%",
+        "Excelente aislamiento frente a vibraciones en cabinas domésticas o bares"
+      ],
+      "cons": [
+        "No incluye previo Phono integrado (requiere entrada Phono en mesa de mezclas o amplificador)"
+      ],
+      "analysis": "El Audio-Technica AT-LP140XP conserva intacta la herencia visual del clásico Technics SL-1200/1210: su borde de aluminio macizo incorpora las cuatro filas de puntos estroboscópicos iluminadas desde la torre del interruptor de encendido. Gracias a su botón de bloqueo por cuarzo (Quartz Lock), puedes comprobar en segundos que la fila principal de puntos gruesos permanece clavada sin oscilar, confirmando que el motor mantiene exactamente las 33 1/3 RPM antes de poner la aguja sobre el vinilo.",
+      "queryES": "Audio-Technica AT-LP140XP",
+      "queryUS": "Audio-Technica AT-LP140XP"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-efecto-estroboscopico",
+      "heading": "1. Cómo funciona el efecto óptico del estroboscopio en un plato",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parece magia que unos puntos metálicos girando a 33 revoluciones por minuto parezcan congelados en el aire. El fenómeno se debe a la persistencia visual combinada con una luz que parpadea a una frecuencia fija muy rápida (normalmente 50 Hz o 60 Hz sincronizados a la red eléctrica o a un oscilador de cuarzo).",
+        "Cada vez que la luz estroboscópica se enciende, un punto concreto ha avanzado exactamente la distancia necesaria para ocupar el lugar del punto anterior. Si la velocidad del motor es precisa, tu cerebro ve los puntos completamente inmóviles; si el plato corre más rápido, los puntos parecen desplazarse hacia delante; si gira más lento, retroceden."
+      ]
+    },
+    {
+      "id": "significado-de-las-cuatro-filas-de-puntos",
+      "heading": "2. Qué significa cada una de las 4 filas de puntos (de arriba a abajo)",
+      "level": 2,
+      "paragraphs": [
+        "El diseño clásico popularizado por Technics y adoptado por la mayoría de platos DJ profesionales (Audio-Technica AT-LP140XP, Pioneer PLX-1000, Reloop RP-7000 MK2) divide el borde del plato en cuatro anillos horizontales de puntos de distinto tamaño y separación.",
+        "Cada anillo está calculado matemáticamente para quedarse estático a un porcentaje concreto de variación del pitch, independientemente de si tienes seleccionado 33 1/3 RPM o 45 RPM (siempre que la relación de frecuencia del estrobo esté calibrada para ello, aunque la lectura estándar de 0% aplica a ambos modos)."
+      ],
+      "bullets": [
+        "Fila superior (puntos pequeños): se detiene al +6% de pitch.",
+        "Segunda fila (puntos medianos): se detiene al +3,3% de pitch.",
+        "Tercera fila (puntos grandes y gruesos): se detiene exactamente al 0% (velocidad nominal perfecta).",
+        "Fila inferior (puntos pequeños): se detiene al -3,3% de pitch."
+      ]
+    },
+    {
+      "id": "tabla-lectura-puntos-estroboscopicos",
+      "heading": "3. Guía rápida de lectura estroboscópica y diagnóstico del motor",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla cuando compres un giradiscos de segunda mano o cuando notes que dos discos pierden el cuadre demasiado rápido en una cabina."
+      ],
+      "table": {
+        "caption": "Interpretación visual de las 4 filas de puntos estroboscópicos en giradiscos DJ",
+        "headers": [
+          "Fila en el borde del plato",
+          "Tamaño del punto",
+          "Porcentaje donde debe quedar fija",
+          "Qué compruebas con ella"
+        ],
+        "rows": [
+          [
+            "1ª Fila (arriba)",
+            "Pequeño",
+            "+6,0%",
+            "Precisión del extremo positivo del fader de pitch"
+          ],
+          [
+            "2ª Fila",
+            "Mediano",
+            "+3,3%",
+            "Linealidad intermedia en aceleración"
+          ],
+          [
+            "3ª Fila (principal)",
+            "Grande / Grueso",
+            "0,0% (Quartz Lock)",
+            "Estabilidad exacta a 33 1/3 y 45 RPM sin fluctuación (Wow & Flutter)"
+          ],
+          [
+            "4ª Fila (abajo)",
+            "Pequeño",
+            "-3,3%",
+            "Precisión del recorrido negativo del fader de pitch"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-comprobar-pitch-y-doble-cero",
+      "heading": "4. Cómo detectar un fader de pitch descalibrado o con 'doble cero'",
+      "level": 2,
+      "paragraphs": [
+        "En giradiscos clásicos con fader analógico (como los Technics SL-1200 MK2 tras años de uso), uno de los fallos más habituales es el llamado 'doble cero': mueves el pitch un par de milímetros fuera del clic central de 0% y el plato pega un salto de velocidad o marca otro punto cero fuera de sitio.",
+        "Para detectarlo, pon el pitch al 0% y observa la tercera fila (puntos gruesos): debe estar quieta. Después desliza el fader muy despacio hacia +3,3%, +6% y -3,3%. Si los puntos correspondientes se detienen cuando la marca del fader coincide con esos números y avanzan de forma continua sin saltos bruscos, tu pitch está sano."
+      ],
+      "callout": {
+        "label": "Ojo con los rangos ±16% y ±24%",
+        "text": "Las cuatro filas de puntos estroboscópicos están calculadas asumiendo el rango clásico de ±8% (o ±10%). Si activas el multiplicador de rango a ±16% o ±50% en un plato moderno, la escala física del fader cambia y los puntos de +3,3% y +6% seguirán correspondiendo a esa velocidad real del motor, pero ya no coincidirán con las marcas impresas junto al fader."
+      }
+    },
+    {
+      "id": "sirven-para-algo-hoy-en-dia",
+      "heading": "5. ¿Siguen siendo útiles hoy con vinilos de código de tiempo (DVS)?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque pinches con Serato DJ Pro, Rekordbox DVS o Traktor Scratch viendo el BPM exacto en la pantalla del portátil, los puntos estroboscópicos siguen siendo el chivato más rápido de salud mecánica del giradiscos.",
+        "Si el LED del software muestra que el BPM baila constantemente (por ejemplo, oscila entre 124,8 y 125,3 sin tocar el plato), mirar el borde estroboscópico te confirmará al instante si el problema es un motor sucio, un fader de pitch desgastado o simplemente un vinilo ligeramente alabeado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los puntos del plato siguen moviéndose ligeramente aunque el pitch esté en 0%?",
+      "answer": "Si tu plato tiene botón Quartz Lock, actívalo para forzar el bloqueo a 0%. Si aun así los puntos gruesos avanzan o retroceden de forma constante, o si el plato no tiene Quartz Lock y el potenciómetro interno VR301 está desajustado, necesita una calibración sencilla del circuito de control de velocidad."
+    },
+    {
+      "question": "¿Los puntos estroboscópicos funcionan bajo una luz normal de habitación?",
+      "answer": "No con precisión, y menos con bombillas LED modernas de corriente continua. El efecto solo funciona bajo la luz de la torre estroboscópica del propio giradiscos, que parpadea a la frecuencia exacta de referencia (50/60 Hz o frecuencia de cuarzo interna)."
+    },
+    {
+      "question": "¿Por qué algunos giradiscos DJ modernos ya no tienen puntos en el borde?",
+      "answer": "Algunos modelos contemporáneos orientados a scratch o diseño minimalista (como ciertos Reloop RP-8000 o Pioneer PLX-CRSS12 en modo digital) prescinden del borde con puntos porque muestran el porcentaje exacto de pitch en una pantalla OLED o directamente en el software DVS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

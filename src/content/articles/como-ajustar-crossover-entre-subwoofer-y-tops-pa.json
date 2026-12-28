@@ -1,0 +1,193 @@
+{
+  "id": 132,
+  "slug": "como-ajustar-crossover-entre-subwoofer-y-tops-pa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Cómo Ajustar la Frecuencia de Crossover (80–120 Hz) entre Subwoofer y Tops",
+  "metaDescription": "Descarga a tus tops de 12\" de reproducir subgraves para ganar hasta +6 dB de claridad y evitar cancelaciones de fase en la pista.",
+  "primaryKeyword": "ajustar crossover subwoofer tops pa",
+  "secondaryKeywords": [
+    "ajustar crossover subwoofer tops pa guia",
+    "ajustar crossover subwoofer tops pa paso a paso",
+    "ajustar crossover subwoofer tops pa dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ajustar crossover subwoofer tops pa en cabina DJ.",
+  "amazonBrandsModels": [
+    "Alto Professional TS15S",
+    "Alto Professional TS412"
+  ],
+  "gearSpecBadge": {
+    "category": "Acústica y Ajuste de PA Activo",
+    "connectivity": "XLR Thru / High-Pass Out entre Subwoofer y Tops",
+    "softwareOrFormat": "Filtro Linkwitz-Riley 24 dB/octava entre 80 Hz y 120 Hz",
+    "idealVenue": "Eventos móviles, bodas, salas medianas, terrazas y carpas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1451,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ],
+  "directAnswer": "El punto de crossover ideal entre un subwoofer PA activo y dos altavoces tops de 10 o 12 pulgadas suele situarse entre 90 Hz y 100 Hz (80 Hz para tops de 15\"). Activar el filtro paso alto (HPF) en los tops evita que desperdicien potencia intentando reproducir subgraves, liberando hasta +6 dB de margen limpio en voces y medios y evitando cancelaciones de fase en la pista.",
+  "products": [
+    {
+      "name": "Alto Professional TS15S",
+      "badge": "Subwoofer con DSP de Cruce",
+      "bestFor": "DJs móviles que necesitan un subwoofer de 15 pulgadas con salidas filtradas paso alto integradas",
+      "priceRange": "549 - 629 € / $599 - $649",
+      "keySpecs": [
+        "Altavoz activo de 15 pulgadas con 2.500 W pico y 1.250 W RMS",
+        "Salidas XLR High-Pass dedicadas con corte fijo optimizado para tops",
+        "Selector de polaridad (0° / 180°) y 3 modos de ecualización DSP (Live, DJ, EQ Off)",
+        "Carcasa de madera MDF reforzada con vaso superior M20 para barra de satélite"
+      ],
+      "pros": [
+        "Envía la señal ya filtrada por encima de 80–100 Hz hacia los tops sin procesador externo",
+        "El botón de inversión de fase ayuda a sumar graves al instante según la sala"
+      ],
+      "cons": [
+        "Pesa 39,5 kg, por lo que conviene moverlo con carrito o entre dos personas"
+      ],
+      "analysis": "El Alto Professional TS15S simplifica enormemente la gestión del crossover en eventos móviles. Al conectar tu mesa de mezclas a las entradas del TS15S y sacar los cables XLR desde sus salidas filtradas hacia los tops, el propio DSP interno se encarga de enviar las frecuencias por debajo de 100 Hz al cono de 15 pulgadas y liberar a los satélites superiores de cualquier esfuerzo innecesario en subgraves.",
+      "queryES": "Alto Professional TS15S subwoofer activo",
+      "queryUS": "Alto Professional TS15S powered subwoofer"
+    },
+    {
+      "name": "Alto Professional TS412",
+      "badge": "Top de 12\" con Modo Sub",
+      "bestFor": "Acompañar a uno o dos subwoofers en eventos de hasta 250 personas con máxima claridad vocal",
+      "priceRange": "399 - 449 € / $399",
+      "keySpecs": [
+        "Altavoz activo de 12 pulgadas de 2.500 W pico (1.250 W RMS)",
+        "DSP integrado con selector de tamaño de subwoofer emparejado (10\", 12\", 15\", 18\")",
+        "Mezclador trasero de 2 canales combo XLR/TRS + Bluetooth TWS",
+        "Respuesta en frecuencia de 53 Hz a 20 kHz (-3 dB)"
+      ],
+      "pros": [
+        "El ajuste 'Sub Size' en su menú o app adapta automáticamente su filtro paso alto interno",
+        "Peso contenido de 15 kg ideal para montar sobre barra o trípode"
+      ],
+      "cons": [
+        "Sin subwoofer externo, su respuesta por debajo de 55 Hz es limitada para música urbana o techno"
+      ],
+      "analysis": "El Alto Professional TS412 destaca por incorporar en su DSP trasero un selector específico llamado Sub Size. Si lo usas solo, trabaja en rango completo; pero al emparejarlo con un sub de 15 o 18 pulgadas, basta con activar ese ajuste para que el TS412 corte sus propios graves por debajo de la frecuencia exacta y entregue medios y agudos cristalinos sin distorsionar el woofer.",
+      "queryES": "Alto Professional TS412 altavoz activo",
+      "queryUS": "Alto Professional TS412 powered speaker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-crossover-y-por-que-importa",
+      "heading": "1. Qué es el crossover y por qué no debes dejar los tops en rango completo",
+      "level": 2,
+      "paragraphs": [
+        "Un crossover (divisor de frecuencias) separa el espectro sonoro en dos zonas: envía las frecuencias más profundas (por debajo de 80–120 Hz) al subwoofer, y las frecuencias medias y agudas (por encima de ese punto) a los altavoces superiores o tops. El error más habitual en DJs móviles es conectar la controladora directamente a los tops en modo Full Range y sacar un puente hacia el sub sin activar ningún filtro.",
+        "Cuando un top de 10 o 12 pulgadas intenta reproducir subgraves de 45 Hz a alto volumen, su cono realiza excursiones físicas enormes que consumen el 70 % de la potencia de su amplificador interno. Esto dispara el limitador del altavoz mucho antes de tiempo, ensucia la claridad de las voces y genera cancelaciones acústicas en la pista porque tanto el sub como el top están emitiendo las mismas ondas graves desde posiciones distintas."
+      ],
+      "bullets": [
+        "Al cortar los subgraves en los tops (High-Pass Filter), el woofer de 12 pulgadas se mueve mucho menos y reproduce las frecuencias medias con mayor precisión.",
+        "Ganarás entre +3 dB y +6 dB de presión sonora útil antes de que parpadee la luz roja de Clip/Limit."
+      ]
+    },
+    {
+      "id": "tabla-frecuencias-crossover-segun-top-y-sub",
+      "heading": "2. Tabla de frecuencias recomendadas según tamaño de Tops y Subwoofer",
+      "level": 2,
+      "paragraphs": [
+        "No existe una cifra única válida para todos los equipos. Cuanto más pequeño es el cono del altavoz superior, más arriba debes situar el corte para protegerlo. Usa esta tabla como punto de partida fiable en tus montajes:"
+      ],
+      "table": {
+        "caption": "Punto de cruce (Crossover) recomendado según combinación de altavoces PA",
+        "headers": [
+          "Tamaño de los Tops",
+          "Tamaño del Subwoofer",
+          "Frecuencia de Crossover ideal",
+          "Motivo acústico"
+        ],
+        "rows": [
+          [
+            "Tops de 8\" o Columnas",
+            "Subwoofer 12\" o 15\"",
+            "110 Hz – 120 Hz",
+            "Los conos pequeños pierden eficacia rápido bajo 110 Hz"
+          ],
+          [
+            "Tops de 10\"",
+            "Subwoofer 15\" o 18\"",
+            "100 Hz – 110 Hz",
+            "Equilibrio óptimo entre pegada del sub y claridad media"
+          ],
+          [
+            "Tops de 12\"",
+            "Subwoofer 15\" o 18\"",
+            "90 Hz – 100 Hz",
+            "El estándar más equilibrado para eventos DJ móviles"
+          ],
+          [
+            "Tops de 15\"",
+            "Subwoofer 18\"",
+            "80 Hz – 90 Hz",
+            "El top baja con soltura hasta 80 Hz sin solapar al sub de 18\""
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cableado-correcto-mesa-sub-tops",
+      "heading": "3. Cómo cablear correctamente mesa, subwoofer y tops paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El orden físico de los cables XLR determina si el filtro funciona o no. Salvo que utilices un procesador DSP externo (como un dbx DriveRack), la señal debe entrar primero al subwoofer y salir desde él hacia los altavoces superiores.",
+        "Conecta las salidas Master L y R de tu mesa o controladora a las entradas Input 1 y 2 del subwoofer (si solo llevas un sub para dos tops, entra en estéreo al sub para que sume ambos canales en mono). Después, conecta dos cables XLR desde las salidas etiquetadas como 'High-Pass Out' o 'Crossover Out' del subwoofer hacia la entrada de cada top. Evita usar la salida 'Thru' o 'Link' si quieres que los tops reciban la señal ya filtrada."
+      ]
+    },
+    {
+      "id": "ajuste-polaridad-y-fase-en-sala",
+      "heading": "4. El paso olvidado: comprobar el interruptor de fase (0° / 180°)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la frecuencia de corte perfecta en 100 Hz, puedes notar que al caminar por la pista los graves desaparecen de repente. Esto ocurre cuando la onda del subwoofer y la onda del top llegan a tus oídos desfasadas en la zona de transición (entre 80 y 120 Hz), restándose energía entre sí.",
+        "Casi todos los subwoofers activos incluyen un interruptor de polaridad (0° / 180°) o un dial de fase variable. Pon una pista con un bombo constante (como house o techno) a volumen medio, sitúate en el centro de la pista de baile y pide a alguien que cambie el interruptor de 0° a 180°. La posición correcta es siempre aquella en la que percibas más cuerpo, pegada y volumen en el pecho."
+      ],
+      "callout": {
+        "label": "Regla de oro para ajustar la ganancia entre Sub y Tops",
+        "text": "Nunca dejes que el subwoofer tape las voces. En música comercial y eventos, el subwoofer suele colocarse entre +2 dB y +4 dB por encima del nivel de los tops en graves, pero manteniendo la perilla de ganancia del sub en torno a las 12 en punto (0 dB nominales) como referencia inicial."
+      }
+    },
+    {
+      "id": "errores-comunes-en-montaje-pa",
+      "heading": "5. Tres errores habituales que arruinan el crossover en directo",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es duplicar filtros: activar el corte de 100 Hz en la salida del subwoofer y además activar el botón 'Sub' o 'High-Pass' en el propio top. Al sumar dos filtros de 24 dB/octava en cascada, creas un agujero sonoro enorme entre 80 y 130 Hz que deja las baterías sin pegada (punch).",
+        "El segundo error es separar físicamente dos subwoofers uno a cada lado de la cabina cuando la sala es estrecha, creando zonas de silencio de graves en el centro (efecto Power Alley). Si llevas dos subs, júntalos en el centro justo delante de tu mesa para ganar +6 dB de acoplamiento limpio. El tercer error es olvidar resetear el modo 'Club' o 'Bass Boost' de los tops tras un evento sin sub, lo que vuelve a inyectar graves innecesarios."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar solo un subwoofer con dos altavoces tops?",
+      "answer": "Sí, es la configuración estándar en eventos de hasta 150-200 personas. Como las frecuencias graves por debajo de 100 Hz son omnidireccionales y casi siempre están mezcladas en mono, basta con entrar por los dos canales L y R al subwoofer y enviar las dos salidas filtradas hacia tus tops izquierdo y derecho."
+    },
+    {
+      "question": "¿Qué hago si mi subwoofer solo tiene salida 'Link/Thru' sin filtro paso alto?",
+      "answer": "En ese caso la salida Thru envía la señal completa sin cortar. Para proteger los tops, busca en la parte trasera de tus altavoces superiores un interruptor llamado 'HPF', 'Monitor', 'Sub' o '100 Hz' y actívalo para que el propio top recorte sus subgraves internamente."
+    },
+    {
+      "question": "¿A qué frecuencia debo cortar si pincho reguetón, trap o drum & bass?",
+      "answer": "Entre 90 Hz y 100 Hz sigue siendo el punto más limpio para tops de 12 pulgadas. Subir el corte hasta 120 Hz o 140 Hz hace que el subwoofer empiece a reproducir frecuencias vocales graves y pierda definición en los subgraves de 40–60 Hz."
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": 188,
+  "slug": "como-usar-un-solo-subwoofer-vs-dos-subwoofers-acoplamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Un Subwoofer Central vs Dos Subwoofers Separados: Regla de Acoplamiento",
+  "metaDescription": "Evita los callejones de silencio (power alley) juntando dos subwoofers en el centro frente a separarlos en esquinas opuestas.",
+  "primaryKeyword": "uno vs dos subwoofers dj acoplamiento",
+  "secondaryKeywords": [
+    "uno vs dos subwoofers dj acoplamiento guia",
+    "uno vs dos subwoofers dj acoplamiento paso a paso",
+    "uno vs dos subwoofers dj acoplamiento dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver uno vs dos subwoofers dj acoplamiento en cabina DJ.",
+  "amazonBrandsModels": [
+    "JBL EON718S"
+  ],
+  "gearSpecBadge": {
+    "category": "Acústica PA y Subgraves para DJ",
+    "connectivity": "XLR balanceado con filtro paso alto (HPF 80-100 Hz)",
+    "softwareOrFormat": "Acoplamiento acústico y control de fase en sala",
+    "idealVenue": "Salones de bodas, carpas, terrazas y pistas de baile de 80 a 300 personas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si trabajas con dos subwoofers activos, juntarlos físicamente uno al lado del otro en el centro de la pista (acoplamiento mutuo) suele sonar mucho más uniforme y con hasta +6 dB de ganancia efectiva que separarlos debajo de cada altavoz izquierdo y derecho. Separar dos subwoofers más de dos metros crea zonas de cancelación acústica llamadas callejones de silencio o power alley.",
+  "products": [
+    {
+      "name": "JBL EON718S",
+      "badge": "Subwoofer 18\" con Inversión de Polaridad",
+      "bestFor": "DJs móviles que buscan subgraves profundos con DSP integrado para alinear fase y retardo",
+      "priceRange": "849 - 949 € / $899 - $999",
+      "keySpecs": [
+        "Woofer de 18 pulgadas con amplificador Clase D de 1500 W pico (750 W RMS)",
+        "Respuesta en frecuencia hasta 31 Hz (-10 dB) y SPL máximo de 131 dB",
+        "DSP dbx integrado con inversión de polaridad, crossover configurable y retardo de tiempo",
+        "Dos entradas combo XLR/TRS y dos salidas Thru para enlazar satélites o segundo sub"
+      ],
+      "pros": [
+        "El ajuste de retardo (delay) y polaridad en su pantalla trasera facilita configuraciones cardioides o centrales",
+        "Presión sonora sobresaliente para pistas de hasta 200 personas con un solo cajón"
+      ],
+      "cons": [
+        "Peso de 37 kg que recomienda usar plataforma con ruedas o funda acolchada para transportarlo"
+      ],
+      "analysis": "El JBL EON718S es un excelente ejemplo de subwoofer moderno preparado para aplicar correctamente las reglas de acoplamiento. Además de bajar hasta los 31 Hz reales, incluye en su panel trasero control de polaridad y retardo en milisegundos, dos herramientas clave si algún día decides montar dos unidades juntas en el centro o probar un arreglo cardioide para limpiar el escenario.",
+      "queryES": "JBL EON718S subwoofer",
+      "queryUS": "JBL EON718S powered subwoofer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-separar-dos-subwoofers-causa-cancelaciones",
+      "heading": "1. El error clásico: un subwoofer debajo de cada trípode L/R",
+      "level": 2,
+      "paragraphs": [
+        "Por pura estética simétrica, la mayoría de DJs móviles coloca un subwoofer a la izquierda de la cabina y otro a la derecha, justo debajo de cada altavoz de medios-agudos montado en barra. Aunque visualmente queda limpio, acústicamente es la peor disposición posible para las frecuencias comprendidas entre 40 Hz y 100 Hz.",
+        "Una onda de 60 Hz mide unos 5,7 metros de longitud. Cuando dos subwoofers están separados cuatro o cinco metros entre sí, sus ondas llegan al público en distintos instantes de tiempo según dónde esté cada persona. En el eje central de la pista ambas ondas se suman, generando un pico excesivo de graves (el llamado power alley), pero a pocos pasos hacia los laterales las ondas llegan desfasadas 180 grados y se cancelan entre sí, dejando zonas donde el bombo prácticamente desaparece."
+      ],
+      "bullets": [
+        "Efecto power alley: exceso de graves en el pasillo central de la pista.",
+        "Zonas muertas laterales: invitados que escuchan los agudos fuertes pero cero pegada.",
+        "Mayor desperdicio de potencia del amplificador intentando compensar las cancelaciones."
+      ]
+    },
+    {
+      "id": "la-regla-del-acoplamiento-mutuo-en-el-centro",
+      "heading": "2. La regla de acoplamiento: por qué juntarlos en el centro suma hasta +6 dB",
+      "level": 2,
+      "paragraphs": [
+        "Cuando colocas dos subwoofers idénticos pegados uno junto al otro en el centro —por ejemplo, justo debajo de tu mesa DJ o centrados delante de la cabina—, ambos altavoces quedan separados por menos de un cuarto de longitud de onda. Para las frecuencias graves, las dos cajas pasan a comportarse físicamente como una única fuente acústica más grande.",
+        "Al acoplarse de este modo, la presión sonora se suma de forma coherente y obtienes hasta +6 dB de rendimiento extra en comparación con un solo subwoofer (3 dB por duplicar la potencia eléctrica y otros 3 dB por el acoplamiento mutuo de los conos). Además, la dispersión horizontal se vuelve uniforme en toda la pista, eliminando los huecos de silencio."
+      ],
+      "callout": {
+        "label": "Truco rápido si no puedes ponerlos en el centro",
+        "text": "Si la puerta del salón o el diseño de tu cabina te impide juntar los dos subwoofers en el centro, colócalos juntos en una sola esquina o lado de la pista (esquina izquierda + izquierda) y deja los dos altavoces superiores en sus trípodes L/R habituales. Los subgraves son omnidireccionales y el oído humano no localiza de dónde vienen por debajo de 80 Hz."
+      }
+    },
+    {
+      "id": "un-solo-subwoofer-potente-vs-dos-pequenos",
+      "heading": "3. ¿Un subwoofer grande de 18\" o dos de 15\" acoplados?",
+      "level": 2,
+      "paragraphs": [
+        "Esta duda surge siempre al planificar la furgoneta o el maletero. En términos de presión sonora máxima y extensión profunda hasta 32–35 Hz, un único subwoofer profesional de 18 pulgadas colocado en el suelo cerca de una pared sólida puede competir muy bien con dos subwoofers de 15 pulgadas de gama básica.",
+        "Sin embargo, dos subwoofers de 15 pulgadas acoplados en el centro ofrecen dos ventajas logísticas enormes: pesan menos por bulto individual para cargar solo sin dañarte la espalda, y te permiten llevar únicamente uno a bodas pequeñas o cócteles y sumar el segundo cuando el evento supera los 120 asistentes."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-colocacion-subwoofers",
+      "heading": "4. Comparativa práctica según colocación en pista",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume qué ocurre acústicamente en la pista según el número de cajas y su ubicación física respecto a los altavoces principales."
+      ],
+      "table": {
+        "caption": "Comportamiento acústico de subwoofers según configuración en evento DJ",
+        "headers": [
+          "Configuración",
+          "Ganancia acústica",
+          "Cobertura en pista",
+          "Riesgo de cancelación",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "1 subwoofer centrado (o en esquina)",
+            "Base (0 dB ref.)",
+            "Muy uniforme y predecible",
+            "Nulo entre subs (solo rebotes de sala)",
+            "Ideal para eventos de 50 a 120 personas"
+          ],
+          [
+            "2 subwoofers juntos en el centro",
+            "+6 dB reales acoplados",
+            "Amplia y homogénea sin huecos",
+            "Mínimo en toda la zona de baile",
+            "La mejor configuración posible con 2 cajas"
+          ],
+          [
+            "2 subwoofers juntos a un lado",
+            "+6 dB reales acoplados",
+            "Homogénea, algo más intensa en ese lado",
+            "Muy bajo si el crossover está a 80–90 Hz",
+            "Excelente alternativa si la mesa ocupa el centro"
+          ],
+          [
+            "2 subwoofers separados L/R (> 3 m)",
+            "Irregular (+6 dB en centro, -10 dB fuera)",
+            "Callejón central fuerte y laterales vacíos",
+            "Alto (power alley marcado)",
+            "Evitar salvo que uses barras de distancia obligatorias"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-de-fase-y-cruce-crossover",
+      "heading": "5. Cómo ajustar el crossover y la polaridad para que sumen",
+      "level": 2,
+      "paragraphs": [
+        "Juntar dos subwoofers en el centro solo funciona si ambos empujan el aire en la misma dirección al mismo tiempo. Comprueba siempre que el interruptor de polaridad (0° / 180°) esté en la misma posición en las dos cajas, que el volumen trasero sea idéntico y que ambos reciban la señal mono sumada (L+R) o el mismo canal si trabajan en paralelo.",
+        "Respecto al filtro divisor (crossover), sitúa el corte entre 80 Hz y 100 Hz y activa el filtro paso alto (HPF) en tus altavoces superiores. De este modo, las cajas de 10 o 12 pulgadas dejan de esforzarse reproduciendo graves profundos y ganan claridad vocal inmediata."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si pongo un solo subwoofer a un lado de la cabina sonará descompensado el estéreo?",
+      "answer": "No. Las frecuencias por debajo de 80 o 90 Hz tienen longitudes de onda tan largas que el oído humano no percibe de qué dirección provienen. Si los dos altavoces superiores están en sus trípodes L/R, la imagen estéreo de voces e instrumentos seguirá intacta."
+    },
+    {
+      "question": "¿Qué distancia máxima puede haber entre dos subwoofers para que sigan acoplados?",
+      "answer": "Para mantener el acoplamiento mutuo hasta los 100 Hz, los centros acústicos de ambos subwoofers deberían estar a menos de 85 centímetros entre sí, es decir, literalmente pegados uno junto al otro."
+    },
+    {
+      "question": "¿Puedo apilar dos subwoofers uno encima del otro en vertical?",
+      "answer": "Sí, apilarlos en vertical (uno sobre otro) también los mantiene acoplados acústicamente, ahorra espacio en el suelo y mantiene el refuerzo del piso. Solo asegúrate de sujetarlos con cincha si hay vibración intensa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

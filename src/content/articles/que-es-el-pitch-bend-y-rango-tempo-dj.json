@@ -1,0 +1,176 @@
+{
+  "id": 101,
+  "slug": "que-es-el-pitch-bend-y-rango-tempo-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Qué Es el Pitch Bend, Rango de Tempo (±6%, ±10%, Wide) y Master Tempo",
+  "metaDescription": "Aprende por qué elegir un rango de pitch estrecho mejora tu precisión al cuadrar BPM y cómo el Key Lock evita voces agudas antinaturales.",
+  "primaryKeyword": "que es pitch bend rango tempo dj",
+  "secondaryKeywords": [
+    "que es pitch bend rango tempo dj guia",
+    "que es pitch bend rango tempo dj paso a paso",
+    "que es pitch bend rango tempo dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver que es pitch bend rango tempo dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Hercules DJControl Inpulse 500"
+  ],
+  "gearSpecBadge": {
+    "category": "Fundamentos de Beatmatching",
+    "connectivity": "Fader de tempo (Pitch) y aro de jog wheel",
+    "softwareOrFormat": "Rekordbox, Serato DJ, Traktor, CDJ y giradiscos",
+    "idealVenue": "Cualquier cabina DJ doméstica o profesional"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pitch Bend es un empujón o frenado temporal de la pista usando el borde del jog wheel para alinear dos bombos que ya están a la misma velocidad pero desfasados. El rango de tempo (±6%, ±10%, ±16% o Wide) determina cuánto varía el BPM al mover el fader de pitch: cuanto menor es el rango, mayor precisión fina tendrás. El Master Tempo (Key Lock) mantiene el tono musical original aunque aceleres o frenes la canción.",
+  "products": [
+    {
+      "name": "Hercules DJControl Inpulse 500",
+      "badge": "Faders de Tempo Largos en Gama Media",
+      "bestFor": "DJs que buscan faders de pitch de buen recorrido y guías luminosas para aprender a cuadrar de oído",
+      "priceRange": "289 - 315 € / $299 - $329",
+      "keySpecs": [
+        "Faders de tempo de largo recorrido con LED de dirección Beatmatch Guide",
+        "Jog wheels capacitivos de 5,5 pulgadas con aro lateral preciso para pitch bend",
+        "Compatibilidad nativa con Serato DJ Lite/Pro y DJUCED",
+        "Salidas Master balanceadas en doble Jack 6,35 mm TRS y RCA"
+      ],
+      "pros": [
+        "Recorrido de pitch más largo que el de la mayoría de controladoras compactas",
+        "Construcción robusta con placa metálica central y patas plegables para elevar la cabina"
+      ],
+      "cons": [
+        "Requiere licencia de pago si quieres desbloquear Serato DJ Pro completo"
+      ],
+      "analysis": "La Hercules DJControl Inpulse 500 facilita enormemente entender la relación entre el fader de tempo y el pitch bend. Sus faders de pitch ofrecen un recorrido generoso que permite ajustes de décimas de BPM sin saltos bruscos, mientras que las flechas luminosas integradas junto al deslizador enseñan visualmente hacia dónde mover el tempo cuando estás entrenando el oído.",
+      "queryES": "Hercules DJControl Inpulse 500",
+      "queryUS": "Hercules DJControl Inpulse 500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-pitch-bend-en-cabina",
+      "heading": "1. Qué es el Pitch Bend y en qué se diferencia del fader de tempo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cuadras dos canciones de oído, primero igualas su velocidad en BPM moviendo el fader deslizante de tempo (Pitch Fader). Sin embargo, aunque ambos temas marquen exactamente 128,0 BPM, es muy frecuente que el bombo de la canción entrante suene unas milésimas de segundo adelantado o atrasado respecto al tema principal.",
+        "Ahí entra en juego el Pitch Bend. Consiste en acelerar o frenar momentáneamente la reproducción girando el aro lateral del jog wheel (o pulsando los botones Pitch Bend + / - en algunos equipos) hasta que ambos golpes coincidan en el tiempo. En cuanto sueltas el borde del jog, la pista vuelve exactamente a la velocidad fija marcada por el fader de tempo."
+      ],
+      "bullets": [
+        "Girar el aro en sentido horario acelera brevemente la canción (para alcanzar al tema que suena).",
+        "Girar en sentido antihorario la frena momentáneamente (si el tema entrante se está adelantando)."
+      ]
+    },
+    {
+      "id": "rango-de-tempo-6-10-16-wide",
+      "heading": "2. Rango de tempo (±6%, ±10%, ±16% y Wide): por qué importa la precisión",
+      "level": 2,
+      "paragraphs": [
+        "El botón Tempo Range cambia la escala matemática que recorre el fader de pitch desde su extremo superior hasta el inferior. Si tienes el rango ajustado en ±6%, todo el recorrido físico del deslizador solo varía la velocidad entre un -6% y un +6%. En un tema de 125 BPM, eso significa moverse entre 117,5 y 132,5 BPM, otorgándote una resolución milimétrica para clavar décimas de BPM en mezclas largas de house o techno.",
+        "Por el contrario, si seleccionas el rango Wide (±100% en reproductores digitales o ±50% en ciertas controladoras), un desplazamiento mínimo de apenas dos milímetros con el dedo puede saltar de 125 a 129 BPM de golpe, haciendo casi imposible mantener dos canciones cuadradas sin usar Sync."
+      ],
+      "callout": {
+        "label": "Configuración recomendada antes de empezar tu sesión",
+        "text": "Deja siempre tus decks en ±6% u ±8% si mezclas música electrónica de BPM similar. Sube a ±10% o ±16% únicamente cuando necesites dar un salto grande de estilo, por ejemplo al pasar de 100 BPM de reggaetón a 124 BPM de house."
+      }
+    },
+    {
+      "id": "tabla-rangos-de-pitch-resolucion",
+      "heading": "3. Tabla práctica de rangos de pitch según género y equipo",
+      "level": 2,
+      "paragraphs": [
+        "En esta tabla puedes ver cuánto cambia el BPM real en una pista base de 125 BPM según el rango seleccionado, junto con el escenario donde conviene activar cada escala."
+      ],
+      "table": {
+        "caption": "Equivalencia práctica de rangos de tempo sobre un tema de 125 BPM",
+        "headers": [
+          "Rango de Tempo",
+          "BPM mínimo / máximo (base 125)",
+          "Precisión en fader",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "±6%",
+            "117,5 – 132,5 BPM",
+            "Máxima (ideal en faders cortos)",
+            "House, Techno, Trance y mezclas largas de oído"
+          ],
+          [
+            "±8% (clásico Technics)",
+            "115,0 – 135,0 BPM",
+            "Muy alta",
+            "Referencia tradicional en giradiscos y clubs"
+          ],
+          [
+            "±10%",
+            "112,5 – 137,5 BPM",
+            "Equilibrada",
+            "Uso mixto comercial, Pop, Tech House y Disco"
+          ],
+          [
+            "±16%",
+            "105,0 – 145,0 BPM",
+            "Media-baja",
+            "Transiciones de formato abierto (Urbano a Electrónica)"
+          ],
+          [
+            "Wide (±50% / ±100%)",
+            "0 – 250 BPM",
+            "Muy baja",
+            "Efectos creativos de frenado o saltos extremos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-master-tempo-key-lock",
+      "heading": "4. Qué es el Master Tempo (Key Lock) y cuándo conviene apagarlo",
+      "level": 2,
+      "paragraphs": [
+        "En un giradiscos de vinilo analógico, acelerar un disco un 8% no solo sube su velocidad, sino que también vuelve la voz más aguda (efecto ardilla) y cambia la tonalidad armónica de la melodía. El Master Tempo —llamado Key Lock en Serato y Traktor— aplica un algoritmo digital de estiramiento temporal en tiempo real que desvincula la velocidad del tono.",
+        "Gracias al Master Tempo puedes subir una pista de 120 a 126 BPM manteniendo las voces naturales y conservando la nota musical para mezclar en clave armónica. Sin embargo, si fuerzas el tempo más allá de un ±8% o ±10%, el algoritmo empieza a generar artefactos metálicos en los bombos y platillos; en saltos tan bruscos o al hacer scratch rápido suele sonar más limpio desactivar el Master Tempo."
+      ]
+    },
+    {
+      "id": "consejos-controladoras-faders-cortos",
+      "heading": "5. Cómo compensar faders cortos en controladoras compactas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs que practican en controladoras portátiles (donde el fader de pitch mide apenas 45 o 60 milímetros frente a los 100 milímetros de un CDJ-3000) se frustran porque no logran clavar la décima exacta. La solución inmediata es bajar el rango a ±6% en las preferencias del software.",
+        "De este modo duplicas la resolución física útil de ese pequeño deslizador y puedes dejar la mezcla estable durante varios minutos apoyándote solo en toques sutiles de pitch bend sobre el aro del jog wheel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no funciona el Pitch Bend si toco la parte superior del jog wheel?",
+      "answer": "Si el modo Vinyl está activado, la superficie superior detiene o rasca el audio. Para hacer Pitch Bend en modo Vinyl debes girar siempre el borde lateral exterior del plato, o bien desactivar el modo Vinyl para convertir todo el jog en aro de tempo."
+    },
+    {
+      "question": "¿Es malo dejar el Master Tempo siempre encendido?",
+      "answer": "Para variaciones normales de entre ±0,5% y ±6% es totalmente recomendable dejarlo encendido porque protege la afinación de voces e instrumentos. Solo conviene apagarlo al hacer scratch o cuando cambias el BPM más de un 10% y notas degradación digital en los graves."
+    },
+    {
+      "question": "¿Por qué cambia la escala de ±6% a ±10% si no toqué nada?",
+      "answer": "Algunas controladoras combinan la función Tempo Range con el botón Shift + Master Tempo. Es fácil cambiar de rango accidentalmente al intentar activar o desactivar el bloqueo de tono; revisa siempre el indicador en pantalla antes de empezar una transición."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

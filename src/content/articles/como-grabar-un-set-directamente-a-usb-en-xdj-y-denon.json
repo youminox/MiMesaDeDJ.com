@@ -1,0 +1,193 @@
+{
+  "id": 201,
+  "slug": "como-grabar-un-set-directamente-a-usb-en-xdj-y-denon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-autonomos-reproductores",
+  "title": "Cómo Grabar tu Sesión en WAV Directamente al USB en XDJ y Prime",
+  "metaDescription": "Ajusta el nivel de grabación Master para evitar distorsión digital, entiende el corte de archivos por tamaño en FAT32 y normaliza después.",
+  "primaryKeyword": "grabar set en usb xdj denon",
+  "secondaryKeywords": [
+    "grabar set en usb xdj denon guia",
+    "grabar set en usb xdj denon paso a paso",
+    "grabar set en usb xdj denon dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver grabar set en usb xdj denon en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ XDJ-RX3",
+    "Denon DJ SC LIVE 4"
+  ],
+  "gearSpecBadge": {
+    "category": "Grabación Interna WAV sin Ordenador",
+    "connectivity": "Puerto USB-A frontal / superior (FAT32 / exFAT)",
+    "softwareOrFormat": "Audio PCM sin comprimir WAV 16-bit / 44,1 kHz (o 24-bit)",
+    "idealVenue": "Grabación de promos, radio shows, sesiones en directo y podcast"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1472,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar tu sesión en WAV directamente al USB en un sistema Pioneer XDJ (RX2, RX3, XZ, RR) o Denon Prime (Prime 4+, SC LIVE 4), inserta un pendrive rápido formateado en FAT32 o exFAT en el puerto USB 2 (en XDJ) o abre el menú Control Center / Source > Record (en Engine DJ), ajusta la ganancia de grabación para que los picos queden entre -6 dB y -3 dB y pulsa Master Rec.",
+  "products": [
+    {
+      "name": "Pioneer DJ XDJ-RX3 Sistema Todo-en-Uno",
+      "badge": "Grabación Directa por Botón Físico",
+      "bestFor": "DJs que graban sesiones en formato WAV con control de marca de pista (Track Mark) en un puerto USB dedicado",
+      "priceRange": "1.999 - 2.149 € / $2,099 - $2,199",
+      "keySpecs": [
+        "Puerto USB2 exclusivo junto al botón físico Master Rec y Track Mark en el panel superior",
+        "Grabación directa en WAV 16-bit / 44,1 kHz dentro de la carpeta PIONEER REC",
+        "El nivel de grabación depende de los vúmetros de canal y Master interno, no del potenciómetro Master Level",
+        "Pantalla táctil de 10,1 pulgadas para revisar la Biblioteca mientras grabas en segundo plano"
+      ],
+      "pros": [
+        "Botón dedicado en hardware que permite iniciar, parar o dividir pistas sin navegar por menús",
+        "El volumen físico que envías a tus monitores de casa no altera el nivel de la grabación"
+      ],
+      "cons": [
+        "El puerto USB2 de Pioneer exige formato FAT32 o HFS+, lo que divide archivos largos cada ~3 horas"
+      ],
+      "analysis": "El Pioneer DJ XDJ-RX3 convierte la grabación de maquetas y promos en una tarea de un solo toque gracias a su puerto USB2 dedicado en la esquina superior derecha. Al pulsar Master Rec, el sistema captura la mezcla estéreo antes del potenciómetro Master Level, lo que significa que puedes bajar tus monitores de estudio para no molestar en casa mientras el archivo WAV se registra con plena dinámica y nitidez.",
+      "queryES": "Pioneer DJ XDJ-RX3",
+      "queryUS": "Pioneer DJ XDJ-RX3"
+    },
+    {
+      "name": "Denon DJ SC LIVE 4 Sistema Standalone",
+      "badge": "Grabación Flexible en Engine DJ",
+      "bestFor": "DJs que quieren grabar sets largos sin cortes en discos exFAT y elegir la ruta de guardado en pantalla táctil",
+      "priceRange": "1.199 - 1.299 € / $1,299 - $1,399",
+      "keySpecs": [
+        "Grabación integrada desde Engine DJ OS en WAV de alta calidad (44,1 kHz / 16-bit)",
+        "Compatible con memorias USB y tarjetas SD formateadas tanto en FAT32 como en exFAT",
+        "Vúmetro y deslizador de nivel de grabación en pantalla dentro del menú Record",
+        "Posibilidad de grabar en el mismo pendrive desde el que estás reproduciendo la música"
+      ],
+      "pros": [
+        "Soporte nativo exFAT que permite grabar sesiones de más de 4 horas en un único archivo WAV continuo",
+        "No desperdicia un puerto USB exclusivo si necesitas ambos puertos para pendrives de música"
+      ],
+      "cons": [
+        "Para iniciar o detener la grabación hay que abrir el menú táctil en pantalla (no hay botón físico Master Rec)"
+      ],
+      "analysis": "En el Denon DJ SC LIVE 4 (y en el resto de la gama Engine DJ como el Prime 4+), grabar una sesión es igual de limpio pero más versátil en almacenamiento. Al soportar exFAT de fábrica, puedes pinchar una sesión maratoniana de cinco horas y obtener un solo archivo WAV sin cortes intermedios, eligiendo en la pantalla táctil si deseas guardarlo en la tarjeta SD o en cualquiera de los pendrives conectados.",
+      "queryES": "Denon DJ SC LIVE 4",
+      "queryUS": "Denon DJ SC LIVE 4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-ruta-senal-grabacion-interna",
+      "heading": "1. De dónde toma el audio la grabación interna (Master Level vs. Gain)",
+      "level": 2,
+      "paragraphs": [
+        "La duda más frecuente al grabar por primera vez en un XDJ o en un equipo Denon Prime es si subir o bajar la perilla física de Master Level afecta al volumen del archivo grabado. La respuesta es no: la grabación interna toma la señal justo antes del atenuador final de salida (Pre-Master Fader). Esto es una ventaja enorme, porque puedes pinchar en tu habitación con los altavoces muy bajos o incluso solo con auriculares y grabar exactamente con la misma calidad que en un club.",
+        "Lo que sí determina el volumen y la limpieza del WAV son los potenciómetros Trim (Gain) de cada canal, la ecualización y los faders de volumen. Si llevas los canales en rojo constante en el vúmetro, el convertidor digital interno recortará la onda (clipping digital) y la grabación sonará distorsionada por mucho que bajes el Master físico de los altavoces."
+      ],
+      "bullets": [
+        "Mantén los picos de cada canal entre 0 dB y +3 dB (naranja suave, sin tocar el rojo fijo).",
+        "En Engine DJ puedes ajustar además un deslizador virtual de Rec Level dentro de la pantalla de grabación."
+      ]
+    },
+    {
+      "id": "paso-a-paso-pioneer-xdj-y-denon-prime",
+      "heading": "2. Paso a paso para grabar en Pioneer XDJ y en Denon Engine DJ",
+      "level": 2,
+      "paragraphs": [
+        "En Pioneer DJ (XDJ-RR, XDJ-RX2, XDJ-RX3 y XDJ-XZ), la grabación se realiza exclusivamente a través del puerto USB 2. Inserta un pendrive formateado en FAT32, pulsa el botón Master Rec junto al puerto y verás cómo el LED rojo empieza a parpadear o queda fijo indicando que está registrando el audio. Si quieres dividir el set en pistas por cada tema nuevo, pulsa Track Mark entre canciones; al terminar, vuelve a pulsar Master Rec para cerrar el archivo WAV correctamente antes de extraer el USB.",
+        "En Denon DJ (Prime GO+, SC LIVE 2/4, Prime 4+), desliza el dedo desde la parte superior de la pantalla táctil para abrir el Control Center y pulsa el icono de Record (o entra en Source > Record). Selecciona el destino (USB o SD), comprueba que el vúmetro de grabación marca verde/amarillo sin llegar al rojo, pulsa Start Recording y cierra el panel para seguir pinchando con total normalidad."
+      ],
+      "callout": {
+        "label": "Nunca saques el USB sin cerrar el archivo",
+        "text": "Si apagas el equipo o tiras del pendrive mientras está grabando sin haber pulsado Stop / Master Rec, la cabecera del archivo WAV no se escribirá y tu sesión aparecerá como un fichero de 0 bytes ilegible en el ordenador."
+      }
+    },
+    {
+      "id": "tabla-formatos-y-tiempos-grabacion",
+      "heading": "3. Tabla de formatos USB, tamaño de archivo y límite de corte en FAT32",
+      "level": 2,
+      "paragraphs": [
+        "El audio WAV sin comprimir (16-bit / 44,1 kHz estéreo) consume aproximadamente 10,1 MB por minuto, es decir, unos 605 MB por cada hora de sesión. Este detalle es clave si utilizas pendrives formateados en FAT32."
+      ],
+      "table": {
+        "caption": "Capacidad, formato de archivos y comportamiento de grabación por sistema",
+        "headers": [
+          "Sistema / Formato USB",
+          "Tamaño por hora (WAV)",
+          "Límite máximo por archivo",
+          "Qué ocurre al superar el límite"
+        ],
+        "rows": [
+          [
+            "Pioneer XDJ (FAT32)",
+            "~605 MB / hora",
+            "2 GB o 4 GB (aprox. 3h 20m)",
+            "Corta automáticamente y abre un segundo archivo WAV (001, 002) sin hueco audible"
+          ],
+          [
+            "Pioneer XDJ (HFS+ Mac)",
+            "~605 MB / hora",
+            "Sin límite práctico de 4 GB",
+            "Graba sesiones de 6+ horas en un único archivo WAV"
+          ],
+          [
+            "Denon Engine DJ (FAT32)",
+            "~605 MB / hora",
+            "4 GB (aprox. 6h 30m / 3h según firmware)",
+            "Divide en archivos consecutivos automáticamente"
+          ],
+          [
+            "Denon Engine DJ (exFAT)",
+            "~605 MB / hora",
+            "Sin límite práctico de tamaño",
+            "Un solo archivo WAV continuo durante toda la sesión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-normalizar-el-wav-en-el-ordenador",
+      "heading": "4. Por qué tu grabación suena más baja que Spotify y cómo normalizarla",
+      "level": 2,
+      "paragraphs": [
+        "Es completamente normal que, al escuchar tu archivo WAV en el ordenador o subirlo a SoundCloud, notes que suena varios decibelios más bajo que un tema comercial masterizado. Las cabinas DJ dejan margen de seguridad (headroom) de unos 6 a 10 dB para absorber transitorios cuando dos temas suenan a la vez.",
+        "Para igualar el volumen sin destruir la dinámica, abre el WAV en un editor gratuito como Audacity, selecciona toda la pista y aplica primero un limitador suave (Soft Limit a -1 dB o -0,5 dB para recoger picos aislados) seguido de Normalizar a -1,0 dB. Si vas a compartir el set en plataformas o WhatsApp, expórtalo finalmente en MP3 a 320 kbps CBR o AAC 256 kbps."
+      ]
+    },
+    {
+      "id": "streaming-y-restricciones-de-grabacion",
+      "heading": "5. Limitación importante: grabar sesiones cuando pinchas con streaming Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas servicios de streaming integrados en Engine DJ como Tidal, Beatport Streaming o Amazon Music, ten en cuenta que por acuerdos de derechos de autor (DRM) el grabador interno del sistema suele desactivarse automáticamente en cuanto cargas una pista desde la nube en cualquiera de los decks.",
+        "Para grabar sesiones promocionales limpias directamente al USB, asegúrate de que todos los temas de tu set estén almacenados físicamente en formato MP3, AIFF, FLAC o WAV dentro de tu pendrive o tarjeta SD."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el mismo pendrive para poner música y grabar en Pioneer XDJ?",
+      "answer": "En modelos como XDJ-RX3, RX2 o XZ no es posible grabar en el puerto USB 1: la función Master Rec solo escribe en el puerto USB 2. Necesitas un segundo pendrive para grabar mientras pinchas desde el USB 1 (o usar Rekordbox Link)."
+    },
+    {
+      "question": "¿Se graba también el micrófono en la salida USB de XDJ y Denon?",
+      "answer": "En los XDJ-RX3 y XZ la señal del micrófono sí se mezcla en el bus Master y queda grabada, salvo que actives la opción Mic Talkover o ajustes específicos en Utility. En Denon Prime puedes verificarlo haciendo una prueba de diez segundos antes de empezar."
+    },
+    {
+      "question": "¿Qué velocidad de pendrive necesito para grabar en WAV sin cortes?",
+      "answer": "Un WAV estéreo a 44,1 kHz solo requiere unos 176 KB/s de escritura sostenida, por lo que cualquier pendrive USB 3.0 de marca fiable (SanDisk, Samsung, Kingston) funciona de sobra. Lo importante es que esté formateado en FAT32 o exFAT limpio sin sectores dañados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-dj-todo-en-uno-standalone",
+    "denon-dj-sc-live-4-analisis",
+    "pioneer-xdj-rx3-analisis",
+    "denon-dj-prime-4-plus-analisis"
+  ]
+}

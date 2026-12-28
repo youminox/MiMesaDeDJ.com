@@ -1,0 +1,170 @@
+{
+  "id": 127,
+  "slug": "como-limpiar-vinilos-y-agujas-dj-sin-danarlos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cómo Limpiar Discos de Vinilo y Agujas DJ para Eliminar Ruido y Saltos",
+  "metaDescription": "Protocolo seguro con cepillo de fibra de carbono, líquido antiestático y cepillado de la punta de atrás hacia adelante sin romper el cantilever.",
+  "primaryKeyword": "limpiar vinilos y agujas dj",
+  "secondaryKeywords": [
+    "limpiar vinilos y agujas dj guia",
+    "limpiar vinilos y agujas dj paso a paso",
+    "limpiar vinilos y agujas dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver limpiar vinilos y agujas dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Ortofon Concorde MKII Mix"
+  ],
+  "gearSpecBadge": {
+    "category": "Mantenimiento de Vinilos y Giradiscos",
+    "connectivity": "Limpieza en seco (fibra de carbono) y en húmedo (agua destilada + tensioactivo)",
+    "softwareOrFormat": "Vinilos 12\"/7\" Analógicos y Vinilos de Código de Tiempo DVS",
+    "idealVenue": "Cabinas domésticas, tiendas de discos de segunda mano y clubs"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1187,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar vinilos en el día a día, pasa un cepillo de fibra de carbono antiestático mientras el disco gira antes de cada reproducción. Si el disco tiene grasa o huellas, usa un líquido limpiador específico sin alcohol agresivo y un paño de microfibra siguiendo siempre el sentido circular del surco. La aguja se limpia únicamente con un cepillo de cerdas finas moviéndolo de atrás hacia adelante, nunca hacia los lados.",
+  "products": [
+    {
+      "name": "Ortofon Concorde MKII Mix",
+      "badge": "Fácil Visibilidad de Punta",
+      "bestFor": "DJs de vinilo y DVS que necesitan inspeccionar y limpiar la punta con rapidez entre canciones",
+      "priceRange": "105 - 119 € / $119",
+      "keySpecs": [
+        "Diseño Concorde abierto en el frontal para ver la punta de diamante con claridad",
+        "Aguja esférica desmontable de fácil sustitución y limpieza segura",
+        "Compatible con cepillos de carbono y geles limpiadores específicos",
+        "Salida de 6 mV equilibrada para discos nuevos y de segunda mano"
+      ],
+      "pros": [
+        "Permite detectar de un vistazo si se ha acumulado una pelusa en la punta durante el set",
+        "Su cantilever robusto resiste bien el cepillado suave en la dirección correcta"
+      ],
+      "cons": [
+        "Nunca debes soplar humedad directamente sobre los contactos metálicos traseros"
+      ],
+      "analysis": "Mantener una cápsula limpia alarga su vida útil y evita que la suciedad actúe como papel de lija dentro del surco. La Ortofon Concorde MKII Mix facilita mucho esta rutina gracias al recorte amplio en la parte delantera del cabezal: incluso en una cabina con poca luz puedes ver si la aguja ha recogido una bola de polvo del slipmat y retirarla con un toque suave de cepillo antes de lanzar el siguiente tema.",
+      "queryES": "Ortofon Concorde MKII Mix",
+      "queryUS": "Ortofon Concorde MKII Mix"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-diaria-en-seco-fibra-carbono",
+      "heading": "1. Mantenimiento diario en cabina: el cepillo de fibra de carbono",
+      "level": 2,
+      "paragraphs": [
+        "Antes de poner cualquier disco —incluso si es nuevo y recién sacado del plástico— conviene retirar el polvo superficial y descargar la electricidad estática acumulada. El cepillo de fibra de carbono es la herramienta básica que no debería faltar junto a tus giradiscos: sus miles de filamentos microscópicos penetran hasta el fondo del surco sin rayar el policloruro de vinilo.",
+        "Coloca el disco sobre el plato, pulsa Start y apoya suavemente el cepillo perpendicular al surco (sin apretar hacia abajo) durante tres o cuatro vueltas completas. Después, desliza el cepillo lentamente hacia el borde exterior del disco para arrastrar la línea de polvo fuera de la superficie, y limpia las cerdas del cepillo con su propio soporte metálico."
+      ],
+      "bullets": [
+        "Nunca toques la zona grabada del disco con los dedos: la grasa natural de la piel pega el polvo al surco.",
+        "Sujeta siempre los vinilos por el canto exterior y la galleta central."
+      ]
+    },
+    {
+      "id": "limpieza-profunda-en-humedo-discos-sucios",
+      "heading": "2. Limpieza profunda en húmedo para discos de segunda mano o con huellas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras discos de segunda mano en mercadillos o heredas vinilos con manchas de dedos, humo o moho, el cepillo en seco no es suficiente. Necesitas una limpieza en húmedo con una solución formulada específicamente para vinilos (a base de agua destilada/desionizada y un agente humectante antiestático) o una lavadora manual tipo Spin-Clean.",
+        "Rocía una pequeña cantidad de líquido sobre un paño de microfibra limpio o directamente sobre el surco evitando mojar la etiqueta central de papel. Limpia siempre siguiendo el movimiento circular de los surcos, nunca frotando de arriba abajo en línea recta. Seca inmediatamente con un segundo paño de microfibra seco y deja el disco airearse cinco minutos en un escurridor antes de guardarlo en su funda."
+      ],
+      "callout": {
+        "label": "Jamás uses alcohol puro ni limpiacristales domésticos",
+        "text": "El alcohol isopropílico en altas concentraciones o los limpiacristales con amoniaco resecan los plastificantes naturales del vinilo, volviéndolo quebradizo y aumentando el ruido de fondo permanente. Si preparas solución casera, usa agua destilada con apenas un 5–10 % de alcohol isopropílico como máximo y una gota diminuta de jabón neutro sin perfume."
+      }
+    },
+    {
+      "id": "tabla-metodos-limpieza-que-usar",
+      "heading": "3. Qué productos usar y cuáles están prohibidos en vinilos y agujas",
+      "level": 2,
+      "paragraphs": [
+        "Internet está lleno de remedios caseros peligrosos para limpiar discos y cápsulas. Esta tabla resume qué métodos son seguros y cuáles arruinan tu colección o tu aguja."
+      ],
+      "table": {
+        "caption": "Guía rápida de seguridad para productos de limpieza de vinilos y agujas",
+        "headers": [
+          "Elemento a limpiar",
+          "Método seguro recomendado",
+          "Producto / acción prohibida",
+          "Consecuencia si se usa mal"
+        ],
+        "rows": [
+          [
+            "Polvo diario en vinilo",
+            "Cepillo de fibra de carbono antiestático",
+            "Trapo de algodón normal o papel de cocina",
+            "Genera estática y deja pelusas o microrrayas"
+          ],
+          [
+            "Huellas y grasa en vinilo",
+            "Líquido limpiador específico + microfibra en círculo",
+            "Alcohol puro 96°, acetona o limpiacristales",
+            "Degrada el PVC y vuelve el disco opaco y ruidoso"
+          ],
+          [
+            "Punta de la aguja DJ",
+            "Cepillo de cerdas cortas de atrás hacia adelante",
+            "Pasar el dedo o cepillar lateralmente",
+            "Dobla o parte el cantilever de aluminio al instante"
+          ],
+          [
+            "Residuos pegados en aguja",
+            "Cepillo específico con gota mínima de limpiador de aguja",
+            "Soplar con la boca en cabina",
+            "Oxida la suspensión interna y pega la pelusa con saliva"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-limpiar-la-aguja-sin-romper-cantilever",
+      "heading": "4. Cómo limpiar la aguja del giradiscos sin doblar el cantilever",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro que comete un DJ novato es intentar quitar una pelusa de la aguja usando la yema del dedo o soplando fuerte sobre ella. La punta de diamante está montada sobre un diminuto tubo metálico llamado cantilever que está diseñado para flexionar verticalmente y hacia atrás siguiendo el giro del disco, pero es extremadamente frágil ante fuerzas laterales o hacia arriba.",
+        "Para limpiar la aguja de forma segura, apaga o frena el plato, levanta el brazo y utiliza un cepillo limpiador de agujas de cerdas cortas y densas. Apoya el cepillo suavemente debajo de la punta y deslízalo siempre desde la parte trasera del cuerpo de la cápsula hacia la punta delantera (en la misma dirección en la que gira el disco bajo la aguja). Dos o tres pasadas suaves bastan para dejar el diamante impecable."
+      ]
+    },
+    {
+      "id": "fundas-antiestaticas-prevencion",
+      "heading": "5. Prevención: cambia las fundas de papel por fundas antiestáticas",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve lavar un vinilo a fondo si luego vuelves a meterlo en la funda interior de papel áspero original llena de polvo viejo. Las fundas de papel barato arañan microscópicamente el disco cada vez que lo sacas y cargan electricidad estática por fricción.",
+        "Invierte en un paquete de fundas interiores de polietileno de alta densidad (HDPE) o papel de arroz antiestático (como las clásicas de estilo MoFi). Mantendrán tus discos limpios durante años, reducirán los chasquidos en los inicios de canción y evitarán que la aguja recoja polvo en mitad de una sesión DVS."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la espuma mágica (Mr. Clean / borrador mágico) para limpiar la aguja?",
+      "answer": "Algunos audiófilos la usan bajando la aguja verticalmente sobre un trozo seco sin frotar, pero en el entorno DJ se desaconseja: si mueves el bloque lateralmente por error o si la punta engancha un poro de melamina al retroceder, puedes arrancar el diamante del cantilever."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo limpiar la aguja si pincho con vinilos DVS?",
+      "answer": "Aunque los vinilos de código de tiempo parezcan limpios, recogen mucho polvo de los slipmats y de las manos al hacer cueing. Revisa la punta visualmente al terminar cada sesión o cada 3 o 4 horas de uso."
+    },
+    {
+      "question": "¿Se puede lavar un vinilo con agua del grifo?",
+      "answer": "No es recomendable para el aclarado final porque el agua del grifo contiene cal y minerales disueltos que, al secarse, dejan depósitos sólidos incrustados en el fondo del surco provocando más ruido. Usa siempre agua destilada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

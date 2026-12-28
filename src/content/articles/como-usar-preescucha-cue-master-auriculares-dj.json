@@ -1,0 +1,193 @@
+{
+  "id": 52,
+  "slug": "como-usar-preescucha-cue-master-auriculares-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitoreo-dj",
+  "title": "Cómo Usar la Preescucha (CUE / Master Mix) en Auriculares DJ Correctamente",
+  "metaDescription": "Domina el potenciómetro Cue/Master, el volumen de cabina y la técnica de un solo oído para cuadrar tus mezclas con precisión incluso con ruido exterior.",
+  "primaryKeyword": "como usar preescucha cue master dj",
+  "secondaryKeywords": [
+    "como usar preescucha cue master dj guia",
+    "como usar preescucha cue master dj paso a paso",
+    "como usar preescucha cue master dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver como usar preescucha cue master dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Sennheiser HD 25",
+    "Pioneer DJ HDJ-CUE1"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Monitoreo y Mezcla",
+    "connectivity": "Salida auriculares Jack 6,35 mm / 3,5 mm TRS y Booth Out",
+    "softwareOrFormat": "Botones CUE, potenciómetro Cue/Master Mix y Split Cue",
+    "idealVenue": "Práctica nocturna sin altavoces, cabinas de club y festivales"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar la preescucha DJ correctamente, activa el botón CUE del canal que vas a preparar, mantén el potenciómetro Cue/Master Mix en el centro (50/50) si mezclas íntegramente dentro de los auriculares o girado hacia CUE (100 %) si utilizas el monitor de cabina (Booth) con un solo oído descubierto. Ajusta el volumen de auriculares por debajo del límite de fatiga para conservar la precisión rítmica.",
+  "products": [
+    {
+      "name": "Sennheiser HD 25",
+      "badge": "Referencia Mundial en Cabina",
+      "bestFor": "DJs de club que mezclan con un oído descubierto y necesitan aislamiento y presión sonora limpia",
+      "priceRange": "135 - 159 € / $149 - $169",
+      "keySpecs": [
+        "Diseño supraaural cerrado de 70 ohmios y 120 dB SPL máximo",
+        "Cápsula giratoria en diadema dividida para monitoreo cómodo a un solo oído",
+        "Peso ultraligero de 140 gramos sin cable",
+        "Todas las piezas (cable, almohadillas y cápsulas) son reemplazables"
+      ],
+      "pros": [
+        "Aislamiento pasivo sobresaliente frente al ruido de pista y monitores Booth",
+        "Respuesta rápida en transitorios de bombo y charles para clavar el beatmatching"
+      ],
+      "cons": [
+        "La presión de la diadema sobre las orejas puede resultar firme en sesiones largas"
+      ],
+      "analysis": "Los Sennheiser HD 25 son el estándar indiscutible en cabinas profesionales precisamente por cómo facilitan la preescucha en entornos ruidosos. Su cápsula giratoria y su diadema dividida permiten apoyar un auricular con firmeza sobre una oreja mientras la otra escucha el monitor de cabina, entregando un golpe de bombo seco y definido sin necesidad de subir el volumen al máximo.",
+      "queryES": "Sennheiser HD 25 auriculares dj",
+      "queryUS": "Sennheiser HD 25 dj headphones"
+    },
+    {
+      "name": "Pioneer DJ HDJ-CUE1",
+      "badge": "Mejor Opción para Empezar",
+      "bestFor": "DJs principiantes que practican en casa la mezcla con Cue/Master y técnica de un oído",
+      "priceRange": "65 - 75 € / $69 - $79",
+      "keySpecs": [
+        "Drivers dinámicos de 40 mm afinados para resaltar graves y bombos",
+        "Mecanismo giratorio de 90 grados en las copas para escucha lateral",
+        "Impedancia de 32 ohmios compatible con cualquier controladora básica",
+        "Cable en espiral desmontable con conector tipo bayoneta"
+      ],
+      "pros": [
+        "Muy ligeros y cómodos para sesiones de práctica de varias horas",
+        "Excelente relación calidad-precio con construcción plegable"
+      ],
+      "cons": [
+        "Menor aislamiento pasivo en discotecas muy ruidosas frente a gamas profesionales"
+      ],
+      "analysis": "Los Pioneer DJ HDJ-CUE1 ofrecen una ergonomía pensada desde cero para aprender a gestionar la preescucha. Sus copas giran 90 grados con suavidad para practicar el monitoreo con un solo oído, mientras que sus 32 ohmios permiten obtener un volumen limpio incluso en controladoras alimentadas únicamente por puerto USB.",
+      "queryES": "Pioneer DJ HDJ-CUE1 auriculares",
+      "queryUS": "Pioneer DJ HDJ-CUE1 headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cue-y-cue-master-mix",
+      "heading": "1. Qué hacen los botones CUE y el potenciómetro Cue/Master Mix",
+      "level": 2,
+      "paragraphs": [
+        "En cualquier mesa de mezclas o controladora DJ encontrarás dos controles esenciales para tus auriculares: los botones individuales etiquetados como CUE (situados encima o debajo de cada fader de canal) y la perilla giratoria Cue/Master Mix (a veces llamada Cue/Mix).",
+        "Al pulsar el botón CUE de un canal, envías la señal de ese plato directamente a tus auriculares aunque su fader esté bajado del todo y el público no escuche nada. Por su parte, la perilla Cue/Master Mix controla el balance entre lo que tienes preseleccionado en CUE (girando hacia la izquierda) y la mezcla principal que está sonando por los altavoces Master (girando hacia la derecha)."
+      ],
+      "bullets": [
+        "Si el potenciómetro está girado 100 % hacia CUE y no tienes ningún botón CUE encendido, no escucharás nada en los auriculares.",
+        "La señal de preescucha suele ser pre-fader, lo que significa que puedes ajustar el Trim y la ecualización básica antes de subir el canal a pista."
+      ]
+    },
+    {
+      "id": "tecnica-mezcla-interna-en-auriculares",
+      "heading": "2. Mezcla interna (50/50) vs técnica de un solo oído",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos formas principales de escuchar la mezcla mientras cuadras los tiempos. La primera es la mezcla interna en auriculares (ideal para practicar de noche en casa o en cabinas con mal sonido de sala): te pones ambas copas sobre los oídos, activas el botón CUE del tema entrante y sitúas el potenciómetro Cue/Master en el centro (posición 12 en punto). Así escuchas a la vez la canción que suena fuera y la que estás preparando.",
+        "La segunda es la técnica clásica de club con un solo oído. Giras el potenciómetro Cue/Master completamente hacia CUE (100 % izquierda) para oír solo el tema nuevo en una oreja, y descubres la otra oreja para escuchar la canción principal a través del monitor de cabina (Booth). Al separar físicamente ambas fuentes entre tus dos oídos, tu cerebro distingue con mayor facilidad qué canción se adelanta o se atrasa."
+      ],
+      "callout": {
+        "label": "Cuidado con el oído expuesto",
+        "text": "En clubes con monitores Booth muy potentes, protege tu audición bajando ligeramente el volumen de cabina en lugar de compensar subiendo los auriculares al máximo. El daño auditivo se produce por exceso acumulado de decibelios en ambos oídos."
+      }
+    },
+    {
+      "id": "split-cue-que-es-y-cuando-usarlo",
+      "heading": "3. Modo Split Cue: cuándo activarlo en mesas profesionales",
+      "level": 2,
+      "paragraphs": [
+        "Muchas mesas de mezclas de club (como las Pioneer DJM o Allen & Heath Xone) y software DJ incluyen un interruptor llamado Split Cue (o Mono Split). Al activarlo, la señal de los auriculares deja de ser estéreo convencional: el canal izquierdo envía en mono únicamente la pista en preescucha (CUE) y el canal derecho envía en mono únicamente la mezcla principal (Master).",
+        "Este modo es un salvavidas cuando pinchas en un espacio al aire libre o en un local donde el monitor de cabina tiene eco o está mal ubicado. Permite disfrutar de la separación física izquierda/derecha de la técnica de un solo oído, pero con ambas copas puestas y aisladas del ruido exterior."
+      ]
+    },
+    {
+      "id": "tabla-configuracion-preescucha-segun-entorno",
+      "heading": "4. Configuración recomendada según el tipo de cabina",
+      "level": 2,
+      "paragraphs": [
+        "Adaptar tu forma de usar la preescucha al entorno evita errores de cuadre provocados por el retardo acústico de las salas grandes. Esta tabla resume la configuración más eficaz para cada situación."
+      ],
+      "table": {
+        "caption": "Configuración óptima de Cue/Master según el escenario de mezcla",
+        "headers": [
+          "Escenario de cabina",
+          "Posición Cue/Master",
+          "Uso de auriculares",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "En casa de noche (sin altavoces)",
+            "50 % centro (Mix)",
+            "Ambos oídos cubiertos",
+            "Escuchas la mezcla completa sin molestar a vecinos"
+          ],
+          [
+            "Club con buen monitor Booth cercano",
+            "100 % CUE (o 80/20)",
+            "Un oído en copa, otro libre",
+            "Separación natural entre el monitor de sala y la preescucha"
+          ],
+          [
+            "Sala grande con eco / sin monitor Booth",
+            "50 % centro o Split Cue",
+            "Ambos oídos cubiertos",
+            "Evitas el retardo de la reverberación de la pista principal"
+          ],
+          [
+            "Transición con el fader ya arriba",
+            "Hacia Master (o quitar CUE)",
+            "Ambos oídos o escucha libre",
+            "Compruebas cómo suenan los graves reales en la sala"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-al-usar-preescucha",
+      "heading": "5. Errores frecuentes al gestionar los auriculares",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar es olvidar desactivar el botón CUE del canal que acaba de salir de la mezcla, acumulando dos canales en preescucha y confundiendo el ritmo del siguiente tema. Acostúmbrate a limpiar los botones CUE cada vez que terminas una transición.",
+        "Otro fallo frecuente es mantener los auriculares puestos durante toda la transición con el volumen alto sin comprobar cómo suena la mezcla fuera. En cuanto tengas los dos temas cuadrados y empieces a intercambiar graves o subir el fader, retira los auriculares o gira la perilla hacia Master para percibir el equilibrio real de frecuencias que está escuchando tu público."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué escucho un ligero eco cuando mezclo con un oído en casa?",
+      "answer": "Ocurre si tus altavoces son Bluetooth o barras de sonido con retardo DSP, o si estás escuchando el sonido que rebota en la pared del fondo mientras el auricular suena al instante. Usa monitores con cable directo o mezcla al 100 % dentro de los auriculares."
+    },
+    {
+      "question": "¿Puedo activar dos botones CUE a la vez sin usar el potenciómetro Master?",
+      "answer": "Sí. Si pulsas el botón CUE del Canal 1 y del Canal 2 al mismo tiempo con la perilla girada al 100 % hacia CUE, escucharás ambos canales mezclados en tus auriculares independientemente de dónde esté el fader o el Master."
+    },
+    {
+      "question": "¿El botón CUE de los auriculares tiene relación con el botón CUE de los reproductores (Play/Cue)?",
+      "answer": "No, aunque comparten el nombre. El botón CUE junto al botón Play en el deck sirve para marcar y disparar el punto de inicio de la canción, mientras que el botón CUE en la sección del mezclador envía la señal de ese canal a los auriculares."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-dj-cerrados",
+    "sennheiser-hd-25-analisis",
+    "pioneer-hdj-cue1-analisis",
+    "audio-technica-ath-m50x-para-dj-analisis"
+  ]
+}

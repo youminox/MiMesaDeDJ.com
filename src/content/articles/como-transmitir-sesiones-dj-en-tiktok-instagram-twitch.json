@@ -1,0 +1,202 @@
+{
+  "id": 64,
+  "slug": "como-transmitir-sesiones-dj-en-tiktok-instagram-twitch",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Transmitir Sesiones DJ en Directo en TikTok, Instagram y Twitch con Audio Limpio",
+  "metaDescription": "Conexión directa desde tu controladora o mezcladora al móvil u OBS Studio evitando saturación, eco ambiental y cortes por copyright.",
+  "primaryKeyword": "transmitir sesiones dj tiktok instagram twitch",
+  "secondaryKeywords": [
+    "transmitir sesiones dj tiktok instagram twitch guia",
+    "transmitir sesiones dj tiktok instagram twitch paso a paso",
+    "transmitir sesiones dj tiktok instagram twitch dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver transmitir sesiones dj tiktok instagram twitch en cabina DJ.",
+  "amazonBrandsModels": [
+    "Roland GO:MIXER PRO-X",
+    "IK Multimedia iRig Stream"
+  ],
+  "gearSpecBadge": {
+    "category": "Streaming de Audio y Vídeo DJ",
+    "connectivity": "USB-C, Lightning, Interfaz de Línea Estéreo, OBS Studio",
+    "softwareOrFormat": "TikTok Live, Instagram Live, Twitch, OBS Virtual Audio",
+    "idealVenue": "Cabina en casa, directos verticales y sets multiplataforma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1662,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para emitir una sesión DJ con audio limpio y estéreo en TikTok o Instagram desde el móvil, conecta la salida RCA o Booth de tu mesa a una interfaz de audio compatible con smartphones (como iRig Stream o Roland GO:MIXER PRO-X) en lugar de usar el micrófono del teléfono. Para Twitch desde ordenador, captura la salida del software DJ mediante audio virtual o interfaz USB en OBS Studio manteniendo los picos entre -6 dB y -3 dB.",
+  "products": [
+    {
+      "name": "Roland GO:MIXER PRO-X",
+      "badge": "Mezclador Estéreo Completo para Móvil",
+      "bestFor": "DJs que emiten en TikTok o Instagram combinando música estéreo y micrófono externo",
+      "priceRange": "135 - 155 € / $149 - $159",
+      "keySpecs": [
+        "Entradas de línea estéreo (Jack 6,3 mm) y entrada XLR con alimentación Phantom 48V",
+        "Conexión digital directa por USB-C o Lightning a iOS y Android sin pérdida de calidad",
+        "Función Loop Back integrada y perilla física de volumen Master con indicador Peak LED"
+      ],
+      "pros": [
+        "Permite mezclar la señal de tu mesa DJ con un micro de voz o ambiente con controles físicos",
+        "Incluye cables USB-C, Lightning y TRRS en la caja listos para conectar"
+      ],
+      "cons": [
+        "Consume batería rápido si usas pilas AAA en lugar de alimentación USB desde el móvil"
+      ],
+      "analysis": "La Roland GO:MIXER PRO-X resuelve de un plumazo los dos dolores de cabeza del streaming móvil: el ruido ambiental y la saturación. Al recibir señal de nivel de línea por sus entradas Jack estéreo y enviarla digitalmente por USB-C o Lightning al teléfono, TikTok e Instagram sustituyen automáticamente el micrófono interno por audio limpio directo de cabina. Además, su luz LED de Peak avisa al instante si estás mandando demasiado volumen desde el Master de la controladora.",
+      "queryES": "Roland GO:MIXER PRO-X interfaz movil",
+      "queryUS": "Roland GO:MIXER PRO-X audio mixer"
+    },
+    {
+      "name": "IK Multimedia iRig Stream",
+      "badge": "Interfaz Compacta Plug & Play",
+      "bestFor": "Sets portátiles desde móvil o tablet con entrada RCA directa desde la mesa DJ",
+      "priceRange": "95 - 115 € / $99 - $119",
+      "keySpecs": [
+        "Entrada de audio estéreo RCA directa para conectar la salida Rec/Booth de cualquier mesa",
+        "Conversión digital de 24 bits / 48 kHz compatible con iPhone, iPad, Android, Mac y PC",
+        "Interruptor Mono/Estéreo y rueda física de ganancia con LEDs indicadores de nivel"
+      ],
+      "pros": [
+        "Entrada RCA nativa sin necesidad de adaptadores ni cables especiales",
+        "Cabe en un bolsillo y ofrece escucha directa por auriculares con ajuste de volumen"
+      ],
+      "cons": [
+        "No tiene entrada XLR independiente para micrófono profesional (solo TRRS para headset)"
+      ],
+      "analysis": "Si quieres el montaje más rápido y minimalista para emitir desde tu controladora o mesa de mezclas a TikTok Live, la IK Multimedia iRig Stream es el estándar de bolsillo. Enchufas un cable doble RCA desde la salida Booth o Rec Out de tu mesa hasta la iRig Stream, conectas su cable USB-C o Lightning al teléfono y ajustas la ruleta lateral hasta que el LED verde parpadee sin llegar al rojo. Incluye además interruptor a Mono por si alguna app antigua recorta uno de los canales.",
+      "queryES": "IK Multimedia iRig Stream",
+      "queryUS": "IK Multimedia iRig Stream"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-cable-directo-movil",
+      "heading": "1. Por qué grabar con el micrófono del móvil o un cable TRRS barato arruina el directo",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar a retransmitir en TikTok o Instagram es apoyar el teléfono frente a los monitores de estudio. Aunque en tu habitación suene bien, el micrófono del móvil capta el golpeteo de los botones de plástico, el eco de las paredes y comprime agresivamente los graves cada vez que sube el volumen del bombo.",
+        "El segundo fallo común es comprar un cable adaptador barato de RCA a minijack TRRS para enchufarlo directamente a la toma de auriculares del móvil. La entrada de micrófono de un smartphone espera una señal eléctrica muy débil (nivel de micrófono, en mono) y no una señal potente de nivel de línea estéreo procedente de una mesa DJ. El resultado casi siempre es audio distorsionado, pérdida del canal derecho o que el teléfono ignore el cable por completo."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para enviar audio DJ a directos",
+        "headers": [
+          "Método de conexión",
+          "Plataforma ideal",
+          "Calidad de audio",
+          "Riesgo de saturación",
+          "Coste aproximado"
+        ],
+        "rows": [
+          [
+            "Micrófono interno del móvil",
+            "Ninguna (solo emergencia)",
+            "Mala (eco, clics de botones)",
+            "Muy alto",
+            "0 €"
+          ],
+          [
+            "Cable pasivo RCA a TRRS",
+            "Móviles antiguos con jack",
+            "Mono y con ruido eléctrico",
+            "Alto (nivel de línea excesivo)",
+            "10 - 15 €"
+          ],
+          [
+            "Interfaz USB móvil (iRig / GO:MIXER)",
+            "TikTok Live, Instagram Live",
+            "Estéreo digital 24 bits limpio",
+            "Bajo (control de ganancia + LED)",
+            "95 - 155 €"
+          ],
+          [
+            "OBS Studio + Audio USB / Interfaz PC",
+            "Twitch, YouTube, TikTok LIVE Studio",
+            "Estéreo sin pérdidas + vídeo HD",
+            "Muy bajo (medidores dBFS en pantalla)",
+            "0 - 120 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conexion-limpia-tiktok-instagram",
+      "heading": "2. Cómo conectar tu cabina a TikTok e Instagram Live desde el smartphone",
+      "level": 2,
+      "paragraphs": [
+        "Tanto TikTok como Instagram priorizan la emisión vertical desde el teléfono móvil. Para inyectar audio limpio de cabina necesitas una interfaz de audio USB certificada para iOS y Android (como iRig Stream o Roland GO:MIXER PRO-X) conectada a una salida secundaria de tu equipo DJ.",
+        "Si tu controladora o mesa tiene salida Booth o Rec Out, conecta esa salida a la interfaz del móvil y reserva la salida Master principal para tus altavoces. Si tu controladora básica solo tiene una salida Master RCA, utiliza un duplicador RCA pasivo o conecta tus altavoces mediante la salida balanceada TRS/XLR mientras envías el RCA a la interfaz de streaming. En cuanto conectes la interfaz al puerto USB-C o Lightning del teléfono y abras TikTok Live, la aplicación tomará ese audio digital automáticamente."
+      ],
+      "bullets": [
+        "Activa el modo Avión con Wi-Fi encendido antes de empezar para evitar que una llamada corte el directo.",
+        "Si tu móvil se descarga rápido durante sesiones de más de una hora, usa una interfaz o adaptador con carga Power Delivery simultánea.",
+        "Haz siempre una grabación de prueba de 15 segundos con la app de Cámara antes de abrir el directo para verificar el volumen real."
+      ]
+    },
+    {
+      "id": "configurar-twitch-obs-studio",
+      "heading": "3. Cómo emitir en Twitch o YouTube usando OBS Studio sin eco ni doble audio",
+      "level": 2,
+      "paragraphs": [
+        "En ordenador, Twitch y TikTok LIVE Studio funcionan con OBS Studio. Si pinchas con Rekordbox, Serato o VirtualDJ en el mismo PC desde el que emites, no necesitas cables externos: activa la opción de enviar audio al altavoz del ordenador en los ajustes de tu software DJ (o usa un cable de audio virtual como BlackHole en Mac o VB-Cable en Windows) y añádelo en OBS como Fuente de Captura de Salida de Audio.",
+        "Si utilizas una cabina independiente con CDJs, giradiscos o un segundo portátil para pinchar, conecta la salida Rec Out o Booth de la mesa a una interfaz de audio USB estándar (Focusrite Scarlett 2i2, Steinberg UR22, etc.) enchufada al ordenador de streaming. Asegúrate de desactivar la monitorización de esa fuente en OBS para no escuchar tu propia sesión con medio segundo de retardo."
+      ],
+      "callout": {
+        "label": "Sincronización de cámara y audio en OBS",
+        "text": "Las webcams y capturadoras HDMI suelen introducir un pequeño retraso de vídeo respecto al audio directo USB. Si notas que tus manos tocan el fader un instante después de que suene el cambio, haz clic derecho en tu fuente de audio en OBS > Propiedades de audio avanzadas y añade un Desfase de sincronización (Sync Offset) positivo de entre 50 y 150 milisegundos hasta clavar el movimiento."
+      }
+    },
+    {
+      "id": "ajuste-ganancia-y-gain-staging",
+      "heading": "4. Ajuste de ganancia (Gain Staging): el secreto para no distorsionar",
+      "level": 2,
+      "paragraphs": [
+        "El fallo técnico que más directos arruina es enviar una señal excesivamente caliente. Las redes sociales aplican compresores agresivos cuando el audio supera los 0 dBFS: si envías la señal en rojo desde tu mesa, el directo sonará aplastado, con los agudos rasgados y el bombo bombeando de forma artificial.",
+        "Mantén los canales de tu mesa golpeando en verde o primer amarillo (alrededor de 0 dB VU analógicos) y deja el volumen Booth o Rec Out al 50 % o 60 %. En la interfaz de streaming o en el mezclador de OBS Studio, ajusta la ganancia de entrada para que los picos más altos de la música oscilen entre -6 dB y -3 dB en la barra verde-amarilla, sin tocar jamás la zona roja."
+      ]
+    },
+    {
+      "id": "copyright-y-cortes-directo",
+      "heading": "5. Cómo gestionar el copyright y evitar bloqueos en Twitch, Instagram y TikTok",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna plataforma permite el uso libre de música comercial registrada sin consecuencias, pero cada red reacciona de forma distinta. En Twitch puedes emitir sesiones DJ en directo sin cortes en tiempo real si desactivas el guardado automático de VODs (vídeos bajo demanda) o si configuras la pista de audio 2 de OBS como Twitch VOD Track vacía: así la música suena en vivo pero no queda archivada con riesgo de strike DMCA.",
+        "Instagram y TikTok emplean algoritmos de detección en vivo mucho más estrictos con los éxitos comerciales recientes de grandes discográficas. Si pinchas temas mainstream en el top mundial, es habitual que Instagram silencie el audio o corte la transmisión a los pocos minutos. Para minimizar bloqueos en sesiones verticales, evita encadenar varios hits comerciales seguidos sin remezclas, utiliza versiones edit/remix o pincha electrónica underground y mashups menos indexados."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo emitir en TikTok Live con audio limpio sin tener una interfaz USB?",
+      "answer": "En ordenadores con acceso a TikTok LIVE Studio sí puedes capturar directamente el audio interno de Rekordbox, Serato o VirtualDJ sin hardware adicional. En teléfonos móviles, en cambio, una interfaz compatible como iRig Stream o Roland GO:MIXER es prácticamente imprescindible para obtener señal estéreo sin saturación."
+    },
+    {
+      "question": "¿Qué diferencia hay entre conectar la salida Master o la salida Booth a la interfaz de streaming?",
+      "answer": "La salida Booth tiene su propio control de volumen independiente en la mesa. Esto te permite subir o bajar el volumen general de tus altavoces en la habitación (Master) sin alterar el nivel de audio que reciben tus espectadores en el directo."
+    },
+    {
+      "question": "¿Por qué en mi directo solo se escucha un lado (canal izquierdo o derecho)?",
+      "answer": "Ocurre casi siempre por usar un cable TRS balanceado mono en una entrada estéreo, por conectar un cable auxiliar estándar en la entrada de micrófono TRRS del móvil sin adaptador, o porque uno de los conectores RCA está flojo."
+    },
+    {
+      "question": "¿Puedo transmitir en Twitch y TikTok a la vez desde el mismo ordenador?",
+      "answer": "Sí. Usando OBS Studio junto con un plugin gratuito de salida vertical (como Aitum Vertical) y multitransmisión, puedes enviar el lienzo horizontal 16:9 a Twitch y el lienzo vertical 9:16 a TikTok LIVE Studio simultáneamente compartiendo la misma fuente de audio limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

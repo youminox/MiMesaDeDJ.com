@@ -1,0 +1,189 @@
+{
+  "id": 115,
+  "slug": "aguja-esferica-vs-eliptica-para-dj-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Aguja Esférica vs Elíptica en DJ: Fidelidad, Agarre y Desgaste del Vinilo",
+  "metaDescription": "Cuándo conviene una punta esférica para back-cueing y scratch intensivo frente a una elíptica para extraer máximo detalle agudo en escucha y club.",
+  "primaryKeyword": "aguja esferica vs eliptica dj",
+  "secondaryKeywords": [
+    "aguja esferica vs eliptica dj guia",
+    "aguja esferica vs eliptica dj paso a paso",
+    "aguja esferica vs eliptica dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver aguja esferica vs eliptica dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Ortofon Concorde MKII Mix",
+    "Ortofon Concorde MKII Club"
+  ],
+  "gearSpecBadge": {
+    "category": "Cápsulas y Agujas de Vinilo DJ",
+    "connectivity": "Montura SME directa (Concorde) o portacápsulas estándar 1/2 pulgada",
+    "softwareOrFormat": "Vinilo analógico 12\"/7\" y código de tiempo DVS (Serato, Rekordbox, Traktor)",
+    "idealVenue": "Desde práctica de scratch en casa hasta clubes con sistemas de sonido de alta fidelidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La aguja esférica (cónica) es la recomendada para back-cueing, scratch y sistemas DVS porque reparte la fricción de forma uniforme hacia adelante y hacia atrás, desgasta menos el surco al retroceder el disco y salta mucho menos. La aguja elíptica penetra más hondo en las paredes del surco para extraer mayor detalle en agudos y escena estéreo, siendo ideal para clubes de alta fidelidad, digitalización de vinilos o mezcla electrónica sin scratch agresivo.",
+  "products": [
+    {
+      "name": "Ortofon Concorde MKII Mix",
+      "badge": "Estándar Esférica Todoterreno",
+      "bestFor": "DJs que combinan mezcla de vinilo real, back-cueing frecuente y código de tiempo DVS",
+      "priceRange": "109 - 125 € / $115 - $129",
+      "keySpecs": [
+        "Punta esférica (Spherical) diseñada para soportar retrocesos continuos sin dañar el surco",
+        "Voltaje de salida de 6 mV y respuesta en frecuencia de 20 Hz a 20.000 Hz",
+        "Fuerza de apoyo recomendada de 3,0 gramos (rango operativo 2,0 - 4,0 g)",
+        "Cuerpo Concorde MKII con asa ancha intercambiable y recorte superior para ver la punta"
+      ],
+      "pros": [
+        "Excelente relación entre agarre en el surco, salida de volumen y cuidado del vinilo",
+        "Válida tanto para discos reales como para señal DVS en Serato o Rekordbox"
+      ],
+      "cons": [
+        "Menor definición en frecuencias altas extremas frente a la versión Club elíptica"
+      ],
+      "analysis": "La Ortofon Concorde MKII Mix es la cápsula esférica de referencia para la mayoría de cabinas domésticas y bolos versátiles. Su diamante cónico se apoya con suavidad sobre las paredes del surco, permitiendo hacer back-cueing constante y correcciones rápidas de tempo sin temor a rasgar el vinilo ni sufrir saltos de aguja. Con 6 mV de salida entrega señal suficiente para los previos Phono de cualquier mesa actual y lee con total limpieza discos de código de tiempo DVS.",
+      "queryES": "Ortofon Concorde MKII Mix",
+      "queryUS": "Ortofon Concorde MKII Mix"
+    },
+    {
+      "name": "Ortofon Concorde MKII Club",
+      "badge": "Referencia Elíptica de Club",
+      "bestFor": "Clubes con PA de alta gama, mezcla electrónica fina y digitalización de vinilos",
+      "priceRange": "159 - 179 € / $169 - $189",
+      "keySpecs": [
+        "Punta elíptica especial (Special Elliptical) para máxima lectura de detalle en surcos estrechos",
+        "Alta salida de 8 mV que exige menos ganancia en el previo Phono de la mesa (menos ruido de fondo)",
+        "Respuesta en frecuencia extendida de 20 Hz a 20.000 Hz con separación estéreo superior",
+        "Fuerza de apoyo recomendada de 3,0 gramos con chasis reforzado para evitar acoples"
+      ],
+      "pros": [
+        "Claridad sobresaliente en platillos, voces y reverberaciones en equipos de sonido potentes",
+        "Sus 8 mV de salida ofrecen una pegada limpia y reducen el zumbido de previo"
+      ],
+      "cons": [
+        "No está pensada para scratch agresivo ni retrocesos violentos repetidos sobre el mismo compás"
+      ],
+      "analysis": "Cuando pasas de pinchar en casa a un club con un sistema de sonido calibrado, la diferencia entre una punta esférica básica y la Ortofon Concorde MKII Club es inmediata. Su diamante elíptico se encaja con mayor precisión en las micro-modulaciones del surco, entregando agudos sedosos y una separación estéreo mucho más abierta. Además, sus 8 mV de salida permiten bajar la ganancia del canal en la mezcladora, reduciendo el ruido térmico en sala. Es la elección perfecta para house, techno, disco o digitalización de colección, siempre que cuides la técnica de cueing sin machacar el vinilo.",
+      "queryES": "Ortofon Concorde MKII Club",
+      "queryUS": "Ortofon Concorde MKII Club"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-del-diamante-en-el-surco",
+      "heading": "1. Geometría en el surco: cómo toca el vinilo cada tipo de punta",
+      "level": 2,
+      "paragraphs": [
+        "Un disco de vinilo almacena el sonido estéreo en las dos paredes inclinadas a 45 grados de un surco microscópico en forma de V. La forma en que se talla el diamante de la aguja determina qué parte de esas paredes toca y cuánta presión ejerce sobre el PVC.",
+        "La aguja esférica tiene la punta redondeada como una diminuta bola de bolígrafo. Debido a ese radio más ancho, se asienta en la parte media-alta de las paredes del surco, con una superficie de contacto circular uniforme en todas direcciones. En cambio, la aguja elíptica está tallada con forma ovalada (más estrecha por los lados y más alargada de delante hacia atrás), lo que le permite descender más profundo en el surco y seguir oscilaciones rápidas de alta frecuencia con mayor fidelidad."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-esferica-vs-eliptica",
+      "heading": "2. Comparativa técnica: agarre, desgaste y respuesta sonora",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre una punta esférica y una elíptica no es cuestión de cuál es mejor en términos absolutos, sino de qué técnica aplicas con las manos sobre el plato. Esta tabla resume las diferencias prácticas en cabina:"
+      ],
+      "table": {
+        "caption": "Diferencias operativas entre agujas DJ esféricas y elípticas",
+        "headers": [
+          "Factor técnico",
+          "Aguja Esférica (Cónica)",
+          "Aguja Elíptica"
+        ],
+        "rows": [
+          [
+            "Contacto con el surco",
+            "Alto/medio, área redondeada uniforme",
+            "Más profundo, bordes laterales estrechos"
+          ],
+          [
+            "Desgaste en back-cueing y scratch",
+            "Bajo (diseñada para ir atrás y adelante)",
+            "Mayor si se hace scratch o cueing brusco"
+          ],
+          [
+            "Resistencia a saltos (tracking)",
+            "Muy alta (ideal en cabinas con vibraciones)",
+            "Media-alta (más sensible al antiskating)"
+          ],
+          [
+            "Fidelidad en agudos y estéreo",
+            "Buena y equilibrada para club estándar",
+            "Superior (menos distorsión en surcos internos)"
+          ],
+          [
+            "Uso ideal",
+            "Scratch, turntablism, DVS y uso general",
+            "Mezcla suave en club Hi-Fi y grabación/ripping"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-esferica-gana-en-scratch-y-dvs",
+      "heading": "3. Por qué la aguja esférica domina en scratch, back-cueing y DVS",
+      "level": 2,
+      "paragraphs": [
+        "Cuando haces scratch o buscas el primer bombo moviendo el disco hacia atrás y hacia adelante decenas de veces, los bordes laterales de una aguja elíptica actúan casi como un pequeño cincel contra las paredes blandas del vinilo, acelerando la pérdida de frecuencias agudas en ese tramo del disco.",
+        "La punta esférica, al tener un perfil redondeado simétrico, desliza en sentido inverso sin morder el surco y resiste mejor las fuerzas laterales violentas sin saltar de pista. Además, en sistemas DVS (Digital Vinyl System) la calidad de audio real no la extrae la aguja —el sonido viene de los archivos WAV/MP3 del ordenador—, sino que la cápsula solo lee un tono piloto de 1 kHz o 2 kHz. Para leer ese código de tiempo con máxima estabilidad y mínimo desgaste del vinilo de control, una punta esférica como la Ortofon Mix o Scratch es siempre la opción lógica."
+      ],
+      "callout": {
+        "label": "Regla del peso (Tracking Force)",
+        "text": "Nunca bajes el contrapeso por debajo del mínimo recomendado por el fabricante intentando 'ahorrar desgaste'. Una aguja con poca fuerza de apoyo rebota contra las paredes del surco al vibrar el plato y daña el vinilo mucho más rápido que llevarla a sus 3,0 o 3,5 gramos nominales."
+      }
+    },
+    {
+      "id": "cuando-merece-la-pena-eliptica",
+      "heading": "4. Cuándo merece la pena invertir en una aguja elíptica",
+      "level": 2,
+      "paragraphs": [
+        "La aguja elíptica cobra todo su sentido cuando pinchas vinilos reales en un entorno donde la calidad sonora importa más que las acrobacias sobre el plato. En sesiones de house, disco, jazz, dub o techno donde simplemente sueltas el disco en el primer golpe y realizas ajustes suaves en el borde del plato o con el pitch, una elíptica reduce la llamada distorsión de surco interno (cuando las últimas canciones cerca de la galleta suenan más apagadas o sibilantes).",
+        "También es la herramienta obligatoria si vas a digitalizar tu colección de vinilos a formato FLAC o WAV mediante una interfaz de audio o grabadora: extraerá información en frecuencias altas que una punta esférica estándar suaviza."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-vida-util-punta",
+      "heading": "5. Vida útil y señales de que toca cambiar la aguja",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente de si usas punta esférica o elíptica, un diamante DJ suele rendir en condiciones óptimas entre 500 y 800 horas de reproducción (algo menos si haces scratch intensivo). Con el desgaste, la punta se aplana creando aristas microscópicas que empiezan a lijar los discos.",
+        "Sabrás que ha llegado la hora de sustituir el repuesto si notas que los agudos pierden brillo, aparecen chasquidos constantes en discos que estaban limpios, o la aguja empieza a saltar en compases con mucho subgrave. Limpia la punta periódicamente con un cepillo de fibra de carbono siempre de atrás hacia adelante, nunca de lado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner una aguja elíptica en un cuerpo Ortofon Concorde Mix o al revés?",
+      "answer": "En la serie Ortofon Concorde MKII, los cuerpos comparten compatibilidad física con varias puntas de la misma generación, aunque Ortofon recomienda emparejar cada repuesto con su cuerpo original (Club con Club, Mix con Mix) porque las bobinas internas y los niveles de salida están calibrados para esa combinación."
+    },
+    {
+      "question": "¿Una aguja esférica suena mal en comparación con una elíptica?",
+      "answer": "En absoluto. Una buena aguja esférica moderna suena potente, cálida y con graves muy sólidos en pista de baile. La diferencia hacia la elíptica se aprecia principalmente en sistemas de sonido de alta resolución en detalles muy finos de platillos, voces y en los minutos finales cerca del centro del disco."
+    },
+    {
+      "question": "¿Qué fuerza de apoyo y antiskating debo usar con cada una?",
+      "answer": "Consulta siempre la ficha de tu cápsula, pero en DJ lo habitual ronda los 3,0 a 3,5 gramos tanto para esféricas de mezcla como para la Concorde Club elíptica (subiendo a 4,0 gramos en scratch puro). En mezcla normal ajusta el antiskating al mismo valor que el peso; en scratch puro déjalo en 0."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

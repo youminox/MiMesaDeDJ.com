@@ -1,0 +1,198 @@
+{
+  "id": 49,
+  "slug": "como-calcular-vatios-rms-spl-segun-aforo-evento-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Cómo Calcular los Vatios RMS y dB SPL Necesarios Según el Aforo del Evento",
+  "metaDescription": "Fórmula práctica por número de asistentes (30, 80, 150 y 300 personas), diferencia entre interior cerrado y jardín al aire libre y cuándo añadir subwoofer.",
+  "primaryKeyword": "calcular vatios rms altavoces aforo dj",
+  "secondaryKeywords": [
+    "calcular vatios rms altavoces aforo dj guia",
+    "calcular vatios rms altavoces aforo dj paso a paso",
+    "calcular vatios rms altavoces aforo dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver calcular vatios rms altavoces aforo dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Electro-Voice ZLX-12P-G2",
+    "Alto Professional TS412"
+  ],
+  "gearSpecBadge": {
+    "category": "Dimensionamiento Acústico y PA",
+    "connectivity": "Altavoces activos de 10\", 12\", 15\" y subwoofers de 15\"/18\"",
+    "softwareOrFormat": "Vatios RMS reales y presión sonora (dB SPL)",
+    "idealVenue": "Fiestas privadas, bodas, terrazas y eventos de 30 a 300 personas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1439,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la potencia de sonido necesaria en un evento DJ, toma como referencia entre 6 y 10 vatios RMS reales por asistente en interiores cerrados y entre 12 y 18 vatios RMS por persona al aire libre, priorizando siempre la presión sonora máxima del altavoz (126 a 132 dB SPL). A partir de 80 personas o música electrónica en pista, es imprescindible añadir al menos un subwoofer activo de 15 o 18 pulgadas.",
+  "products": [
+    {
+      "name": "Electro-Voice ZLX-12P-G2",
+      "badge": "Top Profesional Fiable (127 dB SPL)",
+      "bestFor": "Eventos móviles, bodas y sesiones DJ de hasta 120 personas en pareja (o 200+ con subwoofer)",
+      "priceRange": "460 - 520 € / $499 - $549 (unidad)",
+      "keySpecs": [
+        "Altavoz activo de 12 pulgadas con amplificación Clase D de 1000 W pico (~500 W RMS)",
+        "Presión sonora máxima declarada de 127 dB SPL",
+        "Mezclador digital Dynacord de 4 canales con Bluetooth estéreo y presets de sala",
+        "Ángulo de dispersión de 90° x 60° con diseño asimétrico para monitor de suelo"
+      ],
+      "pros": [
+        "Excelente claridad vocal y respuesta equilibrada sin fatiga auditiva a alto volumen",
+        "Preset específico para trabajar cortado con subwoofer externo sin emborronar graves"
+      ],
+      "cons": [
+        "Su precio por unidad es superior al de gamas de entrada como Alto o Behringer"
+      ],
+      "analysis": "La segunda generación de la serie ZLX de Electro-Voice es una referencia real para calcular cobertura en eventos medianos. Gracias a sus 127 dB SPL reales y una dispersión controlada de 90 grados en horizontal, una pareja de ZLX-12P-G2 cubre con soltura una pista de baile de 80 a 100 personas en salón cerrado. Cuando el aforo sube hacia 150 o 200 asistentes, basta con añadir un subwoofer de 18 pulgadas debajo para liberar a los tops de las frecuencias subgraves.",
+      "queryES": "Electro-Voice ZLX-12P-G2 altavoz activo",
+      "queryUS": "Electro-Voice ZLX-12P-G2 powered speaker"
+    },
+    {
+      "name": "Alto Professional TS412",
+      "badge": "Mejor Relación Potencia/Precio",
+      "bestFor": "DJs móviles que buscan alta presión sonora (132 dB SPL) con presupuesto contenido",
+      "priceRange": "340 - 390 € / $349 - $399 (unidad)",
+      "keySpecs": [
+        "Woofer de 12 pulgadas y motor de compresión de 1,4 pulgadas",
+        "Potencia declarada de 1250 W RMS reales (2500 W pico)",
+        "SPL máximo de 132 dB a 1 metro",
+        "Control DSP mediante app gratuita con ecualizador paramétrico de 6 bandas"
+      ],
+      "pros": [
+        "Gran reserva de volumen bruto para terrazas y jardines abiertos",
+        "Incluye conmutador de tamaño de subwoofer integrado para cruce rápido"
+      ],
+      "cons": [
+        "Con el limitador al límite los agudos resultan algo más agresivos que en gamas superiores"
+      ],
+      "analysis": "El Alto TS412 ofrece una entrega de potencia RMS muy elevada en su franja de precio, alcanzando los 132 dB SPL máximos sobre el papel. Esa reserva de decibelios es decisiva cuando pinchas en un jardín o terraza donde no existen paredes que reflejen el sonido, permitiéndote mantener la pista de baile con energía sin llevar los amplificadores al rojo.",
+      "queryES": "Alto Professional TS412 altavoz activo",
+      "queryUS": "Alto Professional TS412 powered speaker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-spl-mas-que-vatios",
+      "heading": "1. Por qué los dB SPL importan más que los vatios en la etiqueta",
+      "level": 2,
+      "paragraphs": [
+        "Al planificar el sonido de una fiesta, el primer error es fijarse únicamente en los vatios de potencia sin mirar la presión sonora máxima (dB SPL) del altavoz. Dos cajas de 500 W RMS pueden sonar completamente distintas si una tiene una sensibilidad de 94 dB (1 W/1 m) y la otra alcanza los 99 dB: esa diferencia de 5 dB equivale acústicamente a necesitar más del triple de potencia eléctrica para igualar el volumen percibido.",
+        "Además, el sonido en campo abierto obedece a la ley del cuadrado inverso: cada vez que duplicas la distancia respecto al altavoz, pierdes 6 dB de presión sonora. Si un altavoz entrega 126 dB SPL a 1 metro, a 8 metros de distancia habrá caído a 108 dB teóricos antes incluso de contar la absorción acústica del público."
+      ],
+      "bullets": [
+        "Para música ambiental o cóctel basta con lograr entre 82 y 88 dB SPL en la zona de invitados.",
+        "Para una pista de baile DJ con pegada real se necesitan entre 98 y 104 dB SPL continuos, dejando al menos 10 dB de headroom para los picos de bombo."
+      ]
+    },
+    {
+      "id": "formula-practica-vatios-rms-por-aforo",
+      "heading": "2. Fórmula práctica según el número de asistentes (30 a 300 personas)",
+      "level": 2,
+      "paragraphs": [
+        "Como regla rápida de campo, calcula entre 6 y 10 vatios RMS reales por cada asistente en un salón cerrado, y entre 12 y 18 vatios RMS por asistente si el evento es al aire libre. Estas cifras contemplan que todo el sistema trabaje cómodo al 60-75 % de su capacidad máxima, evitando que el limitador comprima la mezcla cuando la pista se llena.",
+        "En una fiesta privada de 30 personas en casa o un local pequeño, una pareja de cajas activas de 10 o 12 pulgadas (600 a 800 W RMS totales) sobra por completo. Al subir a 80 o 150 invitados en una boda o evento corporativo, necesitas un mínimo de 1.200 a 2.000 W RMS reales repartidos entre dos tops de 12 pulgadas y al menos un subwoofer."
+      ],
+      "callout": {
+        "label": "No confundas aforo total con pista de baile",
+        "text": "En una boda de 200 invitados en un salón grande, rara vez bailan los 200 a la vez frente a los altavoces; normalmente hay unos 100-120 en pista y el resto conversando en mesas. Concentra la cobertura en la pista y evita apuntar directamente hacia las mesas de los mayores."
+      }
+    },
+    {
+      "id": "interior-cerrado-vs-jardin-aire-libre",
+      "heading": "3. Interior cerrado vs jardín al aire libre: la pérdida de graves",
+      "level": 2,
+      "paragraphs": [
+        "En una sala cerrada con techo bajo y paredes sólidas, las ondas graves rebotan y se refuerzan entre sí, sumando gratuitamente entre +3 dB y +6 dB de presión en las frecuencias bajas. Por eso un par de altavoces de 12 pulgadas sin subwoofer pueden sonar contundentes dentro de un bar o sótano.",
+        "En cuanto sacas esos mismos altavoces a un jardín, finca o terraza sin paredes, las frecuencias graves se dispersan en todas direcciones sin retorno alguno. El resultado habitual es que la música suena chillona y sin cuerpo a menos de diez metros de la cabina. En exteriores es obligatorio duplicar la reserva de potencia en graves o elevar los tops en trípodes por encima de las cabezas del público para que las personas de la primera fila no bloqueen los agudos."
+      ]
+    },
+    {
+      "id": "tabla-dimensionamiento-eventos-dj",
+      "heading": "4. Tabla de referencia rápida por aforo y entorno",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla orientativa para elegir el tamaño de altavoces y la potencia RMS conjunta necesaria según el tamaño del evento y si se celebra bajo techo o al aire libre."
+      ],
+      "table": {
+        "caption": "Dimensionamiento de equipo PA según aforo y espacio",
+        "headers": [
+          "Aforo aproximado",
+          "Potencia RMS (Interior)",
+          "Potencia RMS (Exterior)",
+          "Configuración recomendada",
+          "SPL objetivo en pista"
+        ],
+        "rows": [
+          [
+            "Hasta 30 personas",
+            "300 - 600 W RMS",
+            "600 - 1.000 W RMS",
+            "2 altavoces activos de 10\" o 12\"",
+            "94 - 98 dB SPL"
+          ],
+          [
+            "50 - 80 personas",
+            "800 - 1.200 W RMS",
+            "1.400 - 2.000 W RMS",
+            "2 tops de 12\" (subwoofer opcional en interior)",
+            "98 - 100 dB SPL"
+          ],
+          [
+            "100 - 150 personas",
+            "1.500 - 2.200 W RMS",
+            "2.500 - 3.500 W RMS",
+            "2 tops de 12\" + 1 subwoofer de 15\" o 18\"",
+            "100 - 102 dB SPL"
+          ],
+          [
+            "200 - 300 personas",
+            "2.800 - 4.000 W RMS",
+            "4.500 - 6.000 W RMS",
+            "2 tops de 12\"/15\" + 2 subwoofers de 18\"",
+            "102 - 105 dB SPL"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-anadir-subwoofer-y-filtro-pasa-altos",
+      "heading": "5. Cuándo añadir un subwoofer y activar el filtro pasa altos",
+      "level": 2,
+      "paragraphs": [
+        "Añadir un subwoofer no sirve solo para que tiemble el suelo por debajo de los 80 Hz; su mayor beneficio técnico es descargar de trabajo a los altavoces principales. Reproducir subgraves profundos consume más del 70 % de la energía del amplificador y obliga al cono de 12 pulgadas a hacer excursiones largas que ensucian las frecuencias medias de las voces.",
+        "Al conectar el subwoofer y activar el filtro pasa altos (High Pass Filter o cruce a 80-100 Hz) en tus tops, los altavoces superiores dejan de reproducir subgraves, ganan entre 3 y 6 dB extra de volumen limpio en medios y agudos, y evitan entrar en protección térmica en eventos de larga duración."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor comprar dos altavoces de 15 pulgadas sin subwoofer o dos de 12 pulgadas con un subwoofer de 18?",
+      "answer": "Sin duda, dos tops de 12 pulgadas acompañados de un subwoofer dedicado de 15 o 18 pulgadas. El sistema de 3 vías suena mucho más definido en voces, alcanza mayor profundidad real por debajo de 45 Hz y resulta más fácil de transportar y elevar en trípodes."
+    },
+    {
+      "question": "¿Sirven los monitores de estudio de 5 u 8 pulgadas para una fiesta de 30 personas?",
+      "answer": "No es recomendable. Los monitores de estudio están diseñados para escucha de campo cercano a 1-2 metros y carecen de rejilla metálica, asas y limitadores de protección para soportar música comprimida a alto volumen durante horas."
+    },
+    {
+      "question": "¿A qué altura debo colocar los altavoces en trípodes?",
+      "answer": "La bocina de agudos (tweeter) debe quedar siempre por encima de las cabezas del público asistente, normalmente a unos 2 metros del suelo. Si los dejas a la altura del pecho, las personas de la primera fila absorberán todos los agudos y el fondo de la sala escuchará un sonido apagado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

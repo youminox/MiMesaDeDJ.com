@@ -1,0 +1,172 @@
+{
+  "id": 272,
+  "slug": "como-limpiar-y-mantener-maquina-de-humo-para-que-no-se-obstruya",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cómo Limpiar tu Máquina de Humo DJ para Evitar Obstrucciones del Calentador",
+  "metaDescription": "Lavado periódico con solución limpiadora adecuada, purga antes de guardarla y por qué jamás mezclar aceites o líquidos caseros.",
+  "primaryKeyword": "limpiar mantener maquina de humo dj",
+  "secondaryKeywords": [
+    "limpiar mantener maquina de humo dj guia",
+    "limpiar mantener maquina de humo dj paso a paso",
+    "limpiar mantener maquina de humo dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver limpiar mantener maquina de humo dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Chauvet DJ Hurricane 700"
+  ],
+  "gearSpecBadge": {
+    "category": "Mantenimiento de Efectos DJ",
+    "connectivity": "Depósito de líquido base agua + bloque calentador de aluminio/cobre",
+    "softwareOrFormat": "Solución limpiadora específica o agua destilada + vinagre blanco (80/20)",
+    "idealVenue": "Eventos móviles, bodas, fiestas privadas y salas de ensayos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que una máquina de humo DJ se obstruya, realiza una limpieza cada 40 horas de uso o antes de guardarla por largas temporadas: vacía el depósito, pasa unos 150 ml de líquido limpiador específico (o mezcla de 80 % agua destilada y 20 % vinagre blanco destilado) disparando en un lugar ventilado hasta vaciar el conducto, y aclara después con agua destilada pura.",
+  "products": [
+    {
+      "name": "Chauvet DJ Hurricane 700",
+      "badge": "Máquina Fiable de Eventos",
+      "bestFor": "DJs móviles que buscan una máquina compacta de calentamiento rápido para realzar haces LED y láser",
+      "priceRange": "55 - 69 € / $59 - $69",
+      "keySpecs": [
+        "Calentador de 470 W con tiempo de precalentamiento de apenas 2,5 minutos",
+        "Capacidad del depósito de 0,6 litros con salida de 1.500 pies cúbicos por minuto",
+        "Control remoto con cable incluido para disparos puntuales desde cabina",
+        "Diseño ligero de 1,8 kg fácil de mantener y purgar tras cada bolo"
+      ],
+      "pros": [
+        "Muy económica y con repuestos de bomba y líquidos oficiales fáciles de encontrar",
+        "Consume poco líquido y no satura salas pequeñas si se usa en ráfagas cortas"
+      ],
+      "cons": [
+        "No incorpora control DMX (funciona por mando con cable)",
+        "Requiere líquidos de base acuosa de calidad para no taponar su boquilla fina"
+      ],
+      "analysis": "La Chauvet DJ Hurricane 700 es una de las máquinas más habituales en el maletero de DJs de bodas y cumpleaños por su rapidez de calentamiento y bajo peso. Precisamente por tener un conducto térmico compacto, agradece enormemente una purga limpia antes de guardarla en el trastero. Si la usas exclusivamente con líquido de niebla/humo certificado de base agua y ejecutas una limpieza cada pocos meses, puede durar años sin perder presión en la boquilla.",
+      "queryES": "Chauvet DJ Hurricane 700 maquina humo",
+      "queryUS": "Chauvet DJ Hurricane 700 fog machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-obstruyen-maquinas-humo",
+      "heading": "1. Por qué se obstruye el bloque calentador de una máquina de humo",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de cualquier máquina de humo hay dos piezas críticas: una bomba eléctrica que succiona el líquido del depósito y un bloque calentador metálico (normalmente aluminio con un serpentín interno) que supera los 200 °C para vaporizar instantáneamente esa mezcla. Cuando el líquido es de mala calidad o lleva meses estancado en el depósito, el glicol y los aditivos se caramelizan en las paredes calientes del serpentín.",
+        "Con cada evento, esos residuos sólidos reducen el diámetro útil del tubo hasta que la máquina empieza a escupir gotas líquidas calientes, pierde fuerza de proyección o deja de sacar humo por completo aunque oigas vibrar la bomba. Si la bomba trabaja en seco o contra un tapón sólido durante demasiado tiempo, acaba quemándose."
+      ],
+      "bullets": [
+        "Señal temprana 1: el chorro de humo sale débil, entrecortado o con ruido de gorgoteo.",
+        "Señal temprana 2: olor acre a quemado y gotas aceitosas cayendo delante de la boquilla.",
+        "Causa principal: dejar líquido dentro del depósito durante meses sin usar la máquina."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-paso-a-paso",
+      "heading": "2. Protocolo de limpieza paso a paso (cada 40 horas o fin de temporada)",
+      "level": 2,
+      "paragraphs": [
+        "No esperes a que la máquina deje de funcionar para limpiarla. Haz este mantenimiento preventivo al aire libre o en un garaje ventilado después de unas 40 horas acumuladas de funcionamiento, o siempre que vayas a guardarla más de un mes sin eventos.",
+        "Primero, desenchufa la máquina, deja que el depósito esté frío y vacía todo el líquido de humo sobrante en su garrafa original (si no está contaminado). Vierte unos 150 ml de líquido limpiador comercial para máquinas de humo —o en su defecto una mezcla de 80 % de agua destilada y 20 % de vinagre blanco destilado— en el depósito. Enciende la máquina, espera a que el piloto indique temperatura lista y pulsa el disparador en ráfagas de 10 a 15 segundos hasta consumir casi toda la solución."
+      ],
+      "callout": {
+        "label": "Nunca olvides el aclarado final con agua destilada",
+        "text": "Si utilizas la mezcla casera de agua destilada y vinagre blanco para desincrustar cal o glicol quemado, debes hacer una segunda pasada final con 100 ml de agua destilada pura antes de apagarla. Dejar restos ácidos de vinagre dentro del serpentín caliente puede corroer las juntas de la bomba."
+      }
+    },
+    {
+      "id": "liquidos-prohibidos-que-destruyen-la-maquina",
+      "heading": "3. Líquidos prohibidos que jamás debes mezclar en el depósito",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más destructivos en eventos improvisados es intentar fabricar líquido casero con glicerina de farmacia y agua del grifo, o peor aún, añadir aceites esenciales y ambientadores al depósito para dar olor. El agua del grifo contiene cal y minerales que cristalizan en segundos a 220 °C, sellando el calentador como cemento.",
+        "Por su parte, los aceites aromáticos no se vaporizan correctamente en máquinas térmicas convencionales: dejan una película carbonizada imposible de disolver y generan vapores irritantes para los invitados. Usa siempre fluidos de base acuosa formulados para máquinas térmicas y, si quieres aroma, utiliza exclusivamente aditivos hidrosolubles certificados para humo DJ."
+      ]
+    },
+    {
+      "id": "tabla-mantenimiento-diagnostico",
+      "heading": "4. Tabla de diagnóstico rápido: síntoma, causa y solución",
+      "level": 2,
+      "paragraphs": [
+        "Esta guía rápida te permite identificar si tu máquina de humo solo necesita una limpieza o si el problema está en la bomba o el termostato."
+      ],
+      "table": {
+        "caption": "Diagnóstico de averías comunes en máquinas de humo DJ y mantenimiento recomendado",
+        "headers": [
+          "Síntoma en cabina",
+          "Causa más probable",
+          "Acción recomendada",
+          "Frecuencia preventiva"
+        ],
+        "rows": [
+          [
+            "Bomba suena pero no sale humo",
+            "Obstrucción parcial o burbuja de aire",
+            "Limpieza con solución / revisar tubo succión",
+            "Purgar cada 40 horas de uso"
+          ],
+          [
+            "Escupe gotas calientes por la boquilla",
+            "Calentador sucio o disparo sin temperatura",
+            "Esperar piloto listo y limpiar serpentín",
+            "Usar líquido certificado base agua"
+          ],
+          [
+            "No calienta ni enciende luz Ready",
+            "Fusible térmico o termostato dañado",
+            "Revisión en servicio técnico (no forzar)",
+            "Dejar enfriar 20 min antes de mover"
+          ],
+          [
+            "La bomba no hace ningún ruido al pulsar",
+            "Mando desconectado o bomba quemada",
+            "Probar cable del mando y revisar fusible",
+            "No disparar nunca con depósito vacío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-purgar-y-guardar-maquina",
+      "heading": "5. Cómo purgarla y transportarla después de cada bolo",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar una fiesta a las cuatro de la madrugada, la tentación de meter la máquina caliente directamente en el maletero es grande, pero moverla a 200 °C con el tubo lleno acelera la fatiga de los sellos internos. Apágala unos 15 minutos antes de recoger el resto del cableado para que baje la temperatura.",
+        "Comprueba que el tapón del depósito quede bien cerrado en posición vertical durante el trayecto para evitar derrames sobre cables o flight cases. Si sabes que no tendrás otro evento en las próximas cuatro o seis semanas, saca la manguera de succión del depósito, dispara dos segundos al aire para vaciar la bomba sin quemarla y guarda el líquido restante bien cerrado lejos del sol."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar agua destilada sola para limpiar una máquina de humo?",
+      "answer": "El agua destilada sola ayuda a arrastrar restos frescos de fluido si acabas de usar la máquina, pero cuando ya existe una obstrucción leve o restos de glicol reseco necesitarás un líquido limpiador comercial específico o una dilución de agua destilada con un 20 % de vinagre blanco."
+    },
+    {
+      "question": "¿Qué diferencia hay entre líquido de humo (Fog) y líquido de niebla fina (Haze)?",
+      "answer": "El líquido de humo tradicional (Fog) es más denso y crea nubes visibles blancas, mientras que el líquido Haze está formulado para máquinas hazer de neblina continua, produciendo una bruma casi invisible que solo resalta los haces de luz. No intercambies líquidos de máquinas Hazer basadas en aceite con máquinas térmicas estándar."
+    },
+    {
+      "question": "¿Por qué mi máquina de humo hace saltar los detectores de incendios de los salones?",
+      "answer": "Las partículas de vapor del humo estándar activan los sensores ópticos de humo convencionales de hoteles y salones de bodas. Antes de encenderla en un recinto cerrado, consulta siempre con el encargado del local; en muchos sitios solo permiten máquinas de niebla baja con hielo o hazer muy suaves."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ]
+}

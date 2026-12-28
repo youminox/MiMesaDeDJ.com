@@ -1,0 +1,192 @@
+{
+  "id": 98,
+  "slug": "altavoces-pa-10-vs-12-vs-15-pulgadas-para-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Altavoces PA de 10\", 12\" o 15\" para DJ Móvil: Guía de Elección",
+  "metaDescription": "Equilibrio entre pegada en graves sin subwoofer (15\"), versatilidad y peso manejable (12\") y claridad vocal con subwoofer dedicado (10\"–12\").",
+  "primaryKeyword": "altavoces pa 10 vs 12 vs 15 pulgadas",
+  "secondaryKeywords": [
+    "altavoces pa 10 vs 12 vs 15 pulgadas guia",
+    "altavoces pa 10 vs 12 vs 15 pulgadas paso a paso",
+    "altavoces pa 10 vs 12 vs 15 pulgadas dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver altavoces pa 10 vs 12 vs 15 pulgadas en cabina DJ.",
+  "amazonBrandsModels": [
+    "JBL EON715",
+    "Electro-Voice ZLX-12P-G2"
+  ],
+  "gearSpecBadge": {
+    "category": "Sonido PA para DJ Móvil",
+    "connectivity": "XLR / Jack TRS balanceado, DSP integrado",
+    "softwareOrFormat": "Cajas activas bi-amplificadas de 2 vías",
+    "idealVenue": "Bodas, fiestas privadas, terrazas y eventos de 40 a 250 personas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1264,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los altavoces PA de 12 pulgadas son la opción más equilibrada para el DJ móvil porque ofrecen graves suficientes para eventos de hasta 100 personas, buena definición vocal y un peso manejable de unos 14 a 17 kg. Elige 15 pulgadas si pinchas sin subwoofer y necesitas más cuerpo en graves, y apuesta por 10 pulgadas solo si trabajas siempre acompañado de un subwoofer de 15 o 18 pulgadas.",
+  "products": [
+    {
+      "name": "Electro-Voice ZLX-12P-G2",
+      "badge": "Estándar Versátil de 12\"",
+      "bestFor": "DJs móviles que buscan equilibrio entre peso, presión sonora y claridad en bodas y eventos",
+      "priceRange": "520 - 590 € / $549 - $599",
+      "keySpecs": [
+        "Woofer de 12 pulgadas y motor de compresión de titanio con 1000 W pico Clase D",
+        "SPL máximo de 127 dB con guía de ondas SST patentada por Electro-Voice",
+        "Mezclador digital integrado con pantalla LCD, presets DSP y Bluetooth estéreo",
+        "Peso contenido de 14,8 kg con tres asas ergonómicas para montaje en trípode"
+      ],
+      "pros": [
+        "Medios y voces extremadamente limpios incluso a volúmenes altos",
+        "Muy fácil de levantar solo hasta un trípode de 2 metros sin lesionarse la espalda"
+      ],
+      "cons": [
+        "Si pinchas música electrónica o reggaetón para más de 100 personas necesitará subwoofer"
+      ],
+      "analysis": "La segunda generación del Electro-Voice ZLX-12P mantiene el trono entre los DJs de eventos por una razón física sencilla: su cono de 12 pulgadas responde con rapidez en las frecuencias medias donde viven las voces y las cajas, mientras su DSP interno permite recortar graves si añades un subwoofer o realzarlos en modo Club cuando trabajas solo con dos cajas.",
+      "queryES": "Electro Voice ZLX 12P G2",
+      "queryUS": "Electro Voice ZLX 12P G2"
+    },
+    {
+      "name": "JBL EON715",
+      "badge": "Pegada de 15\" sin Subwoofer",
+      "bestFor": "Eventos medianos donde necesitas presencia en graves con solo dos altavoces sobre trípode",
+      "priceRange": "580 - 650 € / $599 - $649",
+      "keySpecs": [
+        "Woofer de 15 pulgadas de diseño personalizado con amplificación de 1300 W pico",
+        "Respuesta en frecuencia desde 45 Hz (-10 dB) y SPL máximo de 128 dB",
+        "Procesador dbx integrado con supresor automático de acoples (AFS) y EQ de 8 bandas",
+        "Peso de 16,9 kg y roscas M10 para volado o montaje en barra"
+      ],
+      "pros": [
+        "Baja hasta 45 Hz con autoridad, ahorrándote cargar un subwoofer en fiestas medianas",
+        "Control completo mediante la app JBL Pro Connect desde el teléfono"
+      ],
+      "cons": [
+        "Volumen físico más aparatoso para maleteros pequeños y trípodes ligeros"
+      ],
+      "analysis": "El JBL EON715 demuestra cuándo merece la pena subir a 15 pulgadas. Su recinto más grande y su cono de 38 centímetros mueven suficiente aire como para que un set de música urbana o house tenga pegada en el pecho sin llevar cajón de subgraves. A cambio, exige trípodes robustos de acero y algo más de espacio en el vehículo.",
+      "queryES": "JBL EON715 altavoz PA",
+      "queryUS": "JBL EON715 powered speaker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-cono-10-12-15-pulgadas",
+      "heading": "1. Qué cambia realmente entre un cono de 10\", 12\" y 15\"",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro del altavoz de graves (woofer) determina cuánto aire puede desplazar la caja y con qué velocidad reacciona ante los transitorios. Un cono de 10 pulgadas es ligero y se mueve muy rápido, lo que se traduce en medios nítidos y voces cristalinas, pero su superficie reducida limita la extensión por debajo de los 60 o 65 Hz.",
+        "Al pasar a 12 o 15 pulgadas aumenta la masa móvil y el volumen interno del recinto. Esto permite reproducir frecuencias más bajas (hasta 45 o 50 Hz en modelos de 15 pulgadas) con mayor sensación física, aunque a costa de que el altavoz sea más pesado, más voluminoso y ligeramente menos ágil en el rango medio-alto donde cruza con el motor de agudos."
+      ],
+      "bullets": [
+        "10 pulgadas: máxima portabilidad (10–13 kg) y claridad vocal; pide subwoofer para música de baile.",
+        "12 pulgadas: el todoterreno de la industria móvil (14–17 kg) con buena pegada y gran definición.",
+        "15 pulgadas: mayor extensión de graves autónomos (17–22 kg), ideal si no quieres cargar subwoofer."
+      ]
+    },
+    {
+      "id": "cuando-elegir-altavoces-10-pulgadas",
+      "heading": "2. Cuándo elegir altavoces PA de 10 pulgadas",
+      "level": 2,
+      "paragraphs": [
+        "Un par de cajas de 10 pulgadas brilla en dos escenarios muy concretos: ceremonias, cócteles o sonorización de discursos donde la inteligibilidad de la palabra manda, y sistemas modulares 2.1 o 2.2 donde uno o dos subwoofers dedicados se encargan de todo lo que ocurre por debajo de 100 Hz.",
+        "Cuando activas el filtro paso alto (High Pass Filter) a 100 Hz en una caja de 10 pulgadas para descargarla de los subgraves, su amplificador gana muchísimo margen dinámico y la dispersión de los medios suena más abierta y controlada que la de un altavoz de 15 pulgadas trabajando en solitario."
+      ]
+    },
+    {
+      "id": "por-que-12-pulgadas-es-el-estandar-dj",
+      "heading": "3. Por qué 12 pulgadas sigue siendo el estándar del DJ móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si solo puedes comprar una pareja de altavoces para cubrir bodas, cumpleaños, bares pequeños y eventos corporativos, las 12 pulgadas ofrecen el mejor compromiso técnico y logístico. Entran sin problema en el asiento trasero o maletero de un coche compacto y una sola persona puede subirlas al trípode con seguridad.",
+        "Además, funcionan igual de bien solas en salones de hasta 80 o 100 invitados que acompañadas de un subwoofer de 15 o 18 pulgadas cuando el aforo crece hasta las 200 personas."
+      ],
+      "callout": {
+        "label": "Regla de oro para trípodes y carga",
+        "text": "Un altavoz de 15 pulgadas de gama media pesa entre 17 y 21 kg. Nunca lo montes sobre trípodes económicos de aluminio fino; exige soportes de acero certificados para al menos 35–40 kg y eleva la base hasta que el tweeter supere las cabezas del público."
+      }
+    },
+    {
+      "id": "tabla-comparativa-10-vs-12-vs-15",
+      "heading": "4. Tabla comparativa rápida: PA de 10\", 12\" y 15\"",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las diferencias prácticas de respuesta en frecuencia, peso medio, aforo recomendado y necesidad de subwoofer para tres formatos habituales en cabinas móviles."
+      ],
+      "table": {
+        "caption": "Comparativa técnica de altavoces PA activos según diámetro del woofer",
+        "headers": [
+          "Tamaño de woofer",
+          "Extensión grave típica",
+          "Peso medio por caja",
+          "Aforo sin subwoofer",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "10 pulgadas",
+            "55 Hz – 65 Hz",
+            "10 – 13 kg",
+            "30 – 60 personas (música ambiente)",
+            "Cócteles, monitor de cabina o satélite con sub"
+          ],
+          [
+            "12 pulgadas",
+            "48 Hz – 55 Hz",
+            "14 – 17 kg",
+            "60 – 110 personas",
+            "DJ móvil todo terreno, bodas y salas medianas"
+          ],
+          [
+            "15 pulgadas",
+            "42 Hz – 48 Hz",
+            "17 – 22 kg",
+            "90 – 150 personas",
+            "Fiestas sin subwoofer y música urbana/electrónica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-los-subgraves-en-15-pulgadas",
+      "heading": "5. El límite real de los 15 pulgadas frente a un sistema con subwoofer",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un altavoz de 15 pulgadas ofrece claramente más cuerpo que uno de 12 pulgadas cuando ambos están sobre un trípode, conviene no confundir unos graves llenos con subgraves de club. Al estar elevados a dos metros del suelo, los altavoces de rango completo pierden el refuerzo acústico natural del piso, por lo que las frecuencias por debajo de 45 Hz se disipan rápido en exteriores o carpas abiertas.",
+        "Si tu especialidad es el techno, el reggaetón o el drum and bass para más de 120 personas, una pareja de 12 pulgadas más un buen subwoofer activo en el suelo superará siempre en pegada y limpieza a dos cajas de 15 pulgadas trabajando al límite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un altavoz de 10 pulgadas como monitor de cabina DJ?",
+      "answer": "Sí, de hecho es uno de los tamaños favoritos para cabina (Booth) en eventos medianos y grandes porque ocupa poco espacio junto a la mesa, ofrece una respuesta rápida para cuadrar mezclas de oído y se puede inclinar en el suelo en posición de cuña."
+    },
+    {
+      "question": "¿Suenan más fuerte los altavoces de 15 pulgadas que los de 12 pulgadas?",
+      "answer": "No necesariamente en volumen general (SPL máximo), ya que dos modelos equivalentes de la misma serie suelen rondar los 126–128 dB. La diferencia está en que el de 15 pulgadas reproduce las frecuencias graves más profundas con mayor presión y menos esfuerzo."
+    },
+    {
+      "question": "¿Qué combinación es mejor si ya tengo un subwoofer de 18 pulgadas?",
+      "answer": "Si siempre vas a salir con un subwoofer de 18 pulgadas, la combinación ganadora son dos tops de 10 o 12 pulgadas. Cargar con dos cajas de 15 pulgadas sobre barra teniendo un sub abajo añade peso innecesario y ofrece menor definición vocal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

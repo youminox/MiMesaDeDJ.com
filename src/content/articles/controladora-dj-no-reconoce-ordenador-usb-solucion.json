@@ -1,0 +1,173 @@
+{
+  "id": 107,
+  "slug": "controladora-dj-no-reconoce-ordenador-usb-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Mi Controladora DJ No la Reconoce el PC o Mac: 9 Soluciones",
+  "metaDescription": "Diagnóstico rápido de cables USB-C de datos vs carga, permisos de micrófono/audio en macOS, drivers ASIO en Windows y puertos con alimentación insuficiente.",
+  "primaryKeyword": "controladora dj no reconoce pc mac",
+  "secondaryKeywords": [
+    "controladora dj no reconoce pc mac guia",
+    "controladora dj no reconoce pc mac paso a paso",
+    "controladora dj no reconoce pc mac dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver controladora dj no reconoce pc mac en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4"
+  ],
+  "gearSpecBadge": {
+    "category": "Diagnóstico de Hardware y Drivers USB",
+    "connectivity": "USB-B a USB-A, USB-C a USB-C (datos), hubs alimentados",
+    "softwareOrFormat": "Windows 10/11 (ASIO/WASAPI), macOS Sequoia/Sonoma/Ventura (Core Audio)",
+    "idealVenue": "Resolución rápida antes de una sesión en casa, bolos móviles o cabinas de club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu PC o Mac no reconoce la controladora DJ, el 70 % de los casos se debe a un cable USB-C de solo carga sin pines de datos, a un puerto USB con energía insuficiente o a permisos de seguridad bloqueados en macOS (Privacidad > Micrófono y Acceso a accesorios). En Windows, el fallo habitual es no instalar el driver ASIO específico del fabricante o tener otra app acaparando la tarjeta de sonido.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Estabilidad USB-C moderna",
+      "bestFor": "Evitar conflictos de drivers gracias a su compatibilidad Class Compliant",
+      "priceRange": "289 € - 319 €",
+      "keySpecs": [
+        "Conexión USB-C separada para datos de ordenador y alimentación externa opcional",
+        "Dispositivo Class Compliant en macOS y Windows (funciona sin driver en muchos modos)",
+        "Desbloqueo hardware directo de Rekordbox y Serato DJ Lite",
+        "Consumo energético optimizado para funcionar desde un solo puerto de portátil"
+      ],
+      "pros": [
+        "Puerto USB-C dedicado para inyectar corriente extra con cargador si el portátil entrega poco voltaje",
+        "Muy estable frente a desconexiones por caídas de tensión en puertos USB antiguos",
+        "Reconocimiento casi instantáneo en Rekordbox 6/7 y Serato"
+      ],
+      "cons": [
+        "El cable USB-C incluido de serie es corto si colocas el portátil en un soporte alto",
+        "Si la conectas al puerto marcado como solo carga (Power) no enviará datos al PC"
+      ],
+      "analysis": "Gran parte de los sustos en cabina ocurren con equipos que mezclan alimentación y datos en un puerto USB-B antiguo o que exigen demasiada corriente al portátil. La Pioneer DJ DDJ-FLX4 incorpora una solución muy inteligente: separa en la parte trasera la toma USB-C de datos hacia el ordenador y una segunda toma USB-C exclusiva para conectar un adaptador de corriente externo si usas una tablet o un portátil con puertos USB de baja potencia.",
+      "queryES": "Pioneer DJ DDJ-FLX4",
+      "queryUS": "Pioneer DJ DDJ-FLX4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cable-de-datos-vs-cable-de-carga",
+      "heading": "1. El culpable número uno: cables USB-C de solo carga y puertos equivocados",
+      "level": 2,
+      "paragraphs": [
+        "Muchas controladoras modernas como la DDJ-FLX4, DDJ-FLX2 o sistemas Denon usan conexión USB-C. Es muy común coger por error el cable blanco de carga rápida de un teléfono móvil o una batería externa: muchos de esos cables solo llevan hilos de cobre para corriente eléctrica (5V) y carecen de los pines internos de transmisión de datos, o bien solo soportan velocidades USB 2.0 inestables.",
+        "Además, en controladoras con dos puertos USB-C traseros, uno está etiquetado con el icono de ordenador/tablet y el otro con un icono de enchufe (Power). Si conectas el ordenador al puerto de alimentación eléctrica, la controladora encenderá sus luces pero el software jamás la detectará."
+      ],
+      "bullets": [
+        "Prueba siempre con el cable original de la caja o un cable USB-C certificado para datos (USB 3.0/3.2 o Thunderbolt).",
+        "En cables USB-B (cuadrados), evita cables de impresora genéricos muy largos (más de 2 metros) sin ferrita de blindaje.",
+        "Revisa que no haya pelusa compactada dentro del conector USB-C del portátil."
+      ]
+    },
+    {
+      "id": "matriz-diagnostico-rapido",
+      "heading": "2. Matriz de diagnóstico según los síntomas de tu equipo",
+      "level": 2,
+      "paragraphs": [
+        "Observar cómo reaccionan los LEDs de la controladora y qué aparece en el sistema operativo te permite descartar en treinta segundos si el fallo es eléctrico, de cableado o de software."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de errores de conexión USB en cabinas DJ",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "No enciende ninguna luz al enchufar",
+            "Puerto USB muerto, cable roto o falta adaptador de corriente externo",
+            "Cambiar de puerto USB, probar otro cable o conectar fuente AC"
+          ],
+          [
+            "Las luces parpadean en bucle y se apagan",
+            "Puerto USB con amperaje insuficiente (típico en hubs sin fuente)",
+            "Conectar directo al portátil sin hub y desactivar ahorro de energía USB"
+          ],
+          [
+            "Enciende luces pero el software no responde",
+            "Cable de solo carga, driver bloqueado o conflicto MIDI en el sistema",
+            "Instalar driver oficial, revisar permisos en macOS o cerrar otras apps de audio"
+          ],
+          [
+            "Funciona el control MIDI pero no sale audio",
+            "Tarjeta de sonido no seleccionada o fallo de permiso de micrófono",
+            "Seleccionar la controladora como salida de audio en Preferencias del software"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "soluciones-en-macos",
+      "heading": "3. Soluciones específicas para macOS (Ventura, Sonoma y Sequoia)",
+      "level": 2,
+      "paragraphs": [
+        "Apple endureció los permisos de seguridad hasta el punto de bloquear hardware DJ recién conectado si el usuario pulsa 'No permitir' por accidente. Si tu Mac tiene chip M1, M2, M3 o M4 y no detecta la controladora o no entra audio por los canales, revisa tres ajustes del sistema.",
+        "Primero, entra en Ajustes del Sistema > Privacidad y Seguridad > Micrófono y asegúrate de que Rekordbox, Serato o VirtualDJ tengan el interruptor activado (macOS trata las entradas de tarjeta de sonido externa como un micrófono). Segundo, en la misma pestaña de Privacidad y Seguridad, baja hasta 'Permitir la conexión de accesorios' y selecciona 'Preguntar siempre' o 'Permitir siempre' para evitar bloqueos USB."
+      ],
+      "bullets": [
+        "Si el driver del fabricante requiere extensión del sistema (kext), deberás aprobarla manualmente en Privacidad y Seguridad tras reiniciar.",
+        "Abre la app nativa 'Configuración de Audio MIDI' en Mac para comprobar si el dispositivo aparece en la lista de Audio y en la ventana de Estudio MIDI.",
+        "Evita adaptadores baratos de USB-A a USB-C que solo cargan o se desconectan al mínimo roce."
+      ]
+    },
+    {
+      "id": "soluciones-en-windows",
+      "heading": "4. Soluciones específicas para Windows 10 y 11",
+      "level": 2,
+      "paragraphs": [
+        "En Windows, muchas controladoras de Pioneer, Denon, Traktor o Reloop necesitan su controlador ASIO oficial descargado desde la web del fabricante antes de abrir el programa DJ. Aunque Windows detecte el dispositivo genérico, sin el driver ASIO correcto el software no verá la tarjeta de sonido o sufrirá chasquidos y cortes.",
+        "Otro enemigo silencioso en Windows es la suspensión selectiva USB. Por defecto, los planes de energía para portátiles apagan la corriente de los puertos USB tras unos minutos de inactividad o cuando el nivel de batería baja. Entra en el Administrador de dispositivos, despliega 'Controladoras de bus serie universal', haz clic derecho en cada 'Concentrador raíz USB' > Propiedades > Administración de energía y desmarca la casilla 'Permitir que el equipo apague este dispositivo para ahorrar energía'."
+      ],
+      "callout": {
+        "label": "Cierra navegadores y apps en segundo plano",
+        "text": "En Windows, si tienes abierto Chrome con YouTube, Discord o Spotify mientras lanzas tu software DJ, el sistema operativo puede bloquear la tarjeta de sonido en modo exclusivo WASAPI. Cierra todas las aplicaciones de audio antes de conectar la controladora y desactiva en Panel de Control > Sonido la opción 'Permitir que las aplicaciones tomen el control exclusivo' si usas drivers compartidos."
+      }
+    },
+    {
+      "id": "firmware-y-puertos-en-hubs",
+      "heading": "5. Actualización de firmware, modo demostración y hubs USB",
+      "level": 2,
+      "paragraphs": [
+        "Si tu controladora enciende un espectáculo de luces continuo (modo demo / Vegas Mode) y no responde al ordenador, es señal de que no ha establecido comunicación de datos con el host. Desconecta cualquier hub USB multipuerto pasivo: las controladoras DJ deben ir conectadas directamente a un puerto nativo del ordenador o, en última instancia, a un hub USB 3.0 con alimentador de corriente propio conectado a la pared.",
+        "Por último, verifica si existe una actualización de firmware pendiente para tu modelo. Cuando actualizas a una versión mayor de macOS o Windows, los fabricantes publican parches de firmware para resolver incompatibilidades en el chip controlador USB interno de la mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi controladora DJ se desconecta sola a los 20 minutos de pinchar?",
+      "answer": "Casi siempre ocurre por el ahorro de energía USB en Windows, por un cable USB con holgura que pierde contacto con las vibraciones de los graves, o por usar un hub USB sin alimentación externa que no aguanta el pico de consumo de LEDs y tarjeta de sonido."
+    },
+    {
+      "question": "¿Necesito instalar drivers si mi controladora es Class Compliant?",
+      "answer": "En macOS los equipos Class Compliant funcionan de forma nativa con Core Audio sin instalar nada extra. En Windows, aunque pueden funcionar con WASAPI genérico, siempre conviene instalar el driver ASIO del fabricante para lograr la menor latencia posible y evitar interferencias con el audio del sistema."
+    },
+    {
+      "question": "¿Qué hago si el Administrador de dispositivos de Windows muestra un triángulo amarillo?",
+      "answer": "Indica un fallo de controlador o de firma digital. Desinstala el dispositivo desde el Administrador de dispositivos marcando 'Eliminar el software de controlador', reinicia el ordenador, descarga la última versión del driver desde la web oficial del fabricante e instálalo con la controladora desconectada hasta que el asistente te pida enchufarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

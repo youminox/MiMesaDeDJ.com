@@ -1,0 +1,170 @@
+{
+  "id": 154,
+  "slug": "como-montar-capsula-en-portacapsulas-headshell-alineacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cómo Montar y Alinear una Cápsula en un Portacápsulas (Headshell)",
+  "metaDescription": "Código de colores de los 4 cablecillos (rojo, verde, blanco, azul), distancia de overhang de 52 mm y cuándo conviene más una Concorde integrada.",
+  "primaryKeyword": "montar capsula portacapsulas headshell dj",
+  "secondaryKeywords": [
+    "montar capsula portacapsulas headshell dj guia",
+    "montar capsula portacapsulas headshell dj paso a paso",
+    "montar capsula portacapsulas headshell dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver montar capsula portacapsulas headshell dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Audio-Technica AT-XP3"
+  ],
+  "gearSpecBadge": {
+    "category": "Mantenimiento de Giradiscos DJ",
+    "connectivity": "Montura estándar SME de 4 pines con 4 terminales codificados por color",
+    "softwareOrFormat": "Vinilo tradicional y código de tiempo DVS (Serato / Rekordbox / Traktor)",
+    "idealVenue": "Cabinas de vinilo, setups DVS domésticos y clubs con Technics/PLX/LP140"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar una cápsula en un portacápsulas DJ estándar (SME), conecta los cuatro cablecillos respetando el código de color (Blanco arriba izquierda, Azul abajo izquierda, Rojo arriba derecha y Verde abajo derecha), atornilla el cuerpo sin apretar del todo y ajusta la punta de la aguja exactamente a 52 mm desde la arandela de goma trasera del portacápsulas (estándar Technics/Pioneer/Audio-Technica) antes de fijar los tornillos.",
+  "products": [
+    {
+      "name": "Audio-Technica AT-XP3",
+      "badge": "Cápsula DJ de Referencia Económica",
+      "bestFor": "DJs de vinilo y DVS que buscan alta salida, aguja cónica resistente y montaje sencillo en headshell",
+      "priceRange": "55 - 69 € / $59 - $69",
+      "keySpecs": [
+        "Aguja cónica de 0,6 mil con fuerza de apoyo recomendada de 2 a 4 g (estándar 3 g)",
+        "Voltaje de salida de 5,5 mV optimizado para señal DVS y mesas de club",
+        "Diseño de carcasa con gran visibilidad de la punta de la aguja sobre el surco"
+      ],
+      "pros": [
+        "Permite ver exactamente dónde cae la aguja en cabinas oscuras",
+        "Compatible con agujas superiores de la serie XP (XP5 y XP7) si quieres mejorar después"
+      ],
+      "cons": [
+        "Requiere montaje y alineación manual en portacápsulas frente a una Concorde integrada"
+      ],
+      "analysis": "La Audio-Technica AT-XP3 es una de las mejores cápsulas para montar sobre portacápsulas tradicional si quieres gastar menos de 70 euros sin sacrificar estabilidad de surco en backcueing. Su salida de 5,5 mV alimenta con soltura los previos phono tanto de vinilos reales como de discos de código de tiempo DVS.",
+      "queryES": "Audio-Technica AT-XP3",
+      "queryUS": "Audio-Technica AT-XP3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "herramientas-y-precauciones-antes-de-empezar",
+      "heading": "1. Herramientas necesarias y protección de la aguja",
+      "level": 2,
+      "paragraphs": [
+        "Montar una cápsula nueva es una operación sencilla, pero requiere pulso tranquilo porque el vástago (cantilever) de la aguja es extremadamente frágil ante golpes laterales. Antes de tocar los cables o los tornillos, retira el protector plástico de la aguja solo al final del proceso —o directamente desliza la aguja fuera de la cápsula si el modelo lo permite— para evitar doblarla con los dedos o el destornillador.",
+        "Solo necesitarás unas pinzas de punta fina (de depilar o electrónica) para encajar los terminales metálicos sin estirar del cable, un destornillador plano pequeño no imantado y una regla milimetrada o un calibrador de overhang de 52 mm."
+      ],
+      "bullets": [
+        "Trabaja sobre una mesa despejada y bien iluminada con un paño debajo para no perder las tuercas pequeñas.",
+        "Nunca tires de los cables de colores por la funda de plástico; sujeta siempre el conector metálico con las pinzas.",
+        "Comprueba si tu cápsula trae rosca interna (como algunas modernas) o requiere tuercas superiores."
+      ]
+    },
+    {
+      "id": "codigo-de-colores-de-los-4-cables",
+      "heading": "2. Código de colores de los 4 cablecillos del portacápsulas",
+      "level": 2,
+      "paragraphs": [
+        "Todos los portacápsulas universales de bayoneta SME utilizan cuatro cables codificados por color para separar la señal positiva y la masa de los canales izquierdo y derecho. Si inviertes los positivos con las tierras escucharás un zumbido grave constante (hum) o pérdida de fase en graves; si cruzas rojo y blanco invertirás el panorama estéreo.",
+        "En la parte trasera de la cápsula verás grabadas las letras R+, R-, L+, L- (o simplemente los colores pintados alrededor de cada pin). Conecta cada terminal con suavidad usando las pinzas hasta notar que entra firme sin forzar la placa trasera."
+      ]
+    },
+    {
+      "id": "tabla-codigo-colores-headshell",
+      "heading": "3. Tabla de correspondencia estándar de pines y colores",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta referencia rápida para conectar cualquier cápsula DJ o hi-fi en un portacápsulas estándar de 4 pines."
+      ],
+      "table": {
+        "caption": "Código universal de colores en cápsulas y portacápsulas SME",
+        "headers": [
+          "Color del cable",
+          "Sigla en la cápsula",
+          "Función de señal",
+          "Posición mirando el portacápsulas desde atrás"
+        ],
+        "rows": [
+          [
+            "Blanco (White)",
+            "L+ / L",
+            "Canal Izquierdo Positivo",
+            "Arriba a la izquierda"
+          ],
+          [
+            "Azul (Blue)",
+            "L- / LG",
+            "Canal Izquierdo Tierra (Masa)",
+            "Abajo a la izquierda"
+          ],
+          [
+            "Rojo (Red)",
+            "R+ / R",
+            "Canal Derecho Positivo",
+            "Arriba a la derecha"
+          ],
+          [
+            "Verde (Green)",
+            "R- / RG",
+            "Canal Derecho Tierra (Masa)",
+            "Abajo a la derecha"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alineacion-y-overhang-de-52-mm",
+      "heading": "4. Cómo ajustar el overhang de 52 mm y la alineación recta",
+      "level": 2,
+      "paragraphs": [
+        "Una vez conectados los cuatro cables, pasa los dos tornillos por las ranuras del portacápsulas y rosca ligeramente las tuercas sin apretarlas del todo, de modo que la cápsula pueda deslizarse hacia delante y hacia atrás. En los brazos en S estándar de giradiscos DJ como el Technics SL-1200/1210, Pioneer PLX-1000/500, Audio-Technica AT-LP140XP/120X y Reloop RP-7000, la distancia correcta de montaje (overhang) es exactamente de 52 mm.",
+        "Esa medida se toma desde la punta de diamante de la aguja hasta la cara plana de la arandela de goma negra situada en la base del conector trasero del portacápsulas. Cuando la punta coincida con los 52 mm y los laterales de la cápsula estén perfectamente paralelos a los bordes del portacápsulas (sin girar hacia dentro ni hacia fuera), aprieta ambos tornillos de forma alterna y firme."
+      ],
+      "callout": {
+        "label": "No olvides recalibrar el brazo tras el montaje",
+        "text": "Cada cápsula y portacápsulas tiene un peso distinto. Después de instalar el conjunto en el brazo en S, vuelve a poner el contrapeso a cero flotante y ajusta la fuerza de apoyo (generalmente entre 3 y 4 gramos en cápsulas DJ) más el antiskating correspondiente."
+      }
+    },
+    {
+      "id": "portacapsulas-tradicional-vs-ortofon-concorde",
+      "heading": "5. Cuándo compensa un portacápsulas tradicional frente a una Concorde integrada",
+      "level": 2,
+      "paragraphs": [
+        "Las cápsulas integradas tipo Ortofon Concorde (MKII Mix, DJ o Club) eliminan por completo los cablecillos y los tornillos: las enroscas directamente al brazo SME y ya vienen prealineadas a los 52 mm exactos. Son la opción más cómoda si cambias de cabina cada noche en clubs.",
+        "Sin embargo, el montaje clásico en portacápsulas sigue teniendo ventajas claras: es bastante más económico (puedes montar una excelente Audio-Technica AT-XP3 por unos 60 €), te permite experimentar con distintos pesos adicionales en la parte superior para scratch pesado y facilita reemplazar un cable roto o probar cápsulas hi-fi elípticas para digitalizar vinilos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si aprieto demasiado los tornillos de la cápsula?",
+      "answer": "Si la carcasa de la cápsula es de plástico, un apriete excesivo puede agrietarla o deformar el ángulo de apoyo. Aprieta hasta que la cápsula no se mueva al hacer presión suave con el dedo, sin forzar el metal contra el plástico."
+    },
+    {
+      "question": "¿Puedo usar un transportador Baerwald en lugar de los 52 mm en un giradiscos DJ?",
+      "answer": "Para escucha doméstica con agujas elípticas, una plantilla Baerwald reduce ligeramente la distorsión en las pistas internas del disco. Pero para uso DJ con agujas esféricas y backcueing, la medida recta de 52 mm del fabricante ofrece el mejor equilibrio entre tracción y estabilidad."
+    },
+    {
+      "question": "¿Los cablecillos vienen incluidos con la cápsula o con el portacápsulas?",
+      "answer": "Los cuatro cablecillos de colores vienen siempre preinstalados en el portacápsulas (headshell), nunca en la caja de la cápsula. La caja de la cápsula incluye únicamente los tornillos y tuercas de montaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

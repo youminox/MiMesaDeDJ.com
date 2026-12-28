@@ -1,0 +1,193 @@
+{
+  "id": 76,
+  "slug": "como-colocar-monitores-dj-triangulo-equilatero-altura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Altura, Ángulo y Triángulo Equilátero para Colocar tus Monitores DJ",
+  "metaDescription": "Posiciona tus tweeters a la altura del oído y sepáralos de la pared trasera para lograr imagen estéreo real sin retumbe de graves.",
+  "primaryKeyword": "colocar monitores dj altura triangulo",
+  "secondaryKeywords": [
+    "colocar monitores dj altura triangulo guia",
+    "colocar monitores dj altura triangulo paso a paso",
+    "colocar monitores dj altura triangulo dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver colocar monitores dj altura triangulo en cabina DJ.",
+  "amazonBrandsModels": [
+    "IsoAcoustics ISO-155",
+    "KRK Rokit 5 G4"
+  ],
+  "gearSpecBadge": {
+    "category": "Acústica y Ergonomía de Cabina",
+    "connectivity": "Monitores activos de campo cercano",
+    "softwareOrFormat": "Triángulo equilátero, desacoplamiento y eje de tweeter",
+    "idealVenue": "Home studio, habitación de práctica y cabina de DJ doméstica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar correctamente tus monitores DJ debes formar un triángulo equilátero perfecto donde la distancia entre ambos altavoces sea idéntica a la distancia desde cada altavoz hasta tus oídos (habitualmente entre 1 y 1,5 metros). Además, los tweeters deben quedar exactamente a la altura de tus oídos en tu postura habitual de mezcla (de pie o sentado) y separados al menos 20 a 30 centímetros de la pared trasera para evitar retumbes artificiales de graves.",
+  "products": [
+    {
+      "name": "IsoAcoustics ISO-155 Soportes de Aislamiento Acústico (Pareja)",
+      "badge": "Elevación y Desacoplamiento Real",
+      "bestFor": "Elevar monitores de 5 pulgadas a la altura del oído sobre una mesa sin que vibre el escritorio",
+      "priceRange": "95 - 119 € / $99 - $119",
+      "keySpecs": [
+        "Soporte regulable en dos alturas e inclinación variable hasta 6,5 grados",
+        "Aisladores patentados que eliminan la transferencia de vibraciones a la mesa",
+        "Dimensiones de plataforma de 155 x 190 mm, aptas para monitores de hasta 18 kg por unidad",
+        "Acabado metálico modular con tubos cortos y largos incluidos en la caja"
+      ],
+      "pros": [
+        "Limpia el rango medio-grave al evitar que el tablero de la mesa resuene como una caja acústica",
+        "Permite inclinar ligeramente los tweeters hacia arriba si la mesa es algo baja"
+      ],
+      "cons": [
+        "Precio superior al de unas simples cuñas de espuma acústica"
+      ],
+      "analysis": "Colocar unos monitores activos directamente encima de una mesa de madera provoca que las frecuencias graves se transmitan al tablero y emborronen la mezcla. Los IsoAcoustics ISO-155 resuelven dos problemas de golpe: elevan los monitores de 5 pulgadas para acercar el tweeter a la altura real de tus oídos cuando pinchas de pie, y desacoplan mecánicamente la caja acústica del escritorio, mejorando la nitidez de bombos y bajos al instante.",
+      "queryES": "IsoAcoustics ISO-155 soportes monitores",
+      "queryUS": "IsoAcoustics ISO-155 monitor stands"
+    },
+    {
+      "name": "KRK Rokit 5 G4 Monitor Activo de Campo Cercano (5 Pulgadas)",
+      "badge": "Referencia de Cabina Doméstica",
+      "bestFor": "DJs que buscan pegada clara en graves con puerto bass-reflex frontal para espacios reducidos",
+      "priceRange": "155 - 179 € (unidad) / $189 (unidad)",
+      "keySpecs": [
+        "Woofer de Kevlar de 5 pulgadas y tweeter de 1 pulgada con 55 W RMS bi-amplificados",
+        "Puerto bass-reflex frontal que reduce el retumbe al colocarlos cerca de la pared",
+        "Pantalla trasera DSP con ecualizador gráfico integrado de 25 preajustes de sala",
+        "Base de espuma de alta densidad integrada bajo el chasis"
+      ],
+      "pros": [
+        "El puerto frontal facilita su colocación en habitaciones pequeñas o escritorios pegados a la pared",
+        "Ecualizador DSP integrado para recortar graves si la esquina de tu cuarto amplifica en exceso"
+      ],
+      "cons": [
+        "Requieren calibrar bien el volumen de entrada con cables balanceados TRS/XLR para evitar ruido de fondo"
+      ],
+      "analysis": "Los KRK Rokit 5 G4 son un clásico en cabinas domésticas de DJ gracias a su puerto bass-reflex frontal. Al expulsar el aire grave hacia delante y no hacia la pared trasera, sufren menos cancelaciones cuando tienes la mesa pegada al muro. Además, su pantalla trasera con DSP permite atenuar los graves en -2 dB o -3 dB si tu habitación tiende a retumbar.",
+      "queryES": "KRK Rokit 5 G4 monitor",
+      "queryUS": "KRK Rokit 5 G4 monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-triangulo-equilatero",
+      "heading": "1. La regla del triángulo equilátero y el ángulo de 60 grados",
+      "level": 2,
+      "paragraphs": [
+        "Los monitores de estudio de campo cercano están diseñados para proyectar un campo estéreo preciso en un punto de escucha concreto llamado sweet spot. Para lograrlo, mide la distancia que separa el centro del woofer izquierdo del centro del woofer derecho (por ejemplo, 120 cm). La distancia desde cada altavoz hasta el centro de tu cabeza debe ser exactamente esa misma medida (120 cm).",
+        "A continuación, gira ambos monitores hacia dentro formando un ángulo de 30 grados respecto a la pared frontal (60 grados entre sí), de modo que sus ejes acústicos apunten directamente hacia tus oídos y converjan ligeramente detrás de tu nuca. Si los dejas mirando recto en paralelo, perderás definición en el centro de la mezcla y los efectos de panorama o reverbs sonarán difusos."
+      ],
+      "bullets": [
+        "Distancia habitual en cabina DJ doméstica: entre 90 cm y 150 cm por lado del triángulo.",
+        "Evita separar demasiado los monitores en mesas muy anchas si vas a estar pegado a la controladora."
+      ]
+    },
+    {
+      "id": "altura-del-tweeter-de-pie-vs-sentado",
+      "heading": "2. Altura del tweeter: el error clásico al pinchar de pie",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que los graves se propagan de forma casi omnidireccional, las frecuencias agudas emitidas por el tweeter son muy direccionales. Si los altavoces quedan a la altura de tu cintura o tu pecho porque están apoyados directamente sobre la mesa donde tienes la controladora, escucharás una mezcla apagada, con exceso de medios-graves y falta de claridad en hi-hats y voces.",
+        "La regla acústica exige alinear el punto medio entre el tweeter y el woofer (o directamente el tweeter) con la altura de tus oídos en la postura en la que realmente pinchas. Si mezclas de pie, necesitarás pies de suelo independientes detrás de la mesa o soportes de sobremesa elevados; si los dejas más bajos por falta de espacio, inclínalos hacia arriba unos 10 o 15 grados con cuñas o soportes regulables para que apunten a tu cara."
+      ],
+      "callout": {
+        "label": "Prueba rápida de eje acústico",
+        "text": "Pon un tema con platillos claros, agáchate hasta poner tus oídos exactamente a la altura de los tweeters y vuelve a ponerte de pie. Si notas que al levantarte desaparece el brillo de los agudos, tus monitores están demasiado bajos o sin inclinación."
+      }
+    },
+    {
+      "id": "distancia-a-la-pared-y-esquinas",
+      "heading": "3. Separación de la pared trasera y efecto frontera (Boundary Effect)",
+      "level": 2,
+      "paragraphs": [
+        "Pegar los monitores completamente a la pared trasera —y peor aún, meter uno de ellos en una esquina de la habitación— dispara un fenómeno acústico llamado efecto frontera. Las ondas graves que rodean la caja rebotan en el muro casi sin retardo y se suman en fase con el sonido directo, inflando artificialmente los subgraves entre +3 dB y +6 dB mientras cancelan ciertas frecuencias medias.",
+        "Procura dejar al menos entre 20 y 40 centímetros entre la parte trasera del monitor y la pared, especialmente si tu modelo tiene el puerto bass-reflex detrás (como unos Pioneer DM-40D o Yamaha HS5). Evita también encajonar los altavoces dentro de estanterías cerradas; si el espacio es muy justo, utiliza monitores con salida de aire frontal y activa el recorte de graves trasero (LF Trim) a -2 dB."
+      ]
+    },
+    {
+      "id": "tabla-guia-colocacion-cabina",
+      "heading": "4. Tabla de referencia rápida según tamaño de habitación y postura",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume las medidas prácticas más habituales para ajustar tus monitores sin necesidad de micrófonos de medición ni tratamiento acústico complejo."
+      ],
+      "table": {
+        "caption": "Parámetros recomendados para posicionar monitores DJ activos",
+        "headers": [
+          "Escenario de cabina",
+          "Distancia entre monitores",
+          "Altura / Inclinación",
+          "Distancia mínima a pared"
+        ],
+        "rows": [
+          [
+            "Escritorio sentado (monitores 4\")",
+            "85 - 110 cm",
+            "Tweeter a 115 - 125 cm del suelo (soportes bajos)",
+            "15 - 25 cm"
+          ],
+          [
+            "Mesa DJ de pie (monitores 5\")",
+            "110 - 140 cm",
+            "Tweeter a 155 - 170 cm (pies de suelo o soportes altos)",
+            "25 - 40 cm"
+          ],
+          [
+            "Cabina amplia (monitores 7\" - 8\")",
+            "140 - 180 cm",
+            "Tweeter a altura de oído + desacoplamiento firme",
+            "40 - 60 cm"
+          ],
+          [
+            "Espacio pegado a pared",
+            "100 - 120 cm",
+            "Inclinación hacia oído + LF Trim en -2 dB",
+            "Mínimo 15 cm (preferible bass-reflex frontal)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "desacoplamiento-y-orientacion-horizontal",
+      "heading": "5. Desacoplamiento mecánico y por qué no tumbar monitores convencionales",
+      "level": 2,
+      "paragraphs": [
+        "Apoyar la base de un monitor activo directamente sobre una mesa hueca de aglomerado convierte el mueble entero en un altavoz secundario que vibra en torno a los 100-150 Hz. Usar almohadillas de espuma de alta densidad o soportes con elastómeros como los IsoAcoustics interrumpe esa transmisión mecánica y limpia al instante la pegada del bombo.",
+        "Por último, resiste la tentación estética de tumbar horizontalmente unos monitores de dos vías convencionales (salvo que el fabricante indique explícitamente que son de diseño simétrico). Al colocarlos de lado, la distancia desde el woofer y el tweeter hasta cada oído deja de ser simétrica, creando cancelaciones de fase en la zona de cruce cada vez que mueves la cabeza por la cabina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor colocar los monitores sobre pies de suelo independientes o sobre la mesa DJ?",
+      "answer": "Siempre es mejor usar pies de suelo independientes detrás o a los lados de la mesa. Así evitas que las vibraciones del golpe de los platos o del uso de los pads se transmitan a los altavoces y viceversa, además de alcanzar la altura de oído fácilmente."
+    },
+    {
+      "question": "¿Cuánto espacio necesito dejar detrás si mi monitor tiene el bass-reflex delantero?",
+      "answer": "Aunque el puerto delantero tolera mejor estar cerca de la pared que un puerto trasero, sigue siendo recomendable dejar al menos 15 centímetros de margen para reducir el refuerzo de graves por reflexión en el muro."
+    },
+    {
+      "question": "¿A qué altura exacta pongo los monitores si mido 1,75 m y pincho de pie?",
+      "answer": "Tu oído estará aproximadamente a unos 160-163 cm del suelo. El centro del tweeter de tus monitores debería quedar entre 155 y 165 cm de altura, o ligeramente más bajo con una inclinación ascendente hacia tu rostro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

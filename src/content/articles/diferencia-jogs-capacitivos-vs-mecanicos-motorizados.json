@@ -1,0 +1,196 @@
+{
+  "id": 113,
+  "slug": "diferencia-jogs-capacitivos-vs-mecanicos-motorizados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Jogs Capacitivos vs Mecánicos vs Motorizados: Diferencias Reales",
+  "metaDescription": "Cómo influye la tecnología del plato en el back-cueing, el scratch rápido, la resistencia a la humedad en exteriores y el peso del equipo.",
+  "primaryKeyword": "jogs capacitivos vs mecanicos motorizados",
+  "secondaryKeywords": [
+    "jogs capacitivos vs mecanicos motorizados guia",
+    "jogs capacitivos vs mecanicos motorizados paso a paso",
+    "jogs capacitivos vs mecanicos motorizados dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver jogs capacitivos vs mecanicos motorizados en cabina DJ.",
+  "amazonBrandsModels": [
+    "Hercules DJControl Inpulse T7",
+    "Pioneer DJ DDJ-FLX10"
+  ],
+  "gearSpecBadge": {
+    "category": "Ingeniería de Cabina y Platos DJ",
+    "connectivity": "Sensores táctiles capacitivos, microinterruptores mecánicos, motores Direct Drive",
+    "softwareOrFormat": "Rekordbox, Serato DJ Pro, Traktor, VirtualDJ",
+    "idealVenue": "Desde habitaciones y bodas en exterior hasta cabinas de club y turntablism"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los jogs capacitivos detectan el contacto del dedo por conductividad eléctrica (ligeros y rápidos, pero sensibles a humedad o manos muy secas); los jogs mecánicos usan un microinterruptor físico bajo el plato (estándar en CDJ-3000 y DDJ-FLX10 por su fiabilidad en exteriores); y los platos motorizados giran mediante un motor de tracción directa para replicar la inercia real de un giradiscos de vinilo, ideales para scratch.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX10",
+      "badge": "Referencia en Jogs Mecánicos",
+      "bestFor": "DJs de club y eventos que buscan tacto de CDJ con ajuste de tensión y pantalla en el plato",
+      "priceRange": "1.599 - 1.649 € / $1.599 - $1.699",
+      "keySpecs": [
+        "Jogs mecánicos de tamaño completo (206 mm) heredados de la serie CDJ",
+        "Ajuste físico de resistencia/tensión (Jog Feel) para poner el plato más duro o suave",
+        "Pantalla circular central personalizable con forma de onda, BPM y estado de Stems",
+        "4 canales compatibles con Rekordbox y Serato DJ Pro con salidas XLR y Booth TRS"
+      ],
+      "pros": [
+        "Tacto inmune al sudor, humedad ambiental o cambios bruscos de temperatura",
+        "Permite regular la resistencia mecánica al gusto del DJ para back-cueing preciso"
+      ],
+      "cons": [
+        "Plato estático sin giro motorizado para quienes vienen del vinilo tradicional"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX10 ilustra por qué los platos mecánicos siguen siendo la elección predilecta en cabinas profesionales y eventos en exteriores. Sus jogs de 206 milímetros utilizan un sistema de detección por presión física idéntico al de un CDJ de club: no importa si pinchas con las manos húmedas en una terraza de verano, si hay niebla de máquina de humo o si usas guantes finos en invierno, el plato solo detiene la canción cuando ejerces una ligera presión vertical hacia abajo. Además, su dial de tensión Jog Feel permite endurecer el giro para cuadrar transiciones largas sin desplazamientos accidentales.",
+      "queryES": "Pioneer DJ DDJ-FLX10",
+      "queryUS": "Pioneer DJ DDJ-FLX10"
+    },
+    {
+      "name": "Hercules DJControl Inpulse T7",
+      "badge": "Platos Motorizados Portátiles",
+      "bestFor": "DJs que quieren sensación de vinilo giratorio real en menos de 5 kilos de peso",
+      "priceRange": "649 - 699 € / $699 - $749",
+      "keySpecs": [
+        "Doble plato motorizado de 7 pulgadas con discos de vinilo y patinadores (slipmats) reales",
+        "Motores de tracción directa de alto par que alcanzan velocidad en décimas de segundo",
+        "Salidas Master balanceadas XLR + RCA y doble toma de auriculares",
+        "Peso contenido de 5 kg con patas retráctiles para elevar la mesa"
+      ],
+      "pros": [
+        "Inercia real de vinilo para scratch, baby scratch y cueing sobre el borde del disco",
+        "Mucho más ligera y asequible que las mesas motorizadas de gama alta"
+      ],
+      "cons": [
+        "Requiere más cuidado en transporte para no golpear los ejes motorizados"
+      ],
+      "analysis": "La Hercules DJControl Inpulse T7 democratizó los platos motorizados al reducir el peso a cinco kilos sin renunciar a discos de siete pulgadas con patinadores reales. Al pulsar Play, el plato gira físicamente bajo tus dedos, permitiendo frenar la música rozando el borde del vinilo o lanzar un scratch con el mismo retorno natural que un giradiscos clásico, pero con el tamaño y precio de una controladora intermedia.",
+      "queryES": "Hercules DJControl Inpulse T7",
+      "queryUS": "Hercules DJControl Inpulse T7"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-jogs-capacitivos",
+      "heading": "1. Jogs capacitivos: cómo funcionan y sus puntos débiles",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de controladoras de gama entrada y media (como la DDJ-FLX4, Traktor Kontrol S2 o Denon DJ Prime GO+) emplean jogs capacitivos. Su superficie superior suele ser metálica o estar recubierta de una pintura conductora conectada a un sensor que mide cambios en el campo eléctrico cuando apoyas la yema del dedo, exactamente igual que la pantalla de un teléfono móvil.",
+        "Su ventaja principal es el coste reducido, el bajo peso y una sensibilidad inmediata: basta rozar la parte superior del plato para detener la pista en modo Vinyl y hacer back-cueing. Sin embargo, presentan dos inconvenientes bien documentados en directo: si el ambiente es muy húmedo o cae una gota de condensación sobre el plato, el sensor puede quedarse bloqueado pensando que hay un dedo encima; y al contrario, si tienes las manos extremadamente secas o llevas guantes en eventos al aire libre, puede fallar la detección táctil."
+      ]
+    },
+    {
+      "id": "jogs-mecanicos-estandar-club",
+      "heading": "2. Jogs mecánicos: el secreto detrás del tacto de un CDJ",
+      "level": 2,
+      "paragraphs": [
+        "Los jogs mecánicos (presentes en los CDJ-2000NXS2, CDJ-3000, XDJ-XZ, XDJ-AZ y DDJ-FLX10) prescinden de sensores capacitivos. En su lugar, la superficie superior del plato descansa sobre pequeños resortes y microinterruptores físicos. Cuando apoyas la mano para hacer cueing o scratch, la tapa del jog desciende una fracción de milímetro y pulsa el interruptor mecánico.",
+        "Este diseño ofrece una fiabilidad absoluta bajo cualquier clima, soporta humedad, sudor y polvo de festivales sin disparos fantasma, y permite integrar una rueda de ajuste de tensión (Vinyl Speed / Jog Adjust) para endurecer o suavizar el giro mecánico. Su única pega es el mayor coste de fabricación, el peso extra y un ligero ruido de clic mecánico apenas audible al presionar."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre las tres tecnologías de plato en cabina DJ",
+        "headers": [
+          "Característica",
+          "Jog Capacitivo",
+          "Jog Mecánico",
+          "Plato Motorizado"
+        ],
+        "rows": [
+          [
+            "Detección de toque",
+            "Sensor eléctrico (conductividad)",
+            "Microinterruptor físico por presión",
+            "Giro activo + slipmat bajo vinilo real"
+          ],
+          [
+            "Sensibilidad a humedad/frío",
+            "Alta (puede fallar o bloquearse)",
+            "Nula (inmune a humedad y guantes)",
+            "Nula (física pura del disco)"
+          ],
+          [
+            "Ajuste de resistencia",
+            "Muy poco habitual",
+            "Sí (dial mecánico Jog Feel)",
+            "Par motor fijo o ajustable + slipmat"
+          ],
+          [
+            "Peso y complejidad",
+            "Muy ligero y económico",
+            "Medio-alto",
+            "Alto (motores y transformador)"
+          ],
+          [
+            "Mejor uso",
+            "Portabilidad y mezcla electrónica",
+            "Estándar club, bodas y exteriores",
+            "Scratch, turntablism y DJs de vinilo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "platos-motorizados-traccion-directa",
+      "heading": "3. Platos motorizados: inercia real de vinilo sin agujas",
+      "level": 2,
+      "paragraphs": [
+        "En los platos motorizados (como la Rane One, Pioneer DJ DDJ-REV7, Hercules Inpulse T7 o Traktor Kontrol S4 MK3), el disco superior gira impulsado por un motor eléctrico de tracción directa, imitando un giradiscos Technics o PLX-1000 en formato reducido de 7 pulgadas.",
+        "Para el turntablism y el scratch rápido, la diferencia es abismal. Al soltar un disco motorizado después de un cue, el motor devuelve la canción a su velocidad exacta con una tracción física real bajo la palma de la mano, y puedes usar el deslizamiento del patinador (slipmat) mientras el plato sigue girando debajo. A cambio, añaden peso al equipo, requieren alimentación eléctrica dedicada (no funcionan solo por USB) y exigen algo más de mimo al transportarlos."
+      ],
+      "callout": {
+        "label": "Mito del beatmatching en directo",
+        "text": "Un jog motorizado no te hace cuadrar mejor canciones de house o techno que un jog mecánico de CDJ; simplemente cambia la sensación táctil al frenar o acelerar el borde del plato y aporta una referencia visual física constante del movimiento de la pista."
+      }
+    },
+    {
+      "id": "influencia-en-back-cueing-y-scratch",
+      "heading": "4. Cómo afecta cada tecnología al back-cueing y al scratch rápido",
+      "level": 2,
+      "paragraphs": [
+        "Durante el back-cueing (mover el plato adelante y atrás sobre el primer bombo antes de soltarlo a tiempo), un jog capacitivo responde con suavidad extrema porque no necesitas hacer fuerza hacia abajo. Esto resulta cómodo en sesiones largas de mezcla suave, aunque si apoyas el dedo sin querer mientras ajustas el borde lateral (pitch bend) puedes detener el tema por error.",
+        "En el scratch rápido (chirps, transforms o flares), los platos mecánicos con poca tensión ofrecen una respuesta muy limpia, pero los platos motorizados siguen siendo los reyes indiscutibles porque el disco empuja hacia adelante en cuanto levantas los dedos, evitando esa sensación artificial de plato muerto de los jogs estáticos."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-entorno",
+      "heading": "5. Qué tecnología elegir según dónde vayas a pinchar",
+      "level": 2,
+      "paragraphs": [
+        "Si pinchas en casa, pubs cerrados o viajas ligero, un jog capacitivo moderno (como el de la DDJ-FLX4 o Prime GO+) cumple sobradamente sin encarecer ni lastrar la mochila. Si trabajas en eventos al aire libre, terrazas junto al mar o aspiras a adaptarte sin esfuerzo a las cabinas de clubes con CDJ-3000, prioriza platos mecánicos.",
+        "Por último, reserva los platos motorizados para sesiones de hip-hop, open-format con scratch técnico o si llevas años pinchando con vinilo y echas de menos la interacción física del plato en movimiento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a veces se detiene la música sola en un jog capacitivo?",
+      "answer": "Suele ocurrir por condensación de humedad en la superficie metálica, electricidad estática o una mala toma de tierra en la instalación eléctrica del local, lo que engaña al sensor capacitivo haciéndole creer que estás tocando el plato. Limpiar el plato con un paño seco o activar el modo Vinyl Off suele resolverlo al instante."
+    },
+    {
+      "question": "¿Los platos motorizados gastan mucha electricidad o pueden ir por USB?",
+      "answer": "No pueden alimentarse únicamente por USB de un ordenador porque los motores de tracción directa necesitan corriente continua estable de mayor amperaje. Todos los equipos con platos motorizados incluyen su propia fuente de alimentación externa o cable de corriente AC."
+    },
+    {
+      "question": "¿Es mejor un jog mecánico que uno capacitivo para aprender a pinchar?",
+      "answer": "No es obligatorio empezar con uno mecánico; la mayoría de principiantes aprenden perfectamente con jogs capacitivos como los de la DDJ-FLX4. El jog mecánico se valora más cuando ya pinchas en entornos exigentes o buscas la misma resistencia física de un reproductor de club."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

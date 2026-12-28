@@ -1,0 +1,227 @@
+{
+  "id": 197,
+  "slug": "controladoras-roland-dj-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "controladoras-dj",
+  "title": "Controladoras Roland DJ: DJ-202, DJ-505 y DJ-707M Comparadas",
+  "metaDescription": "Comparamos la serie Roland DJ con cajas de ritmos TR integradas, baja latencia y gestión de sonido móvil profesional en la DJ-707M.",
+  "primaryKeyword": "controladoras roland dj",
+  "secondaryKeywords": [
+    "controladoras roland dj opiniones",
+    "controladoras roland dj amazon",
+    "controladoras roland dj precio",
+    "comprar controladoras roland dj"
+  ],
+  "searchIntentSummary": "Intención comercial directa para controladoras roland dj con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Roland DJ-202",
+    "Roland DJ-505",
+    "Roland DJ-707M"
+  ],
+  "gearSpecBadge": {
+    "category": "Controladoras DJ con Caja de Ritmos Integrada",
+    "connectivity": "USB Audio/MIDI, salidas RCA/XLR, salida MIDI Out en DJ-202/505/707M",
+    "softwareOrFormat": "Serato DJ Lite / Serato DJ Pro + secuencias TR-808/909",
+    "idealVenue": "Sesiones híbridas con percusión en vivo, eventos móviles, bodas y producción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1642,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de controladoras Roland DJ, la DJ-202 es la mejor opción económica para iniciarse en Serato con ritmos TR integrados; la Roland DJ-505 es la ganadora creativa gracias a su secuenciador físico TR-S de 16 pasos completo y Serato DJ Pro incluido; y la Roland DJ-707M es una bestia aparte diseñada para DJs móviles y de bodas con gestión avanzada de altavoces, 3 zonas de salida independientes y doble USB.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama Roland DJ: DJ-202, DJ-505 y DJ-707M",
+    "headers": [
+      "Modelo",
+      "Canales y software",
+      "Caja de ritmos TR",
+      "Salidas de audio",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Roland DJ-202",
+        "2 canales (4 decks), Serato DJ Lite",
+        "Básica mediante pads (TR-808/909/707/606)",
+        "RCA Master + MIDI Out",
+        "Principiantes que quieren jogs grandes y ritmos Roland"
+      ],
+      [
+        "Roland DJ-505",
+        "2 canales (4 decks), Serato DJ Pro incluido",
+        "Secuenciador TR-S físico completo de 16 pasos",
+        "XLR Master + TRS Booth + RCA + MIDI Out",
+        "DJs creativos, remixers en vivo y productores"
+      ],
+      [
+        "Roland DJ-707M",
+        "4 canales reales, Serato DJ Pro incluido",
+        "Patrones TR internos + escenas de audio",
+        "XLR Master + XLR Booth + RCA Zone Out + 2x USB",
+        "DJs móviles, bodas y eventos con múltiples zonas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roland DJ-505",
+      "badge": "Ganadora Creativa (Secuenciador TR-S)",
+      "bestFor": "DJs de hip-hop, house y formato abierto que quieren crear ritmos en directo sobre Serato DJ Pro",
+      "priceRange": "599 - 679 € / $649 - $699",
+      "keySpecs": [
+        "Controladora de 2 canales (4 decks) con desbloqueo nativo de Serato DJ Pro",
+        "Secuenciador físico TR-S de 16 pasos con sonidos ACB reales de TR-808 y TR-909",
+        "Jog wheels de baja latencia optimizados para scratch con anillo de aluminio",
+        "Salidas profesionales XLR balanceadas (Master), TRS (Booth) y entrada Phono/Line",
+        "Salida MIDI Out de 5 pines para sincronizar sintetizadores o cajas de ritmos externas"
+      ],
+      "pros": [
+        "Permite programar bombos 808 o cajas 909 en vivo sincronizados al BPM de Serato",
+        "Incluye licencia completa de Serato DJ Pro sin coste adicional",
+        "Construcción muy sólida con salidas XLR balanceadas y entrada para giradiscos externos"
+      ],
+      "cons": [
+        "Solo tiene dos faders físicos de canal (requiere alternar capas para decks 3 y 4)",
+        "Los controles de la sección TR ocupan espacio y reducen ligeramente la zona superior"
+      ],
+      "analysis": "La Roland DJ-505 es una de las controladoras más originales del mercado porque fusiona el mundo DJ de Serato con la herencia electrónica de Roland. No se trata de simples samples disparados al azar: su sección TR-S es un secuenciador real de 16 pasos con sonidos analógicos modelados (ACB) de las míticas TR-808 y TR-909 que se sincronizan automáticamente con Serato DJ Pro. Puedes lanzar una acapella, programar un patrón de bombo y charles debajo en cuestión de segundos y hasta enviar reloj MIDI por su puerto de 5 pines a un sintetizador externo.",
+      "queryES": "Roland DJ-505 controladora",
+      "queryUS": "Roland DJ-505 DJ controller"
+    },
+    {
+      "name": "Roland DJ-707M",
+      "badge": "Ganadora para DJ Móvil y Bodas",
+      "bestFor": "DJs profesionales de eventos que necesitan gestión de sonido PA, doble USB y tres salidas independientes",
+      "priceRange": "949 - 1.049 € / $999 - $1,099",
+      "keySpecs": [
+        "Mezclador real de 4 canales con 2 puertos USB-B para cambios de DJ sin cortes",
+        "Procesador DSP integrado con EQ de 4 bandas, compresor y supresor de acoples en micrófonos",
+        "Tres salidas independientes configurables (Master XLR, Booth XLR y Zone Out RCA)",
+        "10 memorias de escena para guardar ajustes de sala, micrófonos y niveles de evento",
+        "Incluye Serato DJ Pro con soporte para expansión DVS"
+      ],
+      "pros": [
+        "Ahorra llevar un procesador de altavoces y una mesa auxiliar para micrófonos en bodas",
+        "Doble puerto USB y entrada auxiliar frontal muy práctica para enchufar un móvil de emergencia",
+        "Tamaño sorprendentemente compacto para tener 4 canales, 2 USB y 2 entradas de micro XLR"
+      ],
+      "cons": [
+        "Los jog wheels son pequeños si estás acostumbrado a scratch o platos grandes",
+        "La pantalla LCD monocroma exige algo de práctica para navegar por los menús DSP"
+      ],
+      "analysis": "La Roland DJ-707M no busca imitar a una cabina de club: está diseñada con precisión quirúrgica para el DJ móvil de bodas y eventos corporativos. Incorpora un auténtico gestor de sonido en su interior con supresor automático de acoples para dos micrófonos XLR, compresor, limitador de salida para proteger tus altavoces PA y una salida Zone independiente por si necesitas enviar música ambiental a un cóctel en otra habitación mientras pruebas la pista principal.",
+      "queryES": "Roland DJ-707M controladora",
+      "queryUS": "Roland DJ-707M DJ controller"
+    },
+    {
+      "name": "Roland DJ-202",
+      "badge": "Mejor Puerta de Entrada Económica",
+      "bestFor": "Principiantes que prefieren Serato y quieren jog wheels grandes y baja latencia por menos de 300 €",
+      "priceRange": "259 - 299 € / $279 - $299",
+      "keySpecs": [
+        "Controladora compacta de 2 canales alimentada por USB para Serato DJ Lite",
+        "Jog wheels grandes de baja latencia heredados de gamas superiores",
+        "Secuenciador integrado de 8 sonidos por pista (TR-808, TR-909, TR-707, TR-606) en los pads",
+        "Salida MIDI Out de 5 pines y entrada de micrófono Jack con efectos Gate y Reverb"
+      ],
+      "pros": [
+        "Jogs muy responsivos y amplios para su rango de precio de entrada",
+        "Incluye salida MIDI Out y efectos en el micrófono, algo rarísimo por debajo de 300 €"
+      ],
+      "cons": [
+        "Solo incluye Serato DJ Lite (necesita licencia de pago para Serato DJ Pro)",
+        "Solo dispone de salida Master en RCA no balanceado"
+      ],
+      "analysis": "La Roland DJ-202 compite directamente con controladoras de entrada como la Pioneer DDJ-FLX4 o la Hercules Inpulse 300, diferenciándose por unos jog wheels sorprendentemente amplios y rápidos y por incluir kits de percusión Roland TR junto a una salida MIDI Out real.",
+      "queryES": "Roland DJ-202 controladora",
+      "queryUS": "Roland DJ-202 DJ controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-roland-frente-a-pioneer-o-numark",
+      "heading": "Qué hace única a la serie Roland DJ frente a Pioneer o Numark",
+      "level": 2,
+      "paragraphs": [
+        "Mientras casi todo el mercado de controladoras busca replicar la estética y efectos de los CDJ de club, Roland apostó por integrar su mayor fortaleza histórica: las cajas de ritmos TR (808, 909, 707 y 606) y el procesamiento de audio de baja latencia. Todas las controladoras Roland DJ destacan por una respuesta de jog wheel extremadamente rápida en Serato.",
+        "Además, incluso el modelo básico DJ-202 incorpora salida MIDI Out física de 5 pines y conversores de 24 bits/48 kHz de gran limpieza sonora, detalles pensados para quienes combinan sesión DJ con hardware musical o producción en vivo."
+      ],
+      "bullets": [
+        "Sonidos TR reales integrados en el hardware, no meros samples de software.",
+        "Conversores de audio de 24 bits limpios y con buen margen dinámico en salidas Master.",
+        "Sincronización MIDI física en toda la gama para enlazar sintetizadores o cajas externas."
+      ]
+    },
+    {
+      "id": "dj-202-vs-dj-505-el-salto-en-secuenciador",
+      "heading": "Roland DJ-202 vs DJ-505: el salto real del secuenciador TR-S",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas comparten un formato de dos canales y cuatro decks virtuales, la diferencia entre la DJ-202 y la DJ-505 es enorme. En la DJ-202 disparas y secuencias los ritmos TR utilizando los propios Performance Pads de goma, lo que obliga a alternar modos cuando quieres usar Hot Cues.",
+        "En la Roland DJ-505 dispones de un secuenciador físico independiente de 16 pasos (TR-S) en la parte superior central con controles dedicados de volumen, nivel de instrumento, nudge y mezcla. Además, la DJ-505 desbloquea Serato DJ Pro completo desde el primer día, añade salidas XLR balanceadas, salida Booth TRS y permite conectar giradiscos reales a sus canales."
+      ],
+      "callout": {
+        "label": "Consejo para sesiones híbridas con acapellas",
+        "text": "Si usas la DJ-505 con Serato DJ Pro, aprovecha los Stems de Serato para silenciar la batería de un tema clásico, activa un patrón de TR-909 o TR-808 en el secuenciador integrado y construye un remix en directo totalmente único sin preparar nada antes del bolo."
+      }
+    },
+    {
+      "id": "dj-707m-la-navaja-suiza-del-dj-de-bodas",
+      "heading": "Roland DJ-707M: por qué es la favorita oculta de los DJs de eventos",
+      "level": 2,
+      "paragraphs": [
+        "La Roland DJ-707M juega una liga distinta. En lugar de enfocarse en el turntablism o en grandes jog wheels, concentra en un chasis compacto de 47 cm de ancho todo lo que un DJ de bodas suele llevar en un rack aparte: doble entrada de micrófono XLR con ecualizador de 3 bandas, compresor y supresor automático de acoples (Anti-Feedback).",
+        "Su gestión de tres salidas independientes (Master XLR, Booth XLR y Zone Out RCA) permite, por ejemplo, mandar la música del cóctel a un jardín por la salida Zone mientras pruebas auriculares o micrófonos en la pista principal. Y gracias a sus 10 escenas guardables en memoria, recuperas al instante la ecualización exacta de tu equipo PA."
+      ]
+    },
+    {
+      "id": "compatibilidad-serato-y-virtualdj",
+      "heading": "Compatibilidad con Serato DJ Pro y otros programas",
+      "level": 2,
+      "paragraphs": [
+        "Toda la familia Roland DJ está diseñada mano a mano con Serato. La DJ-505 y la DJ-707M desbloquean Serato DJ Pro por hardware nada más conectar el cable USB, mientras que la DJ-202 funciona con Serato DJ Lite y permite actualizar a Pro mediante suscripción o compra de licencia.",
+        "Si prefieres VirtualDJ o Algoriddim djay Pro, también cuentan con mapeos compatibles, aunque la integración profunda de la pantalla y los controles del secuenciador TR brilla especialmente dentro de Serato DJ Pro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál de las tres controladoras Roland DJ comprar",
+    "paragraphs": [
+      "Elige la Roland DJ-202 si estás empezando en casa, tienes un presupuesto inferior a 300 € y buscas una controladora ligera con jogs grandes para aprender en Serato DJ Lite mientras juegas con ritmos clásicos de caja de ritmos.",
+      "Elige la Roland DJ-505 si pinchas en bares, haces scratch o te apasiona remezclar en directo con acapellas y percusión TR-808/909. Al incluir Serato DJ Pro, salidas XLR y entradas Phono/Line, es el equilibrio perfecto entre creatividad y prestaciones profesionales.",
+      "Elige la Roland DJ-707M si trabajas en bodas, eventos corporativos y sonorización móvil donde valoras más el doble puerto USB, las tres zonas de salida, el supresor de acoples en micrófonos y un tamaño fácil de transportar que unos jog wheels enormes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Roland DJ-505 incluye Serato DJ Pro gratis?",
+      "answer": "Sí. Tanto la Roland DJ-505 como la Roland DJ-707M desbloquean la licencia completa de Serato DJ Pro por hardware al conectarlas al ordenador. La DJ-202 incluye Serato DJ Lite."
+    },
+    {
+      "question": "¿Se puede usar la Roland DJ-707M como mezcladora autónoma sin ordenador?",
+      "answer": "Sí, sus canales 3 y 4 y la entrada auxiliar frontal aceptan fuentes externas (como un móvil, reproductor o receptor inalámbrico) para seguir reproduciendo música de respaldo incluso si el portátil se reinicia."
+    },
+    {
+      "question": "¿Tienen función de filtro por canal las controladoras Roland DJ?",
+      "answer": "Sí, los tres modelos (DJ-202, DJ-505 y DJ-707M) incorporan potenciómetros dedicados de filtro pasa-altos/pasa-bajos en cada canal junto a la ecualización de tres bandas."
+    },
+    {
+      "question": "¿Qué tamaño de jog wheel tiene la Roland DJ-707M?",
+      "answer": "La DJ-707M monta jog wheels compactos de baja latencia pensados para ajustar el pitch y cueing rápido, priorizando mantener un ancho total reducido de 474 mm pese a tener 4 canales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

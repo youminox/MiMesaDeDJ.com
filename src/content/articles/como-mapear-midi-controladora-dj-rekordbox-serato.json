@@ -1,0 +1,202 @@
+{
+  "id": 93,
+  "slug": "como-mapear-midi-controladora-dj-rekordbox-serato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Cómo Mapear Controles MIDI en Rekordbox, Serato y VirtualDJ",
+  "metaDescription": "Asigna botones de Stems, loops o efectos personalizados a cualquier pad o perilla de tu controladora MIDI paso a paso.",
+  "primaryKeyword": "mapear midi controladora dj",
+  "secondaryKeywords": [
+    "mapear midi controladora dj guia",
+    "mapear midi controladora dj paso a paso",
+    "mapear midi controladora dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver mapear midi controladora dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Hercules DJControl Inpulse 500"
+  ],
+  "gearSpecBadge": {
+    "category": "Configuración MIDI y Software DJ",
+    "connectivity": "USB-MIDI estándar (Class Compliant)",
+    "softwareOrFormat": "Rekordbox MIDI Learn, Serato MIDI, VirtualDJ VDJScript",
+    "idealVenue": "Cabinas personalizadas, controladores secundarios y Stems"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1531,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mapear controles MIDI en tu software DJ, abre la ventana MIDI del programa con la controladora conectada, selecciona la función deseada (como silenciar voces de Stems, activar un loop de 4 tiempos o disparar un efecto) y pulsa el botón o gira la perilla física mediante el modo Learn. Recuerda duplicar o respaldar el mapa original antes de sobrescribir controles nativos de fábrica.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Fácil Remapeo de Pads en Rekordbox",
+      "bestFor": "Personalizar modos de pads para Stems en Rekordbox y Serato sin perder el mapa base",
+      "priceRange": "280 - 330 € / $299 - $329",
+      "keySpecs": [
+        "Controladora USB-MIDI compatible con MIDI Learn en Rekordbox",
+        "16 Performance Pads con doble capa mediante el botón Shift",
+        "Desbloqueo de Rekordbox para editar mapas de usuario en formato CSV"
+      ],
+      "pros": [
+        "Permite reasignar el modo Sampler o Pad FX2 para controlar Stems directamente",
+        "Exportación sencilla de copias de seguridad del mapeo desde el menú MIDI"
+      ],
+      "cons": [
+        "En Serato DJ Lite el remapeo está bloqueado; requiere actualizar a Serato DJ Pro"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX4 es una de las controladoras más agradecidas para iniciarse en el mapeo MIDI porque no cuenta con botones físicos dedicados de Stems de serie, pero sus pads en modo Pad FX2 o Keyboard rara vez se aprovechan al cien por cien. Reasignando cuatro pads de ese banco en Rekordbox puedes silenciar la batería, el bajo o la voz de cualquier tema al instante sin gastar dinero en una mesa superior.",
+      "queryES": "Pioneer DJ DDJ-FLX4 controladora DJ",
+      "queryUS": "Pioneer DJ DDJ-FLX4 DJ controller"
+    },
+    {
+      "name": "Hercules DJControl Inpulse 500",
+      "badge": "Compatible con Mapeo Abierto en VirtualDJ",
+      "bestFor": "DJs que combinan Serato o VirtualDJ con scripts personalizados en pads y perillas FX",
+      "priceRange": "270 - 310 € / $299 - $329",
+      "keySpecs": [
+        "Protocolo MIDI estándar abierto para controladores externos y software de terceros",
+        "16 pads RGB con respuesta rápida y perilla de filtro auxiliar asignable",
+        "Compatible con Serato DJ Pro MIDI Mapping y editor VDJScript de VirtualDJ"
+      ],
+      "pros": [
+        "Admite funciones personalizadas sin bloqueos restrictivos de firmware en VirtualDJ",
+        "Buena respuesta táctil de botones y encoders para disparos rítmicos"
+      ],
+      "cons": [
+        "Los LEDs RGB de los pads requieren ajustar valores de salida MIDI si se personalizan fuera de DJUCED"
+      ],
+      "analysis": "La Hercules DJControl Inpulse 500 destaca cuando trabajas con VirtualDJ o Serato DJ Pro y quieres adaptar la sección central de efectos o los ocho modos de pad a tu estilo de mezcla. Su firmware envía mensajes MIDI claros tanto al pulsar como al soltar cada botón, permitiendo programar acciones complejas como activar un filtro paso alto junto con un eco de medio tiempo manteniendo una sola tecla.",
+      "queryES": "Hercules DJControl Inpulse 500",
+      "queryUS": "Hercules DJControl Inpulse 500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-mapeo-midi",
+      "heading": "1. Qué es el mapeo MIDI y qué mensajes envía tu controladora",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que pulsas un pad de goma, mueves un fader de volumen o giras una perilla de ecualización, tu controladora no envía audio por el cable USB sino mensajes digitales MIDI (Musical Instrument Digital Interface). Estos mensajes indican al ordenador qué botón concreto se ha tocado, en qué canal MIDI opera y con qué valor numérico de posición (habitualmente entre 0 y 127).",
+        "Mapear consiste simplemente en modificar la tabla de traducción entre ese código numérico que llega desde el hardware y la acción interna que ejecuta el software. Gracias al mapeo MIDI puedes reciclar botones que nunca usas —como el botón Sync o un banco de Sampler— para activar funciones modernas como aislar voces mediante Stems, cambiar el rango del pitch o lanzar grabaciones rápidas."
+      ],
+      "table": {
+        "caption": "Comparativa de capacidades de mapeo MIDI por software DJ",
+        "headers": [
+          "Software",
+          "Requisito de licencia",
+          "Funciones bloqueadas",
+          "Nivel de personalización",
+          "Formato de archivo"
+        ],
+        "rows": [
+          [
+            "Rekordbox",
+            "Hardware Unlock o plan de pago",
+            "Jog wheels en ciertos modelos certificados",
+            "Medio-Alto (MIDI Learn + editor CSV)",
+            ".csv"
+          ],
+          [
+            "Serato DJ Pro",
+            "Licencia Pro o hardware Pro",
+            "Jog wheels y controles principales nativos",
+            "Básico-Medio (capas sobre controles secundarios)",
+            ".xml"
+          ],
+          [
+            "VirtualDJ",
+            "Licencia Home/Pro",
+            "Ninguna (mapeo 100 % abierto)",
+            "Muy Alto (lenguaje VDJScript con macros)",
+            ".xml"
+          ],
+          [
+            "Traktor Pro",
+            "Licencia Traktor Pro",
+            "Ninguna en modo MIDI genérico",
+            "Muy Alto (Controller Manager con modificadores)",
+            ".tsi"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mapear-en-rekordbox",
+      "heading": "2. Cómo mapear botones y Stems paso a paso en Rekordbox",
+      "level": 2,
+      "paragraphs": [
+        "Rekordbox incluye un asistente visual muy directo para personalizar casi cualquier botón, pad o potenciómetro. Conecta primero tu controladora y asegúrate de estar en modo Performance. En la esquina superior derecha de la ventana verás el botón etiquetado como MIDI; al pulsarlo se abrirá el editor de asignaciones con todas las pestañas de Deck, Mixer, FX y Pad.",
+        "Para añadir una función nueva, por ejemplo asignar el silencio de batería de Stems a un pad del banco Sampler, selecciona la pestaña Pad o Mixer, haz clic en Añadir (Add) y busca la función Active Stem / Vocal / Drums. Pulsa el botón Learn en la parte inferior derecha de la ventana y presiona físicamente el pad en tu controladora (si quieres combinarlo con Shift, mantén pulsado Shift mientras tocas el pad). Por último, elimina la función anterior asignada a ese mismo código MIDI si no quieres que dispare dos cosas a la vez."
+      ],
+      "bullets": [
+        "Exporta siempre tu configuración actual desde el botón Exportar antes de empezar a borrar comandos.",
+        "En controladoras Pioneer DJ o AlphaTheta, el comportamiento del jog wheel suele venir protegido por firmware para mantener baja latencia.",
+        "Si un botón físico ejecuta dos acciones simultáneas, revisa si olvidaste borrar el comando previo en la lista."
+      ]
+    },
+    {
+      "id": "mapear-en-serato",
+      "heading": "3. Cómo mapear controles MIDI en Serato DJ Pro",
+      "level": 2,
+      "paragraphs": [
+        "En Serato DJ el remapeo MIDI está deshabilitado en la versión gratuita Serato DJ Lite; necesitarás Serato DJ Pro activado por hardware o suscripción. Una vez dentro de Serato DJ Pro, abre la rueda dentada de Configuración (Setup), entra en la pestaña MIDI y activa la casilla Allow Serato Hardware Remapping si tu controladora está certificada oficialmente.",
+        "Acto seguido, cierra la ventana de ajustes y pulsa el botón MIDI situado en la barra superior de la pantalla principal. Verás que casi todos los botones virtuales de la interfaz cambian de color. Haz clic con el ratón sobre el control de pantalla que deseas asignar (por ejemplo, el botón Acapella o Instrumental de Stems), pulsa el botón físico en tu mesa y vuelve a pulsar MIDI arriba para guardar los cambios. Serato protege los jog wheels y los faders principales en equipos oficiales para evitar desajustes accidentales."
+      ],
+      "callout": {
+        "label": "Truco para usar controladores secundarios",
+        "text": "Si quieres añadir un controlador barato de pads (como un Akai LPD8 o un Pioneer DDJ-XP2) junto a tu controladora principal para lanzar efectos o Stems, conéctalo por otro puerto USB y mapea solo ese dispositivo secundario sin tocar el mapa nativo de tu mesa."
+      }
+    },
+    {
+      "id": "mapear-en-virtualdj",
+      "heading": "4. Mapeo avanzado y macros con VDJScript en VirtualDJ",
+      "level": 2,
+      "paragraphs": [
+        "VirtualDJ ofrece el sistema de mapeo más flexible del mercado gracias a su lenguaje interno VDJScript. En Configuración > Controladores (Mappers) puedes elegir tu controladora en el desplegable superior, seleccionar cualquier tecla física pulsándola y escribir exactamente la acción que deseas en el cuadro Action.",
+        "Su verdadera ventaja frente a Rekordbox y Serato es que permite encadenar múltiples órdenes separadas por el símbolo & (ampersand). Por ejemplo, puedes programar un único botón para que active un loop de 4 tiempos, encienda el filtro paso alto al 65 % y dispare un eco en un solo toque. Además, permite controlar con precisión qué color LED se ilumina en los pads RGB según el estado activo o inactivo de la función."
+      ]
+    },
+    {
+      "id": "errores-comunes-mapeo",
+      "heading": "5. Errores habituales al mapear y cómo solucionarlos sin perder el mapa original",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al empezar es sobrescribir un control sin comprobar si comparte código MIDI con otra capa o sin hacer copia de seguridad. Cuando asignas una función nueva a un pad sin borrar la antigua, al pulsar el pad dispararás un Hot Cue y al mismo tiempo silenciarás la voz del tema, arruinando la mezcla en directo.",
+        "Otro problema frecuente aparece con las perillas rotatorias infinitas (encoders) frente a los potenciómetros con tope físico. Si mapeas un encoder infinito como si fuera una perilla estándar de ecualización, el parámetro en pantalla saltará de golpe a los extremos en lugar de subir progresivamente. Asegúrate de seleccionar el tipo correcto de control (Relative o Endless Encoder) en el menú MIDI del software y guarda siempre una copia en la nube de tu archivo .csv o .xml antes de actualizar el programa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mapear cualquier controladora DJ en Rekordbox aunque sea de otra marca?",
+      "answer": "Sí, siempre que tengas una licencia activa de Rekordbox (o un plan compatible) y la controladora envíe mensajes USB-MIDI estándar. Sin embargo, los jog wheels de controladoras de terceros no tendrán la misma precisión de baja latencia que los equipos nativos de Pioneer DJ y AlphaTheta."
+    },
+    {
+      "question": "¿Por qué no me deja pulsar el botón MIDI en Serato DJ?",
+      "answer": "Ocurre por dos motivos habituales: estás usando Serato DJ Lite (que bloquea el mapeo personalizado) o estás en Serato DJ Pro pero aún no has marcado la casilla Allow Serato Hardware Remapping dentro de Configuración > MIDI."
+    },
+    {
+      "question": "¿Cómo vuelvo a la configuración de fábrica si estropeo el mapeo de mi controladora?",
+      "answer": "Tanto Rekordbox como Serato y VirtualDJ incluyen un botón de Restaurar valores predeterminados (Default o Reset) dentro de la pestaña MIDI. Al pulsarlo se borran tus modificaciones personalizadas y la mesa vuelve exactamente al mapa original de fábrica."
+    },
+    {
+      "question": "¿Se puede mapear el control de Stems en controladoras antiguas de 2016 o 2018?",
+      "answer": "Sí. Mientras el ordenador reconozca tu controladora antigua por MIDI, puedes asignar las funciones de Stems (Vocal, Drums, Bass/Inst) a los pads de Sampler, Roll o Slicer en Rekordbox, Serato DJ Pro o VirtualDJ sin necesidad de comprar hardware nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

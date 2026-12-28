@@ -1,0 +1,194 @@
+{
+  "id": 144,
+  "slug": "altavoces-activos-vs-pasivos-cual-conviene-dj-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Altavoces Activos (Autoamplificados) vs Pasivos para DJ Móvil",
+  "metaDescription": "Por qué el 95% de los DJs de eventos actuales eligen PA activos con bi-amplificación y limitadores DSP integrados frente a etapas externas.",
+  "primaryKeyword": "altavoces activos vs pasivos dj",
+  "secondaryKeywords": [
+    "altavoces activos vs pasivos dj guia",
+    "altavoces activos vs pasivos dj paso a paso",
+    "altavoces activos vs pasivos dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver altavoces activos vs pasivos dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Mackie Thump215",
+    "QSC K12.2"
+  ],
+  "gearSpecBadge": {
+    "category": "Sistemas PA para Eventos y DJ Móvil",
+    "connectivity": "XLR balanceado (activos) vs Speakon NL2/NL4 con etapa externa (pasivos)",
+    "softwareOrFormat": "Bi-amplificación Clase D con DSP integrado",
+    "idealVenue": "Bodas, fiestas privadas, sonorización portátil y alquiler audiovisual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ],
+  "readTime": "6 min de lectura",
+  "wordCount": 1248,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para el DJ móvil, los altavoces activos (autoamplificados) son la opción más recomendable en el 95 % de los casos porque integran amplificadores bi-amplificados Clase D ajustados de fábrica para cada transductor, procesadores DSP con limitadores térmicos que evitan roturas y un montaje mucho más rápido sin cargar racks pesados de etapas de potencia. Los sistemas pasivos solo compensan en instalaciones fijas de clubs o empresas de sonido de gran formato.",
+  "products": [
+    {
+      "name": "Mackie Thump215",
+      "badge": "Activo Económico 15\"",
+      "bestFor": "DJs móviles que empiezan en eventos medianos y quieren un sistema activo sencillo, ligero y con pegada en graves",
+      "priceRange": "390 - 440 € / $399 - $449",
+      "keySpecs": [
+        "Amplificación Clase D de 1400 W pico con woofer de 15 pulgadas y motor de 1 pulgada",
+        "Supresor automático de acoples (Feedback Eliminator) y modo Music Ducking integrados",
+        "Peso contenido de 14,8 kg y dos entradas combo XLR/TRS + entrada auxiliar minijack",
+        "SPL máximo de 129 dB con respuesta hasta 40 Hz (-10 dB)"
+      ],
+      "pros": [
+        "Montaje en menos de tres minutos con un solo cable de corriente y un cable XLR por caja",
+        "Precio muy accesible para empezar a cubrir fiestas sin invertir en etapas ni crossovers"
+      ],
+      "cons": [
+        "Menor definición en medios a máximo volumen frente a gamas superiores como QSC o Electro-Voice"
+      ],
+      "analysis": "El Mackie Thump215 ilustra perfectamente por qué los altavoces activos han desplazado a los equipos pasivos en eventos móviles. Con menos de 15 kg por caja, llevas dos amplificadores internos, crossover electrónico y protección contra picos de señal ya calibrados, evitando el riesgo de quemar tweeters por error humano.",
+      "queryES": "Mackie Thump215 altavoz activo",
+      "queryUS": "Mackie Thump215 powered speaker"
+    },
+    {
+      "name": "QSC K12.2",
+      "badge": "Activo Profesional",
+      "bestFor": "DJs de eventos exigentes y empresas de alquiler que buscan fiabilidad extrema, 132 dB SPL y 6 años de garantía",
+      "priceRange": "890 - 990 € / $949 - $999",
+      "keySpecs": [
+        "Módulo Clase D de 2000 W pico con DSP avanzado, escenas guardables y retardo ajustable",
+        "SPL máximo de 132 dB y cobertura cónica uniforme DMT de 75 grados",
+        "Doble entrada Combo XLR/TRS (una Hi-Z) + minijack estéreo y salida Mix Out",
+        "Carcasa ABS de alta resistencia con 17,7 kg de peso y doble vaso de inclinación"
+      ],
+      "pros": [
+        "Limitadores transparentes que protegen los componentes sin aplastar el sonido de golpe",
+        "Sustituye racks enteros de procesamiento externo en bodas y eventos corporativos"
+      ],
+      "cons": [
+        "Inversión elevada por pareja si estás montando tu primer equipo móvil"
+      ],
+      "analysis": "El QSC K12.2 demuestra hasta dónde ha llegado la tecnología activa moderna. Su DSP interno aplica correcciones de fase y frecuencia en tiempo real (Intrinsic Correction) que sería muy costoso replicar con etapas externas y procesadores pasivos convencionales, logrando una proyección limpia incluso en exteriores.",
+      "queryES": "QSC K12.2 altavoz activo",
+      "queryUS": "QSC K12.2 powered speaker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-arquitectura-activa-vs-pasiva",
+      "heading": "1. Diferencia técnica entre un altavoz activo y uno pasivo",
+      "level": 2,
+      "paragraphs": [
+        "Un altavoz pasivo contiene únicamente los transductores (woofer y motor de agudos) y un filtro divisor pasivo interno compuesto por bobinas y condensadores. Necesita recibir la señal ya amplificada desde una etapa de potencia externa a través de cables gruesos con conector Speakon.",
+        "Un altavoz activo integra toda esa electrónica dentro del propio recinto. Lo más importante es que suele ser bi-amplificado: un amplificador Clase D independiente alimenta directamente al woofer de graves y otro amplificador separado alimenta al motor de agudos, divididos previamente por un procesador DSP digital con mucha mayor precisión."
+      ],
+      "bullets": [
+        "Activo: necesita cable de señal (XLR/TRS) + cable de corriente eléctrica en cada altavoz.",
+        "Pasivo: necesita solo un cable Speakon desde el rack de etapas hasta cada altavoz.",
+        "Bi-amplificación activa: elimina pérdidas de potencia en filtros pasivos y mejora el control del cono."
+      ]
+    },
+    {
+      "id": "por-que-ganan-los-activos-en-dj-movil",
+      "heading": "2. Por qué el 95 % de los DJs móviles eligen sistemas activos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas solo en bodas, cumpleaños o eventos corporativos, el tiempo de carga y el espacio en el vehículo son críticos. Un sistema pasivo obliga a cargar un rack metálico con etapas de potencia (que suelen pesar entre 12 y 25 kg), además de calcular impedancias en ohmios y llevar cables Speakon gruesos.",
+        "Con dos altavoces activos modernos ahorras un bulto pesado completo, conectas directamente tu controladora por XLR y sabes que el fabricante ya ha programado el limitador DSP para que la caja nunca reciba más potencia de la que soporta mecánicamente."
+      ]
+    },
+    {
+      "id": "comparativa-directa-activos-vs-pasivos",
+      "heading": "3. Comparativa directa: Activos vs Pasivos en eventos reales",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume las implicaciones prácticas de cada arquitectura cuando montas y desmontas equipos cada fin de semana."
+      ],
+      "table": {
+        "caption": "Comparación práctica entre PA Activo (Autoamplificado) y PA Pasivo para DJ móvil",
+        "headers": [
+          "Criterio",
+          "Altavoces Activos (Autoamplificados)",
+          "Altavoces Pasivos + Etapa Externa"
+        ],
+        "rows": [
+          [
+            "Cableado al altavoz",
+            "2 cables por caja (XLR señal + corriente AC)",
+            "1 solo cable Speakon por caja (corriente solo en rack)"
+          ],
+          [
+            "Protección y limitadores",
+            "DSP calibrado de fábrica por vía (muy difícil quemarlos)",
+            "Depende del usuario y del ajuste de etapa/crossover"
+          ],
+          [
+            "Logística y peso",
+            "Menos bultos, sin rack de amplificación pesado",
+            "Cajas algo más ligeras, pero exige rack de etapas aparte"
+          ],
+          [
+            "Uso en exteriores / lluvia",
+            "Más delicado si llueve (electrónica expuesta en trípode)",
+            "Más seguro bajo lluvia ligera (etapa resguardada en cabina)"
+          ],
+          [
+            "Redundancia ante avería",
+            "Si falla un amplificador interno, el otro altavoz sigue sonando",
+            "Si falla la etapa estéreo, te quedas sin ambos canales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-sigue-teniendo-sentido-el-pa-pasivo",
+      "heading": "4. Cuándo sigue teniendo sentido comprar altavoces pasivos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el mercado móvil es claramente activo, existen tres escenarios donde los altavoces pasivos mantienen ventaja. El primero son las instalaciones fijas en bares, discotecas o carpas permanentes: colgar cajas pasivas en el techo evita tener que llevar tomas de corriente a cuatro metros de altura y permite controlar todo desde un cuarto técnico.",
+        "El segundo escenario son los eventos al aire libre expuestos a humedad o lluvia intensa, donde tener los amplificadores resguardados dentro de una carpa reduce riesgos eléctricos. El tercero son las empresas de sonido de gran formato con sistemas Line Array que trabajan con racks estandarizados de etapas multicanal."
+      ],
+      "callout": {
+        "label": "Cuidado con el cableado eléctrico en altavoces activos",
+        "text": "La única desventaja logística real de los altavoces activos es llevar corriente hasta cada trípode. Soluciónalo comprando cables combinados (híbridos de XLR + alimentación en una sola manguera) o alargadores negros mate con regleta en la base del trípode para mantener una estética limpia en bodas."
+      }
+    },
+    {
+      "id": "errores-de-conexion-y-encendido",
+      "heading": "5. Regla básica de seguridad: orden de encendido y apagado",
+      "level": 2,
+      "paragraphs": [
+        "En sistemas activos, los amplificadores están integrados en las cajas, por lo que debes respetar siempre el orden de encendido de cabina: primero la controladora o mesa de mezclas, y al final los altavoces activos. Al apagar, hazlo exactamente al revés: apaga primero los altavoces y después la mesa.",
+        "Respetar esta secuencia evita que los chasquidos eléctricos (transitorios) de la mesa al arrancar o apagarse viajen amplificados hasta los tweeters. Además, mantén el volumen de ganancia trasera del altavoz en la marca de 0 dB (habitualmente a las 12 en punto) y regula el volumen real desde el Master de tu mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Suenan mejor los altavoces activos que los pasivos?",
+      "answer": "En gamas medias y profesionales actuales, los altavoces activos suelen sonar más equilibrados porque su DSP interno aplica ecualización correctiva, alineación temporal entre woofer y tweeter y bi-amplificación dedicada. Para igualar esa precisión con altavoces pasivos necesitarías añadir un procesador DSP externo además de la etapa."
+    },
+    {
+      "question": "¿Puedo conectar un micrófono directamente a un altavoz activo sin mesa de mezclas?",
+      "answer": "Sí, la mayoría de altavoces activos modernos (como el Electro-Voice ZLX-12P-G2 o el Mackie Thump215) incluyen al menos una o dos entradas Combo XLR/TRS con preamplificador de micrófono integrado, lo que resulta muy práctico para discursos en ceremonias o cócteles."
+    },
+    {
+      "question": "¿Qué pasa si se estropea el amplificador de un altavoz activo en mitad de un bolo?",
+      "answer": "Como cada altavoz lleva su propia electrónica independiente, si falla uno podrás seguir el evento en modo mono con el otro altavoz mientras reorganizas la señal. En un sistema pasivo con una sola etapa estéreo, una avería de la etapa te dejaría completamente en silencio."
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": 218,
+  "slug": "vinilos-codigo-de-tiempo-dvs-serato-rekordbox",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Mejores Vinilos de Código de Tiempo (Control Vinyl) para DVS",
+  "metaDescription": "Comparamos vinilos oficiales Serato Control Vinyl, Rekordbox Control Vinyl RB-VD2 y Traktor Scratch MK2, además de Phase DJ para eliminar agujas.",
+  "primaryKeyword": "vinilos codigo de tiempo dvs serato rekordbox",
+  "secondaryKeywords": [
+    "vinilos codigo de tiempo dvs serato rekordbox opiniones",
+    "vinilos codigo de tiempo dvs serato rekordbox amazon",
+    "vinilos codigo de tiempo dvs serato rekordbox precio",
+    "comprar vinilos codigo de tiempo dvs serato rekordbox"
+  ],
+  "searchIntentSummary": "Intención comercial directa para vinilos codigo de tiempo dvs serato rekordbox con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Pioneer DJ RB-VD2 Control Vinyl",
+    "Serato Performance Series Control Vinyl",
+    "Traktor Scratch Control Vinyl MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Vinilos de Código de Tiempo (DVS)",
+    "connectivity": "Giradiscos + Mezcladora/Interfaz DVS (Phono)",
+    "softwareOrFormat": "Tono de control Serato NoiseMap / Rekordbox / Traktor MK2",
+    "idealVenue": "Cabinas turntablist, scratch, hip-hop y clubes con platos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "9 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "como-calibrar-brazo-giradiscos-dj-contrapeso-antiskating",
+    "traccion-directa-vs-correa-giradiscos-dj"
+  ],
+  "directAnswer": "Cada software DVS requiere obligatoriamente su propio vinilo de código de tiempo porque las frecuencias de tono de control son incompatibles entre sí: usa los Serato Performance Series Control Vinyl (CV02.5) para Serato DJ Pro, los Pioneer DJ RB-VD2 para Rekordbox DVS y los Native Instruments Traktor Scratch MK2 para Traktor Pro. Si buscas eliminar por completo el desgaste de agujas y saltos por vibración en club, la alternativa inalámbrica Phase Essential sustituye al vinilo tradicional.",
+  "comparisonTable": {
+    "caption": "Compatibilidad y especificaciones de los principales vinilos de código de tiempo DVS",
+    "headers": [
+      "Modelo",
+      "Software compatible",
+      "Señal / Frecuencia",
+      "Duración / Formato",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Serato Performance Series Control Vinyl",
+        "Serato DJ Pro / Scratch Live",
+        "NoiseMap CV02.5 (+6 dB más fuerte)",
+        "12\" (10 min / 15 min) en pareja",
+        "DJs de Serato y turntablism"
+      ],
+      [
+        "Pioneer DJ RB-VD2 Control Vinyl",
+        "Rekordbox DVS (Performance)",
+        "Señal DVS Rekordbox baja latencia",
+        "12\" (pareja ligera ~115 g)",
+        "Usuarios de Rekordbox con platos o DJM-S"
+      ],
+      [
+        "Traktor Scratch Control Vinyl MK2",
+        "Traktor Pro (3 / 4) Scratch",
+        "Timecode MK2 2 kHz alta precisión",
+        "12\" (12 min + pista scroll)",
+        "DJs de Traktor con Audio 6/10 o Z2"
+      ],
+      [
+        "MWM Phase Essential (Sin agujas)",
+        "Serato, Rekordbox, Traktor, VirtualDJ",
+        "Sensores RF inalámbricos (HID en Serato)",
+        "2 emisores magnéticos sin desgaste",
+        "Clubes con subwoofers fuertes y scratch pro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Serato Performance Series Control Vinyl",
+      "badge": "Estándar Absoluto en Serato",
+      "bestFor": "DJs de hip-hop, open-format y scratch que usan Serato DJ Pro",
+      "priceRange": "38 - 46 € (pareja) / $39 - $45",
+      "keySpecs": [
+        "Señal NoiseMap remasterizada (CV02.5) con +6 dB de ganancia respecto a ediciones antiguas",
+        "Formato de 12 pulgadas en pareja con cara A (10 minutos) y cara B (15 minutos + pista de selección)",
+        "Prensado resistente disponible en múltiples colores sólidos y translúcidos",
+        "Compatible con cualquier mesa o interfaz certificada para Serato DJ Pro"
+      ],
+      "pros": [
+        "Seguimiento (tracking) extremadamente preciso en backspins rápidos y malabares (beat juggling)",
+        "Mayor resistencia a saltos y polvo gracias a la señal NoiseMap de +6 dB",
+        "Amplia variedad de colores para identificar visualmente marcas de sticker"
+      ],
+      "cons": [
+        "No funciona con Rekordbox DVS ni con Traktor Pro",
+        "Los vinilos translúcidos o Picture Disc suelen desgastarse algo antes que el vinilo negro clásico"
+      ],
+      "analysis": "Los Serato Performance Series Control Vinyl siguen siendo el referente indiscutible de la industria DVS. Su código de tiempo NoiseMap remasterizado (versión CV02.5) entrega una señal 6 dB más limpia y potente que las primeras generaciones, lo que permite al software leer la posición de la aguja incluso cuando el vinilo ya acumula decenas de horas de uso en scratch. La cara A ofrece 10 minutos de reproducción continua más un surco final de búsqueda rápida de librería, mientras que la cara B extiende la duración a 15 minutos para mezclas largas de música electrónica.",
+      "queryES": "Serato Control Vinyl pareja DVS",
+      "queryUS": "Serato Performance Series Control Vinyl"
+    },
+    {
+      "name": "Pioneer DJ RB-VD2 Control Vinyl",
+      "badge": "Oficial para Rekordbox DVS",
+      "bestFor": "Usuarios de Pioneer DJ / AlphaTheta que pinchan con Rekordbox en modo DVS",
+      "priceRange": "35 - 45 € (pareja) / $39 - $49",
+      "keySpecs": [
+        "Pareja de vinilos de 12 pulgadas optimizados específicamente para Rekordbox DVS",
+        "Peso ligero diseñado para reducir la fricción y acelerar la respuesta al scratch",
+        "Disponible en negro clásico, blanco, azul, rojo y transparente",
+        "Compatible con mesas DJM-250MK2, DJM-450, DJM-S5/S7/S11 y Pioneer Interface 2"
+      ],
+      "pros": [
+        "Latencia mínima y tacto ligero muy cómodo sobre slipmats finos",
+        "Surcos bien definidos con pista de selección de temas en el borde interior"
+      ],
+      "cons": [
+        "Exclusivo para Rekordbox (no es compatible con Serato ni Traktor)"
+      ],
+      "analysis": "Si tu biblioteca vive en Rekordbox y utilizas una mesa como la DJM-250MK2, DJM-S7 o la interfaz Pioneer Interface 2, los vinilos RB-VD2 son obligatorios. Pioneer optimizó el prensado de esta segunda generación para aligerar ligeramente el peso del disco y mejorar la respuesta en movimientos rápidos de ida y vuelta. Al combinarlos con un buen slipmat de fieltro o plástico deslizante, la sensación se acerca mucho al vinilo tradicional sin retardo perceptible.",
+      "queryES": "Pioneer DJ RB-VD2 Control Vinyl",
+      "queryUS": "Pioneer DJ RB-VD2 Control Vinyl"
+    },
+    {
+      "name": "Native Instruments Traktor Scratch Control Vinyl MK2",
+      "badge": "Precisión Nativa en Traktor Pro",
+      "bestFor": "DJs de Traktor Pro con Traktor Kontrol Z2, Audio 6/10 o mesas certificadas",
+      "priceRange": "35 - 42 € (pareja) / $35 - $45",
+      "keySpecs": [
+        "Señal de código de tiempo MK2 de 2 kHz con el doble de resolución que la generación MK1",
+        "Vinilo de 12 pulgadas de 120 gramos con marcadores visuales de minuto cada 60 segundos",
+        "Cara A de 12 minutos + pista de navegación de archivos (Vinyl Scroll)",
+        "Cara B de 17 minutos para sesiones largas sin cambiar de cara"
+      ],
+      "pros": [
+        "Las marcas visuales impresas en el surco facilitan localizar visualmente la posición de inicio",
+        "Excelente estabilidad en modo Relative y Absolute dentro de Traktor Pro"
+      ],
+      "cons": [
+        "Solo funciona con Traktor (y en versiones modernas MK2; no compatible con antiguos paquetes sin actualizar)"
+      ],
+      "analysis": "El Traktor Scratch Control Vinyl MK2 destaca por un detalle ergonómico que otros fabricantes olvidan: sus surcos tienen divisiones visuales cada minuto para que sepas de un vistazo dónde cae la aguja. Su señal portadora de 2 kHz ofrece una lectura muy estable en Traktor Pro tanto para sesiones largas de techno y house como para rutinas rápidas en modo Relative.",
+      "queryES": "Traktor Scratch Control Vinyl MK2",
+      "queryUS": "Traktor Scratch Control Vinyl MK2"
+    },
+    {
+      "name": "MWM Phase Essential",
+      "badge": "Alternativa Sin Agujas ni Saltos",
+      "bestFor": "DJs de club y scratch que sufren vibraciones de subwoofers o quieren olvidar el gasto en agujas",
+      "priceRange": "369 - 399 € / $399 - $429",
+      "keySpecs": [
+        "Sistema inalámbrico con 2 sensores remotos que se colocan sobre el eje del vinilo (sin aguja)",
+        "Elimina al 100 % los saltos por vibraciones de graves, golpes en cabina o agujas sucias",
+        "Integración nativa HID por USB en Serato DJ Pro y salida RCA universal para Rekordbox/Traktor",
+        "Autonomía de hasta 10 horas por carga en cada sensor"
+      ],
+      "pros": [
+        "Cero desgaste de vinilos y cero gasto en cápsulas o agujas rotas en bolos",
+        "Precisión milimétrica incluso en escenarios con tarimas inestables y subwoofers potentes"
+      ],
+      "cons": [
+        "Precio muy superior al de una pareja de vinilos de código de tiempo",
+        "Requiere cargar los transmisores antes de cada actuación"
+      ],
+      "analysis": "Aunque no es un vinilo de código de tiempo físico, el MWM Phase Essential merece estar en esta guía como la evolución lógica del DVS. Colocas un pequeño sensor magnético sobre cualquier vinilo viejo (o sobre el propio control vinyl) y dejas el brazo del giradiscos aparcado en su soporte. El sensor lee la rotación real del plato y la envía por radiofrecuencia al receptor. En clubes con cabinas que tiemblan por los subwoofers o giradiscos con brazos mal cuidados, Phase salva literalmente la actuación.",
+      "queryES": "MWM Phase Essential DJ",
+      "queryUS": "MWM Phase Essential DJ"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-son-intercambiables-los-vinilos",
+      "heading": "1. Por qué un vinilo de Serato no sirve en Rekordbox ni en Traktor",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todos los vinilos de código de tiempo emiten un pitido continuo agudo si los escuchas directamente en modo Phono sin pasar por el software, cada marca modula ese tono a una frecuencia y codificación matemática distinta. Serato utiliza su señal NoiseMap (en torno a 1 kHz), Traktor MK2 trabaja a 2 kHz con codificación propietaria y Rekordbox emplea su propio patrón de fase.",
+        "Si pones un vinilo de Serato en Rekordbox DVS, el programa detectará entrada de audio en los círculos de calibración, pero no podrá descifrar la velocidad ni la dirección del giro: la canción sonará acelerada, al revés o directamente no se moverá. Compra siempre el vinilo oficial del software que utilizas en tu portátil."
+      ],
+      "bullets": [
+        "VirtualDJ es uno de los pocos programas capaces de leer señales de distintos vinilos (Serato, Traktor, VirtualDJ), pero siempre rinde mejor con el perfil calibrado.",
+        "Ten siempre una pareja de vinilos de repuesto nueva en la maleta: un golpe de calor en el coche puede alabear un disco en minutos."
+      ]
+    },
+    {
+      "id": "modo-relative-vs-absolute-dvs",
+      "heading": "2. Modo Absolute vs Relative: cómo aprovechar el control vinyl",
+      "level": 2,
+      "paragraphs": [
+        "Todo software DVS ofrece dos modos principales de lectura. En modo Absolute, el vinilo se comporta exactamente como un disco tradicional: si levantas la aguja y la pinchas en la mitad del disco, la canción digital salta a la mitad. Es ideal para quienes buscan la sensación purista del vinilo y tienen marcas físicas de pegatina.",
+        "En modo Relative, el software ignora en qué minuto del disco está la aguja y solo lee el movimiento relativo (avance, retroceso y velocidad). Gracias a eso puedes usar los botones Hot Cue, activar un Loop infinito o saltar de pista sin levantar la aguja, y si la aguja salta un surco por una vibración de la sala, la música digital no sufre ningún corte."
+      ],
+      "callout": {
+        "label": "Consejo para clubes ruidosos",
+        "text": "Pincha siempre en modo Relative en directo. Si alguien golpea la mesa y la aguja salta hacia el centro del vinilo, el tema seguirá sonando limpio sin saltos audibles en la pista."
+      }
+    },
+    {
+      "id": "desgaste-agujas-y-mantenimiento",
+      "heading": "3. Desgaste del surco, color del vinilo y elección de aguja",
+      "level": 2,
+      "paragraphs": [
+        "Al reproducir continuamente los primeros segundos del surco para hacer cueing y scratch, los vinilos de código de tiempo se desgastan más rápido que un disco normal. Cuando la señal de calibración en pantalla empieza a perder forma circular y se vuelve ovalada o borrosa, es momento de limpiar la aguja, revisar los cables RCA o jubilar ese disco.",
+        "Como regla práctica, los vinilos de color negro opaco o colores sólidos densos (rojo, azul) mantienen el surco en buen estado algo más de tiempo que los vinilos transparentes, fluorescentes o Glow-in-the-dark, cuyo compuesto plástico suele ser ligeramente más blando o ruidoso bajo la aguja."
+      ]
+    },
+    {
+      "id": "que-necesitas-ademas-del-vinilo",
+      "heading": "4. Qué hardware necesitas para que funcione el sistema DVS",
+      "level": 2,
+      "paragraphs": [
+        "Comprar los vinilos es solo la mitad del puzle. Para que el ordenador entienda el sonido de tus giradiscos necesitas una tarjeta de sonido con previos Phono y soporte DVS certificado para tu programa.",
+        "Esto puede ser una mezcladora con interfaz USB integrada compatible (como Pioneer DJM-250MK2, DJM-S5, Numark Scratch, Reloop Elite o Allen & Heath Xone:96 con licencia DVS) o una caja de sonido externa conectada entre platos y mesa (como Pioneer Interface 2 o Reloop Flux)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿qué vinilo o sistema DVS elegir?",
+    "paragraphs": [
+      "La elección aquí es binaria y depende 100 % de tu software: si usas Serato DJ Pro, compra la pareja oficial Serato Performance Series Control Vinyl (CV02.5); si usas Rekordbox, ve directo a los Pioneer DJ RB-VD2; si tu software es Traktor Pro, elige los Traktor Scratch Control Vinyl MK2. No intentes ahorrar cinco euros comprando vinilos genéricos sin marca, porque suelen tener prensados descentrados que provocan fluctuaciones continuas de BPM.",
+      "El único salto cualitativo real más allá del vinilo de código de tiempo tradicional es dar el paso a MWM Phase Essential. Aunque supone una inversión cercana a los 380 euros, se amortiza rápido si actúas cada fin de semana en bares o clubes: ahorras en pares de agujas Ortofon Concorde cada año y eliminas para siempre el miedo a que los graves del subwoofer hagan saltar la aguja en plena mezcla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar cápsulas Hi-Fi elípticas con vinilos de código de tiempo DVS?",
+      "answer": "No es recomendable si haces back-cueing o scratch. Las agujas elípticas están diseñadas para avanzar en una sola dirección y desgastan rápidamente el surco del código de tiempo al girar hacia atrás. Utiliza siempre cápsulas DJ de punta esférica (como Ortofon Concorde Digital, Club o Mix)."
+    },
+    {
+      "question": "¿Cuánto dura un par de vinilos de código de tiempo antes de tener que cambiarlos?",
+      "answer": "Si solo los usas para mezclar temas en sesiones electrónicas sin mucho scratch, una pareja puede durarte entre uno y dos años en buen estado. Si practicas scratch intenso a diario sobre los primeros dos minutos del disco, notarás pérdida de señal en el surco inicial tras cuatro a ocho meses."
+    },
+    {
+      "question": "¿Los vinilos de 7 pulgadas o 10 pulgadas sirven para platos estándar de 12 pulgadas?",
+      "answer": "Sí, existen versiones de 7 y 10 pulgadas pensadas para giradiscos portátiles (portablism) o para ahorrar espacio en cabina. Sin embargo, para platos de tamaño estándar de 12 pulgadas el formato de 12\" sigue ofreciendo mayor control físico y menos riesgo de golpear el borde con los dedos."
+    }
+  ],
+  "wordCount": 1879
+}

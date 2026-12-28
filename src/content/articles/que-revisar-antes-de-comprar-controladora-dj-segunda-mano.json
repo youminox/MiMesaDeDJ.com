@@ -1,0 +1,228 @@
+{
+  "id": 243,
+  "slug": "que-revisar-antes-de-comprar-controladora-dj-segunda-mano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Checklist de 10 Puntos Antes de Comprar una Controladora DJ Usada",
+  "metaDescription": "Pruebas obligatorias de faders, botones Play/Cue, puertos USB-B/USB-C, salidas RCA/XLR y desbloqueo de licencia antes de pagar.",
+  "primaryKeyword": "comprar controladora dj segunda mano checklist",
+  "secondaryKeywords": [
+    "comprar controladora dj segunda mano checklist guia",
+    "comprar controladora dj segunda mano checklist paso a paso",
+    "comprar controladora dj segunda mano checklist dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver comprar controladora dj segunda mano checklist en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Hercules DJControl Inpulse 500"
+  ],
+  "gearSpecBadge": {
+    "category": "Compra Segura y Revisión de Cabina",
+    "connectivity": "USB-B / USB-C, salidas RCA / XLR, toma de auriculares y entradas Mic",
+    "softwareOrFormat": "Rekordbox, Serato DJ Pro/Lite, Traktor Pro y VirtualDJ",
+    "idealVenue": "Compra entre particulares, tiendas de segunda mano y bancos de pruebas en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ],
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de comprar una controladora DJ de segunda mano, conéctala siempre a un portátil con su software real (Rekordbox, Serato o Traktor) para comprobar cinco puntos críticos: que los botones Play/Pause y Cue respondan al primer toque suave, que los faders de canal y el crossfader suban de 0 a 100 % sin saltos ni sangrado de audio, que el puerto USB no se desconecte al mover el cable, que los jog wheels detecten el toque capacitivo de tu mano y que la licencia del software no quede bloqueada.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Referencia Nueva con Garantía",
+      "bestFor": "Comparar si merece la pena comprar usado o estrenar con garantía oficial de 3 años por poco más",
+      "priceRange": "299 - 329 € / $299 - $319",
+      "keySpecs": [
+        "Desbloqueo Hardware Unlock nativo para Rekordbox y Serato DJ Lite",
+        "Doble puerto USB-C (datos + alimentación independiente)",
+        "Tarjeta de sonido integrada con salida Master RCA y entrada de micrófono"
+      ],
+      "pros": [
+        "Alta demanda en segunda mano: si te piden más de 240 € usada, compensa comprarla nueva",
+        "Garantía oficial frente a desgaste de botones Cue/Play y puertos USB-C"
+      ],
+      "cons": [
+        "Suele escasear con descuentos grandes en el mercado de ocasión por su alta rotación"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX4 es la controladora más buscada en portales de segunda mano, lo que paradójicamente infla su precio usado cerca del coste nueva. Si encuentras una unidad de ocasión por debajo de 210–220 euros en estado impecable es una ganga; si roza los 250 euros, estrenarla nueva con garantía completa sobre faders y puertos USB-C es la decisión más inteligente.",
+      "queryES": "Pioneer DJ DDJ-FLX4",
+      "queryUS": "Pioneer DJ DDJ-FLX4"
+    },
+    {
+      "name": "Hercules DJControl Inpulse 500",
+      "badge": "Alternativa Sólida en Gama Media",
+      "bestFor": "DJs que buscan placa superior metálica y salidas Jack TRS balanceadas a precio ajustado",
+      "priceRange": "269 - 299 € / $299",
+      "keySpecs": [
+        "Placa central metálica resistente con patas retráctiles integradas",
+        "Salidas Master Jack TRS de 6,3 mm + RCA y entrada auxiliar con filtro",
+        "Desbloqueo nativo de Serato DJ Lite y DJUCED"
+      ],
+      "pros": [
+        "En segunda mano suele encontrarse entre 160 y 190 € con muy poco desgaste",
+        "Las patas plegables protegen las conexiones inferiores de derrames en mesa"
+      ],
+      "cons": [
+        "Requiere licencia aparte si quieres usar Serato DJ Pro completo"
+      ],
+      "analysis": "La Hercules Inpulse 500 envejece muy bien gracias a su placa superior metálica y a sus patas elevadoras. Al revisarla de segunda mano, presta especial atención a la suavidad de su crossfader y a las salidas TRS traseras.",
+      "queryES": "Hercules DJControl Inpulse 500",
+      "queryUS": "Hercules DJControl Inpulse 500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-en-vivo-faders-y-botones-play-cue",
+      "heading": "1. Los puntos de mayor desgaste: botones Play/Cue y faders de canal",
+      "level": 2,
+      "paragraphs": [
+        "En cualquier controladora usada, los microinterruptores situados bajo los botones Cue y Play/Pause son las piezas que más golpes reciben a lo largo de su vida útil. Un botón desgastado suele fallar de dos maneras: no responde si lo pulsas suavemente en un lateral, o dispara dobles clics involuntarios al hacer cueing rápido.",
+        "Después revisa los faders verticales de volumen, el crossfader y los pitch faders mirando directamente la pantalla del ordenador. Desliza cada fader lentamente de abajo arriba: si el fader virtual en Rekordbox o Serato tiembla, da saltos bruscos o no llega a cerrarse del todo al 0 % dejando colarse música, las pistas de carbón están sucias o gastadas."
+      ],
+      "bullets": [
+        "Pulsa Cue y Play 10 veces seguidas con presión suave en distintos bordes del botón.",
+        "Comprueba que el fader de Tempo (Pitch) marque 0,0 % exacto en su clic central.",
+        "Mueve todos los potenciómetros de EQ y Gain para verificar que no tengan holgura lateral ni rasquen."
+      ]
+    },
+    {
+      "id": "puertos-usb-y-salidas-audio",
+      "heading": "2. Holgura en el puerto USB y estado de las salidas RCA, XLR y auriculares",
+      "level": 2,
+      "paragraphs": [
+        "Un puerto USB-B o USB-C dañado por un tirón del cable puede convertir una ganga en un pisapapeles caro de reparar. Con la controladora encendida y conectada al portátil, mueve suavemente el conector USB hacia arriba, abajo y los lados: si la música se corta, parpadean las luces o el software pierde la conexión un segundo, desconfía de esa unidad.",
+        "Conecta también unos auriculares en ambas tomas frontales (3,5 mm y 6,3 mm) girando el cable ligeramente para descartar crujidos por soldaduras frías, y prueba las salidas Master (RCA y XLR/TRS si las tiene) para confirmar que ambos canales L y R suenan al mismo volumen."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de pagar en mano",
+        "text": "Lleva siempre tu propio portátil con el software instalado y un cable USB fiable en la mochila. Si el vendedor solo te enseña la controladora enchufada a una regleta diciendo 'mira cómo se encienden las luces', recuerda que las luces de arranque no prueban ni el audio ni el envío MIDI."
+      }
+    },
+    {
+      "id": "tabla-checklist-10-puntos-segunda-mano",
+      "heading": "3. Checklist completo de los 10 puntos obligatorios antes de pagar",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla en el móvil y repasa cada punto en orden durante la prueba presencial (no te llevará más de diez minutos)."
+      ],
+      "table": {
+        "caption": "Lista de verificación técnica para controladoras DJ de segunda mano",
+        "headers": [
+          "Nº",
+          "Elemento a revisar",
+          "Cómo probarlo en 30 segundos",
+          "Señal de alarma"
+        ],
+        "rows": [
+          [
+            "1",
+            "Puerto USB-B / USB-C",
+            "Mover el cable suavemente conectado al PC",
+            "Cortes de audio o desconexión MIDI"
+          ],
+          [
+            "2",
+            "Botones Play / Cue",
+            "Pulsar suave 10 veces en cada deck",
+            "Fallo de respuesta o doble disparo"
+          ],
+          [
+            "3",
+            "Faders y Crossfader",
+            "Subir lento mirando barra virtual en pantalla",
+            "Saltos de nivel o audio que no corta al 0 %"
+          ],
+          [
+            "4",
+            "Pitch / Tempo Fader",
+            "Llevar al centro y a los extremos",
+            "El BPM oscila solo sin tocar el fader"
+          ],
+          [
+            "5",
+            "Jog Wheels (tacto)",
+            "Tocar arriba en modo Vinyl y girar rápido",
+            "No frena la pista o roza mecánicamente"
+          ],
+          [
+            "6",
+            "Pads de goma",
+            "Disparar Hot Cues y Loops en los 16 pads",
+            "Pads duros que requieren golpe fuerte"
+          ],
+          [
+            "7",
+            "Potenciómetros EQ/Filter",
+            "Girar de tope a tope buscando holguras",
+            "Eje doblado o cambio brusco en pantalla"
+          ],
+          [
+            "8",
+            "Salidas Master y Booth",
+            "Probar L y R con altavoces o medidor",
+            "Un canal suena más bajo o con zumbido"
+          ],
+          [
+            "9",
+            "Toma de auriculares",
+            "Probar 3,5 mm y 6,3 mm + Cue/Master",
+            "Sonido mono o cortes al girar el jack"
+          ],
+          [
+            "10",
+            "Licencia de software",
+            "Confirmar Hardware Unlock vs clave usada",
+            "Vendedor promete clave ya canjeada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "licencias-rekordbox-serato-traktor",
+      "heading": "4. Cuidado con las licencias: Hardware Unlock frente a claves vinculadas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los malentendidos más caros al comprar usado tiene que ver con el software. Modelos modernos como Pioneer DDJ-FLX4, DDJ-GRV6 o DDJ-FLX10 funcionan mediante Hardware Unlock en Rekordbox: no necesitas ningún código en papel porque el propio equipo desbloquea el programa al enchufarlo por USB.",
+        "En cambio, controladoras antiguas (como una DDJ-RB o DDJ-400 con clave antigua de Rekordbox 5, o equipos Native Instruments Traktor Kontrol S2/S4) dependen de una licencia vinculada a la cuenta del propietario anterior. Si compras un equipo Traktor de segunda mano, exige al vendedor que tramite la transferencia oficial de licencia desde su cuenta de Native Instruments antes de cerrar el trato."
+      ]
+    },
+    {
+      "id": "senales-humedad-humo-y-precio-justo",
+      "heading": "5. Rastros de líquidos, humo de discoteca y precio máximo recomendable",
+      "level": 2,
+      "paragraphs": [
+        "Echa un vistazo a las ranuras de los faders con la linterna del móvil: si ves restos blanquecinos secos, óxido en los tornillos del panel trasero o un olor intenso a bebida azucarada y tabaco, es muy probable que haya sufrido un derrame en alguna fiesta.",
+        "Por último, compara el precio pedido con el modelo nuevo equivalente. Como regla general, no pagues más del 65–70 % del precio nuevo por una controladora sin garantía oficial, ya que sustituir una placa de botones o un puerto USB en servicio técnico suele costar entre 80 y 140 euros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo probar una controladora usada solo con el móvil si no tengo portátil?",
+      "answer": "En modelos compatibles con apps móviles (como la DDJ-FLX4 con Rekordbox iOS/Android) puedes hacer una prueba básica, pero sigue siendo mucho mejor llevar un ordenador portátil para verificar los valores MIDI exactos de todos los faders y el pitch."
+    },
+    {
+      "question": "¿Es normal que un botón Cue haga menos 'clic' en un deck que en el otro?",
+      "answer": "Si notas que el botón Cue de un lado está hundido o blando mientras el otro hace un clic firme, es señal clara de desgaste por uso intensivo. Funciona hoy, pero podría empezar a fallar en pocos meses y requerir cambio de microswitch."
+    },
+    {
+      "question": "¿Qué pasa si el vendedor perdió la caja y el cable USB original?",
+      "answer": "No afecta al funcionamiento, un cable USB-B o USB-C de buena calidad con ferrita cuesta unos 10 euros. Sin embargo, la falta de caja y fuente de alimentación original (en modelos que llevan transformador de 12V) es un buen argumento para negociar una rebaja."
+    }
+  ]
+}

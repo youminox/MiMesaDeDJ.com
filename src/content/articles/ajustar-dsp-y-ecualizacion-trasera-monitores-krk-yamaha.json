@@ -1,0 +1,194 @@
+{
+  "id": 204,
+  "slug": "ajustar-dsp-y-ecualizacion-trasera-monitores-krk-yamaha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Cómo Ajustar los Filtros Traseros (Room Control / High Trim) en tus Monitores",
+  "metaDescription": "Compensa el exceso de graves (+3 a +6 dB) cuando colocas tus KRK, Yamaha o Adam pegados a una pared o esquina de tu habitación.",
+  "primaryKeyword": "ajustar dsp monitores estudio pared",
+  "secondaryKeywords": [
+    "ajustar dsp monitores estudio pared guia",
+    "ajustar dsp monitores estudio pared paso a paso",
+    "ajustar dsp monitores estudio pared dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ajustar dsp monitores estudio pared en cabina DJ.",
+  "amazonBrandsModels": [
+    "KRK Rokit 5 G4",
+    "Yamaha HS5"
+  ],
+  "gearSpecBadge": {
+    "category": "Calibración Acústica y DSP de Monitores",
+    "connectivity": "Panel trasero analógico (Yamaha/Adam) o DSP con pantalla (KRK G4)",
+    "softwareOrFormat": "Filtros Room Control / LF Trim (-2 a -4 dB) y High Trim",
+    "idealVenue": "Dormitorios, habitaciones pequeñas y home studios sin tratamiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando colocas tus monitores activos a menos de 50 cm de una pared o en una esquina, las ondas graves se refuerzan acústicamente entre +3 y +6 dB creando una bola de bajos artificial. Para corregirlo, activa el interruptor Room Control en -2 dB o -4 dB (en Yamaha HS), selecciona LF Trim en -2 dB (en Adam) o elige el preset de pared en el DSP de los KRK Rokit G4.",
+  "products": [
+    {
+      "name": "KRK Rokit 5 G4 Monitor Activo con DSP",
+      "badge": "DSP Visual con 25 Presets",
+      "bestFor": "DJs que quieren corregir la acústica de una habitación difícil desde una pantalla LCD trasera sin adivinar",
+      "priceRange": "159 - 179 € unidad / $189 - $199 unidad",
+      "keySpecs": [
+        "Pantalla LCD trasera con DSP integrado de 25 combinaciones gráficas de ecualización (LF y HF)",
+        "Puerto bass-reflex frontal ranurado que facilita colocarlos más cerca de la pared que un puerto trasero",
+        "App KRK Audio Tools con analizador de espectro en tiempo real (RTA) para recomendar tu preset exacto",
+        "Woofer y tweeter de Kevlar de 5 pulgadas con 55 W RMS bi-amplificados"
+      ],
+      "pros": [
+        "El puerto frontal reduce las turbulencias y la resonancia directa contra el tabique trasero",
+        "La app gratuita del móvil mide tu sala y te dice exactamente qué ajuste LF/HF poner en el DSP"
+      ],
+      "cons": [
+        "Solo incluye entrada combo XLR/TRS (requiere cable adaptador si sales por RCA)"
+      ],
+      "analysis": "Los KRK Rokit 5 G4 destacan en habitaciones pequeñas por dos motivos técnicos: su puerto de graves frontal y su pantalla DSP trasera. A diferencia de los interruptores ciegos de tres posiciones, el DSP de los Rokit G4 permite atenuar específicamente los graves bajos por debajo de 60 Hz o el bulto de 100–200 Hz que generan los escritorios pegados a la pared, ayudado además por la app KRK Audio Tools.",
+      "queryES": "KRK Rokit 5 G4",
+      "queryUS": "KRK Rokit 5 G4"
+    },
+    {
+      "name": "Yamaha HS5 Monitor de Estudio Activo",
+      "badge": "Referencia con Room Control",
+      "bestFor": "DJs y productores que buscan máxima neutralidad en medios y control clásico Room Control de -2 / -4 dB",
+      "priceRange": "165 - 189 € unidad / $199 unidad",
+      "keySpecs": [
+        "Interruptor físico Room Control con tres posiciones: 0 dB, -2 dB y -4 dB bajo 500 Hz",
+        "Interruptor High Trim (+2 dB, 0 dB, -2 dB) para compensar salas muy reflectantes o con cortinas",
+        "Woofer de 5 pulgadas (45 W) y tweeter de cúpula de 1 pulgada (25 W) con puerto trasero",
+        "Entradas balanceadas XLR y Jack TRS de 6,35 mm"
+      ],
+      "pros": [
+        "El filtro Room Control de -4 dB doma con eficacia el exceso de graves en escritorios pegados a la pared",
+        "Claridad de referencia en medios para detectar choques de frecuencia al mezclar"
+      ],
+      "cons": [
+        "El puerto bass-reflex trasero exige dejar al menos 20–30 cm libres detrás del altavoz"
+      ],
+      "analysis": "El Yamaha HS5 es un clásico de cabina doméstica precisamente porque su panel trasero va directo al grano. Si tu mesa está pegada a la pared de un dormitorio sin paneles acústicos, bajar el interruptor Room Control a -2 dB o -4 dB limpia al instante ese zumbido turbio en los 120–250 Hz que suele tapar la claridad de las voces y los charles.",
+      "queryES": "Yamaha HS5",
+      "queryUS": "Yamaha HS5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-frontera-paredes-esquinas",
+      "heading": "1. Por qué pegar un monitor a la pared dispara los graves (+3 a +6 dB)",
+      "level": 2,
+      "paragraphs": [
+        "Las frecuencias agudas son muy direccionales: salen del tweeter hacia delante en forma de cono estrecho. En cambio, las frecuencias graves (por debajo de 250 Hz) tienen longitudes de onda de varios metros y se irradian de forma omnidireccional, rodeando la caja del monitor en todas direcciones.",
+        "Cuando colocas el altavoz cerca de una pared sólida (lo que en acústica se denomina efecto frontera o Boundary Effect), la onda grave que sale hacia atrás rebota de inmediato en el tabique y se suma en fase con la onda que sale hacia delante, aumentando la presión sonora entre +3 dB y +6 dB. Si además metes uno de los monitores en una esquina entre dos paredes, el refuerzo puede alcanzar hasta +9 dB o +12 dB, convirtiendo un bombo limpio en una bola resonante."
+      ],
+      "bullets": [
+        "A más de 1 metro de la pared (espacio libre): 0 dB de refuerzo artificial.",
+        "A menos de 50 cm de una pared: +3 dB a +6 dB de aumento en graves.",
+        "En una esquina (dos paredes + mesa): hasta +9 dB de exceso en bajos."
+      ]
+    },
+    {
+      "id": "como-leer-room-control-lf-trim-high-trim",
+      "heading": "2. Qué hace cada filtro trasero: Room Control, LF Trim y High Trim",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante usa nombres ligeramente distintos, casi todos los monitores activos modernos incluyen dos controles de corrección acústica en la parte trasera. El primero es el filtro de graves (llamado Room Control en Yamaha, LF Trim en Adam Audio o Low EQ en KRK), que aplica una curva tipo shelving suave por debajo de los 200–500 Hz para recortar el exceso provocado por paredes cercanas o escritorios grandes.",
+        "El segundo es el filtro de agudos (High Trim o HF Trim), que suele ofrecer +2 dB, 0 dB y -2 dB a partir de 2 kHz–3 kHz. Sirve para compensar la absorción o el brillo de la habitación: si tu cuarto tiene muchas estanterías con ropa, alfombras gruesas y cortinas pesadas que apagan el sonido, subir +2 dB devuelve el aire; si tienes paredes desnudas de yeso, cristal y suelo de baldosa muy brillante, bajar -2 dB evita la fatiga auditiva."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de tocar el DSP",
+        "text": "Los filtros traseros no arreglan un monitor apoyado directamente sobre una mesa hueca que vibra como una caja de resonancia. Antes de recortar -4 dB en el panel, coloca unas almohadillas de espuma aislante o soportes desacopladores bajo los altavoces."
+      }
+    },
+    {
+      "id": "tabla-ajustes-recomendados-segun-posicion",
+      "heading": "3. Tabla de ajustes recomendados según la posición en tu habitación",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla como punto de partida fiable para configurar tus monitores KRK, Yamaha o Adam en menos de un minuto según dónde esté situada tu cabina."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de filtros traseros según ubicación del monitor",
+        "headers": [
+          "Ubicación en la sala",
+          "Yamaha HS (Room / High)",
+          "KRK Rokit G4 (DSP)",
+          "Adam Serie T (LF / HF)"
+        ],
+        "rows": [
+          [
+            "Separados > 60 cm de la pared",
+            "Room: 0 dB / High: 0 dB",
+            "L.EQ: 0 dB / H.EQ: 0 dB",
+            "LF: 0 dB / HF: 0 dB"
+          ],
+          [
+            "Pegados a pared (< 40 cm)",
+            "Room: -2 dB / High: 0 dB",
+            "L.EQ: -2 dB (Shelf) / H.EQ: 0 dB",
+            "LF: -2 dB / HF: 0 dB"
+          ],
+          [
+            "En esquina o estantería cerrada",
+            "Room: -4 dB / High: 0 o -2 dB",
+            "L.EQ: -3 dB (Low Cut + Shelf)",
+            "LF: -2 dB + separar mínimo 20 cm"
+          ],
+          [
+            "Sala muy reflectante (cristal/azulejo)",
+            "High Trim: -2 dB",
+            "H.EQ: -1 o -2 dB",
+            "HF: -2 dB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-error-de-subir-graves-para-sentir-el-club",
+      "heading": "4. El error de subir el LF Trim al máximo para simular un club",
+      "level": 2,
+      "paragraphs": [
+        "Un impulso muy habitual al empezar a pinchar en casa es poner el selector de graves en +2 dB o +3 dB buscando esa sensación física de subwoofer de discoteca. El problema es que un woofer de 5 pulgadas tiene un límite mecánico de excursión: forzarlo con ecualización positiva consume gran parte de la potencia del amplificador interno en frecuencias subgraves que la caja no puede reproducir con soltura.",
+        "El resultado es que los medios donde viven las voces y los sintetizadores pierden definición, el monitor entra antes en limitación (clipping) y tus mezclas grabadas sonarán con falta de graves cuando las reproduzcas en otro equipo porque en casa los escuchabas artificialmente inflados."
+      ]
+    },
+    {
+      "id": "calibracion-con-el-oido-y-app-rta",
+      "heading": "5. Cómo comprobar el ajuste con un tema de referencia conocido",
+      "level": 2,
+      "paragraphs": [
+        "Una vez aplicados los ajustes de la tabla anterior, carga una canción que conozcas de memoria con buena producción y un bajo limpio (por ejemplo, un tema clásico de house o pop bien masterizado). Escúchala al volumen habitual de práctica moviendo la cabeza ligeramente en tu posición de mezcla.",
+        "Si al sonar el bajo notas una nota concreta que retumba mucho más fuerte que las demás o sientes presión en los oídos como si estuvieras dentro de un coche cerrado, baja un paso más el filtro de graves trasero o separa los monitores otros 10 centímetros de la pared hasta que el bajo suene parejo y seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo poner exactamente los mismos ajustes en el monitor izquierdo y en el derecho?",
+      "answer": "Solo si ambos están en condiciones simétricas. Si tu mesa está pegada a una esquina y el monitor izquierdo queda encerrado entre dos paredes mientras el derecho está en espacio abierto, es perfectamente correcto aplicar -4 dB de Room Control solo en el izquierdo y -2 dB en el derecho para equilibrar el estéreo."
+    },
+    {
+      "question": "¿El interruptor Level / Sensitivity trasero sirve para ajustar los graves?",
+      "answer": "No. El potenciómetro Level o Input Sensitivity ajusta la ganancia de entrada del amplificador para adaptarlo al nivel de salida de tu controladora (+4 dBu o -10 dBV). Déjalo siempre en la posición nominal (0 dB o mitad de recorrido) en ambos monitores por igual."
+    },
+    {
+      "question": "¿Qué distancia mínima debo dejar detrás si mi monitor tiene puerto bass-reflex trasero?",
+      "answer": "Como norma general, deja al menos el doble del diámetro del tubo trasero, lo que equivale a unos 20 a 30 centímetros libres entre la parte trasera del Yamaha HS5 o Adam T5V y la pared. Si es imposible separarlos más de 10 cm, un monitor con puerto frontal como el KRK Rokit G4 sufrirá menos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

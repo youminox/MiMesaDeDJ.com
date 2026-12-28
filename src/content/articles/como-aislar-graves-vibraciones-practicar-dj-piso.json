@@ -1,0 +1,191 @@
+{
+  "id": 84,
+  "slug": "como-aislar-graves-vibraciones-practicar-dj-piso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Cómo Reducir Vibraciones y Graves al Practicar DJ en un Piso sin Molestar",
+  "metaDescription": "Desacoplamiento físico con pads aislantes, control de frecuencias por debajo de 80 Hz y técnicas de práctica nocturna híbrida con auriculares.",
+  "primaryKeyword": "aislar graves practicar dj piso vecinos",
+  "secondaryKeywords": [
+    "aislar graves practicar dj piso vecinos guia",
+    "aislar graves practicar dj piso vecinos paso a paso",
+    "aislar graves practicar dj piso vecinos dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver aislar graves practicar dj piso vecinos en cabina DJ.",
+  "amazonBrandsModels": [
+    "IsoAcoustics ISO-155",
+    "Sennheiser HD 25"
+  ],
+  "gearSpecBadge": {
+    "category": "Acústica Doméstica y Monitorización",
+    "connectivity": "Desacoplamiento mecánico + Filtro paso alto (HPF 80 Hz) + Split Cue en auriculares",
+    "softwareOrFormat": "Control de transmisión estructural por suelo y paredes",
+    "idealVenue": "Pisos, departamentos, dormitorios y home studios compartidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para practicar DJ en un piso sin molestar a los vecinos debes atacar la transmisión estructural de las frecuencias graves (por debajo de 100 Hz) mediante tres acciones combinadas: desacoplar físicamente tus monitores del escritorio con soportes aislantes como los IsoAcoustics ISO-155, alejar los altavoces de las esquinas de la pared y activar un filtro paso alto o bajar ligeramente el ecualizador de graves en la salida Master de noche, apoyándote en la mezcla Split Cue con auriculares cerrados.",
+  "products": [
+    {
+      "name": "IsoAcoustics ISO-155 (Pareja de Soportes Aislantes para Monitores)",
+      "badge": "Mejor Solución de Desacoplamiento",
+      "bestFor": "Monitores activos de 5 pulgadas (Pioneer DM-50D, KRK Rokit 5, Yamaha HS5)",
+      "priceRange": "95 - 115 € / $99 - $119",
+      "keySpecs": [
+        "Sistema patentado de aislamiento mecánico que evita que la vibración pase a la mesa",
+        "14 configuraciones de altura e inclinación para apuntar los tweeters directo a tus oídos",
+        "Soporta monitores de hasta 18 kg por unidad (medidas 155 x 190 mm)"
+      ],
+      "pros": [
+        "Reduce drásticamente la resonancia de graves que baja por las patas del escritorio al vecino de abajo",
+        "Mejora la claridad de medios y agudos al situar el monitor a la altura exacta de tus oídos"
+      ],
+      "cons": [
+        "Precio superior al de las cuñas de espuma básicas, aunque su eficacia es mucho mayor"
+      ],
+      "analysis": "Cuando apoyas unos monitores activos directamente sobre un escritorio de madera o melamina, la propia mesa actúa como una caja de resonancia gigante que transmite los golpes de bombo (60–90 Hz) directamente al suelo del piso inferior. Los soportes IsoAcoustics ISO-155 interrumpen esa conexión mecánica mediante aisladores elásticos calibrados y elevan el altavoz hacia tus oídos para que necesites menos volumen general.",
+      "queryES": "IsoAcoustics ISO-155 soportes monitores",
+      "queryUS": "IsoAcoustics ISO-155 isolation stands"
+    },
+    {
+      "name": "Sennheiser HD 25",
+      "badge": "Referencia para Práctica Nocturna",
+      "bestFor": "Practicar sets completos de madrugada usando Split Cue sin encender los altavoces",
+      "priceRange": "135 - 165 € / $149 - $169",
+      "keySpecs": [
+        "Diseño supraaural cerrado con gran aislamiento pasivo del ruido exterior y cero fugas",
+        "Impedancia de 70 ohmios compatible con cualquier controladora, mesa o portátil",
+        "Peso pluma de 140 gramos y piezas 100% reemplazables (cable, almohadillas, diadema)"
+      ],
+      "pros": [
+        "Permite escuchar el Master y el Cue con detalle clínico sin cansar el oído a volumen moderado",
+        "Durabilidad legendaria que te servirá también para pinchar en cualquier discoteca"
+      ],
+      "cons": [
+        "Al apoyar sobre el pabellón auditivo, tras dos horas seguidas puede apretar ligeramente si usas gafas"
+      ],
+      "analysis": "A partir de las diez de la noche, ninguna espuma acústica puede evitar que un subwoofer o un monitor a alto volumen atraviese tabiques finos. La solución profesional es practicar usando auriculares cerrados de alta precisión como los Sennheiser HD 25 con el potenciómetro Cue/Master al 50%, o activando la función Split Cue de tu mesa de mezclas.",
+      "queryES": "Sennheiser HD 25 auriculares DJ",
+      "queryUS": "Sennheiser HD 25 DJ headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-viajan-graves-en-un-piso",
+      "heading": "1. Por qué los vecinos oyen tus graves aunque pongas el volumen bajo",
+      "level": 2,
+      "paragraphs": [
+        "Existe un mito muy extendido entre quienes montan su primera cabina en casa: pegar planchas de espuma piramidal barata en la pared para no molestar al vecino. La espuma delgada solo absorbe reflexiones de frecuencias medias-altas y agudos dentro de tu propia habitación; es completamente transparente para las ondas graves por debajo de 150 Hz.",
+        "Las frecuencias de subgrave y pegada de bombo (entre 40 y 100 Hz) tienen longitudes de onda de varios metros y viajan principalmente por transmisión estructural sólida: del chasis del altavoz pasan al tablero de la mesa, bajan por las patas hacia el forjado del suelo y hacen vibrar el techo del vecino de abajo como si fuera un tambor."
+      ],
+      "bullets": [
+        "La espuma piramidal de 3 a 5 cm NO insonoriza ni frena graves hacia pisos contiguos.",
+        "El principal enemigo del vecino de abajo es el contacto físico rígido entre el altavoz, el mueble y el suelo.",
+        "Colocar un monitor pegado a una esquina multiplica hasta en +6 dB o +9 dB la acumulación de graves."
+      ]
+    },
+    {
+      "id": "desacoplamiento-fisico-monitores-mesa",
+      "heading": "2. Desacoplamiento físico: cómo cortar la vibración hacia el suelo",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso obligatorio para practicar en un apartamento es desacoplar tus monitores de la superficie donde apoyan. Si no quieres gastar dinero en soportes elevados como los IsoAcoustics, al menos utiliza almohadillas de espuma acústica de alta densidad o bloques de goma antivibración específicos bajo cada altavoz.",
+        "Además, revisa la base de tu propia mesa de DJ. Colocar tacos de goma densa o una alfombra gruesa bajo las patas del escritorio añade una segunda barrera mecánica antes de que la vibración llegue al parqué o a la baldosa. Si tienes un subwoofer activo dedicado en un piso compartido, la recomendación más honesta es apagarlo por completo durante la semana y trabajar solo con monitores de campo cercano de 4 o 5 pulgadas."
+      ],
+      "callout": {
+        "label": "Regla de oro de la ubicación en campo cercano",
+        "text": "Acerca los monitores a unos 80–100 cm de tu cabeza formando un triángulo equilátero y sepáralos al menos 25 cm de la pared trasera (especialmente si tienen puerto Bass Reflex trasero). Al tenerlos más cerca y apuntando directo a tus oídos, podrás bajar el volumen general un 40% manteniendo la misma sensación de detalle."
+      }
+    },
+    {
+      "id": "control-frecuencias-y-volumen-nocturno",
+      "heading": "3. Control de frecuencias por debajo de 80 Hz sin perder referencia",
+      "level": 2,
+      "paragraphs": [
+        "En música electrónica y urbana, la mayor parte de la energía que atraviesa paredes de ladrillo o pladur se concentra entre los 35 Hz y los 80 Hz. Si tus monitores tienen selector de ecualización trasera (Low Trim o Room Control), ajústalo en -2 dB o -4 dB para domar esa zona sin apagar el resto de la mezcla.",
+        "También puedes insertar un filtro paso alto (High Pass Filter) suave alrededor de 70–80 Hz en la salida Master de tu software o interfaz si practicas tarde. Seguirás escuchando perfectamente el ataque del bombo (que está entre 90 y 120 Hz) y las líneas de bajo armónicas, pero eliminarás el subgrave profundo que hace temblar los cristales del vecino."
+      ],
+      "table": {
+        "caption": "Estrategia de práctica según horario en pisos compartidos",
+        "headers": [
+          "Franja horaria",
+          "Sistema recomendado",
+          "Ajuste de graves",
+          "Riesgo de molestia"
+        ],
+        "rows": [
+          [
+            "Día (10:00 - 20:00)",
+            "Monitores 4\" o 5\" sobre aislantes",
+            "Plano o -2 dB si están cerca de pared",
+            "Muy bajo con volumen moderado"
+          ],
+          [
+            "Tarde-Noche (20:00 - 22:30)",
+            "Monitores cercanos a bajo volumen",
+            "Low Trim -4 dB o HPF suave en 75 Hz",
+            "Bajo si hay desacoplamiento"
+          ],
+          [
+            "Madrugada (22:30 en adelante)",
+            "Solo auriculares cerrados (Split Cue)",
+            "Monitores apagados al 100%",
+            "Nulo (cero transmisión estructural)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-practica-nocturna-auriculares",
+      "heading": "4. Cómo practicar mezclas limpias solo con auriculares (Cue/Master y Split Cue)",
+      "level": 2,
+      "paragraphs": [
+        "Practicar de noche con monitores apagados no significa perder el tiempo; de hecho, muchos DJs profesionales afinan sus transiciones de estudio usando exclusivamente auriculares. Para hacerlo bien, olvídate de quitarte un casco: ponte ambos auriculares cubriendo tus oídos y utiliza el potenciómetro Cue/Master (Mixing) de tu mesa.",
+        "Al situar el control Cue/Master en el punto central (50/50), escuchas la canción que está sonando en sala (Master) mezclada con el tema que estás preparando (Cue). Si tu mesa incluye el botón Split Cue, actívalo: enviará el tema entrante exclusivamente a tu oído izquierdo y la mezcla principal al oído derecho, permitiéndote cuadrar el beatmatching a oído con precisión quirúrgica a las tres de la madrugada."
+      ]
+    },
+    {
+      "id": "cuidar-salud-auditiva-practica",
+      "heading": "5. Cuidado del oído al entrenar en espacios pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Al mezclar en una habitación pequeña o durante horas con auriculares cerrados, es muy fácil ir subiendo el volumen inconscientemente conforme se fatiga el oído. Una buena costumbre es fijar un nivel máximo cómodo en el potenciómetro de auriculares al empezar la sesión y no tocarlo en toda la hora.",
+        "Realiza pausas de diez minutos cada hora para descansar los tímpanos y evitar zumbidos (acúfenos). Practicar a volumen moderado no solo mantiene la paz con tu comunidad de vecinos, sino que educa tu oído para detectar pequeños choques de frecuencias medias que a volumen excesivo pasan desapercibidos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funcionan las planchas de espuma piramidal en la pared para que el vecino no oiga la música?",
+      "answer": "No. La espuma acústica fina únicamente reduce el eco interno de tu cuarto en frecuencias medias y agudas. No tiene masa suficiente para bloquear ni aislar los graves que atraviesan paredes y suelos."
+    },
+    {
+      "question": "¿Qué tamaño de monitor es mejor para practicar DJ en un piso?",
+      "answer": "Unos monitores activos de 4 o 5 pulgadas (como los Pioneer DM-40D, DM-50D o KRK Rokit 5) colocados sobre soportes aislantes. Los monitores de 8 pulgadas o los subwoofers dedicados generan demasiada presión de subgraves para habitaciones domésticas sin obra acústica."
+    },
+    {
+      "question": "¿Qué es exactamente el Split Cue y lo tienen todas las mesas?",
+      "answer": "Split Cue divide la señal de los auriculares poniendo la pista en preescucha en el oído izquierdo y el Master en el derecho. Lo incluyen casi todas las mesas profesionales (Pioneer DJM, Allen & Heath Xone) y muchas controladoras avanzadas, aunque algunas controladoras básicas solo traen la ruleta estándar de mezcla Cue/Master."
+    },
+    {
+      "question": "¿Puedo usar unos altavoces Bluetooth pequeños de noche para no molestar?",
+      "answer": "No por el retardo. La mayoría de altavoces Bluetooth añaden entre 80 y 200 ms de latencia digital, lo que hace imposible cuadrar ritmos con los auriculares aunque el volumen sea bajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 225,
+  "slug": "como-reparar-cable-o-cambiar-almohadillas-sennheiser-hd25",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitoreo-dj",
+  "title": "Cómo Cambiar Cable, Almohadillas y Cápsulas en Sennheiser HD 25",
+  "metaDescription": "Guía de desmontaje en 5 minutos sin soldaduras: colores rojo/negro de pines y diferencia acústica entre espuma velour y polipiel.",
+  "primaryKeyword": "cambiar cable almohadillas sennheiser hd 25",
+  "secondaryKeywords": [
+    "cambiar cable almohadillas sennheiser hd 25 guia",
+    "cambiar cable almohadillas sennheiser hd 25 paso a paso",
+    "cambiar cable almohadillas sennheiser hd 25 dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver cambiar cable almohadillas sennheiser hd 25 en cabina DJ.",
+  "amazonBrandsModels": [
+    "Sennheiser HD 25",
+    "Almohadillas Sennheiser HD 25"
+  ],
+  "gearSpecBadge": {
+    "category": "Mantenimiento y Repuestos de Auriculares DJ",
+    "connectivity": "Conectores propietarios de 2 pines (sin soldadura)",
+    "softwareOrFormat": "Impedancia 70 ohmios / Diseño modular desmontable",
+    "idealVenue": "Cabinas de club, festivales, radio y estudio doméstico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1257,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambiar el cable o las almohadillas de unos Sennheiser HD 25 lleva menos de cinco minutos y no requiere soldador ni herramientas especiales. El cable se extrae tirando en línea recta de los dos conectores bipolares (rojo en el auricular derecho y negro en el izquierdo), mientras que las almohadillas se desencajan de la ranura perimetral de cada cápsula y se sustituyen eligiendo entre polipiel (mayor aislamiento) o terciopelo velour (mayor confort).",
+  "products": [
+    {
+      "name": "Almohadillas de Repuesto para Sennheiser HD 25 (Polipiel o Velour)",
+      "badge": "Repuesto Esencial",
+      "bestFor": "Recuperar el aislamiento original y la comodidad tras meses de sudor en cabina",
+      "priceRange": "12 - 22 € / $14 - $24",
+      "keySpecs": [
+        "Compatibilidad exacta con HD 25, HD 25 Plus, HD 25 Light y HD 25-1 II",
+        "Incluye par de almohadillas y discos de espuma acústica interiores",
+        "Disponible en piel sintética sellada o terciopelo transpirable velour"
+      ],
+      "pros": [
+        "Devuelve al auricular el grave y el aislamiento de fábrica al instante",
+        "Instalación manual en dos minutos encajando el labio en la guía"
+      ],
+      "cons": [
+        "Las de polipiel económica suelen pelarse tras un año de uso intenso"
+      ],
+      "analysis": "Unas almohadillas aplastadas o agrietadas arruinan la respuesta en subgraves de los HD 25 y dejan entrar demasiado ruido de los monitores Booth. Sustituirlas una vez al año junto con la esponja interior que protege el transductor es la inversión más barata para sentir que estrenas auriculares.",
+      "queryES": "almohadillas repuesto Sennheiser HD 25",
+      "queryUS": "Sennheiser HD 25 replacement ear pads"
+    },
+    {
+      "name": "Cable de Repuesto Sennheiser HD 25 (Recto o Espiral)",
+      "badge": "Sustitución Sin Soldaduras",
+      "bestFor": "Solucionar cortes intermitentes en un oído por tirones o rotura del conector",
+      "priceRange": "22 - 38 € / $25 - $42",
+      "keySpecs": [
+        "Terminales de doble pin asimétricos para evitar errores de polaridad",
+        "Opción de cable recto de 1,5 m o espiral extensible hasta 3 m",
+        "Clavija minijack de 3,5 mm con adaptador de rosca a 6,35 mm"
+      ],
+      "pros": [
+        "Instalación plug-and-play sin abrir la electrónica interna de la cápsula",
+        "Permite pasar de cable recto a espiral según el tamaño de la cabina"
+      ],
+      "cons": [
+        "El cable original de acero es algo rígido frente a cables de cobre trenzado"
+      ],
+      "analysis": "Si al mover el cable junto a la clavija o bajo la oreja notas que el sonido va y viene, no hace falta tirar los auriculares. El diseño modular de los HD 25 permite desenchufar el cable entero en segundos y montar un repuesto oficial o de cobre OFC sin perder un ápice de fidelidad.",
+      "queryES": "cable repuesto Sennheiser HD 25",
+      "queryUS": "Sennheiser HD 25 replacement cable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-hd25-duran-decadas",
+      "heading": "1. La arquitectura modular: por qué los HD 25 son reparables en cabina",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que ves Sennheiser HD 25 con quince años de vida funcionando en cabinas de todo el mundo no es solo la robustez de su plástico reforzado, sino su construcción cien por cien modular. Cada pieza sometida a desgaste —cable, almohadillas, espuma de la diadema, cápsulas e incluso los propios drivers de 70 ohmios— se acopla mediante presión o conectores enchufables.",
+        "Cuando unos auriculares cerrados convencionales sufren un tirón fuerte y se parte un hilo interno junto a la bisagra, suelen acabar en la basura o en el taller de electrónica. En el HD 25, puedes llevar un cable de reserva en la mochila y cambiarlo entre canción y canción sin necesidad de destornilladores ni estaño."
+      ],
+      "bullets": [
+        "El cable pasa por un canal superior en la diadema partida para mantener la cápsula izquierda y derecha unidas sin soldaduras.",
+        "Las cápsulas giran y se deslizan por carriles independientes que también se venden como recambio."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cambiar-cable-hd25",
+      "heading": "2. Paso a paso para cambiar el cable sin dañar los pines",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar del cable viejo, localiza la pequeña pestaña de sujeción en la parte superior de cada cápsula (un pequeño tornillo o clip plástico según la generación del HD 25). Si tu modelo lleva dos tornillos pequeños en la pieza que abraza el cable sobre la cápsula derecha, aflójalos ligeramente con un destornillador plano pequeño o Philips para liberar el cable de la guía superior.",
+        "A continuación, sujeta con firmeza la cápsula con una mano y tira del conector de plástico (rojo en el lado derecho, negro en el izquierdo) exactamente en dirección vertical hacia fuera, sin hacer palanca lateral para no doblar las patillas metálicas del transductor. Al conectar el cable nuevo, observa que los dos pines de cada clavija tienen grosores distintos: uno es más fino y otro más grueso, de modo que es imposible invertir la fase si encajan suaves."
+      ],
+      "callout": {
+        "label": "Truco si falla un solo oído",
+        "text": "Antes de comprar un cable nuevo, intercambia las clavijas entre sí (pon la roja en el lado izquierdo por un momento). Si el fallo cambia de oreja, el problema está en el cable; si el fallo sigue en la misma cápsula, los contactos internos de ese driver están sucios o la bobina se ha dañado."
+      }
+    },
+    {
+      "id": "polipiel-vs-velour-comparativa",
+      "heading": "3. Almohadillas de polipiel vs. terciopelo (velour): impacto en el sonido",
+      "level": 2,
+      "paragraphs": [
+        "Al pedir almohadillas de recambio verás dos materiales principales: polipiel (leatherette) y terciopelo acústico (velour). Elegir uno u otro cambia tanto la comodidad térmica como el aislamiento frente a los monitores de cabina."
+      ],
+      "table": {
+        "caption": "Comparativa de almohadillas compatibles con Sennheiser HD 25",
+        "headers": [
+          "Material",
+          "Aislamiento pasivo",
+          "Respuesta en graves",
+          "Comodidad y sudor",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Polipiel (Leatherette)",
+            "Muy alto (sellado firme)",
+            "Más pegada y subgrave",
+            "Genera más calor tras 2 horas",
+            "Clubes ruidosos, festivales y cabinas con Booth fuerte"
+          ],
+          [
+            "Terciopelo (Velour)",
+            "Medio (deja respirar)",
+            "Algo más lineal y ligera",
+            "Muy cómoda y transpirable",
+            "Casa, radio, estudio y sesiones largas"
+          ],
+          [
+            "Piel auténtica / Gel",
+            "Alto",
+            "Equilibrada y firme",
+            "Fresca y muy duradera",
+            "Uso diario intensivo sin pelado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-colocar-almohadillas-sin-romperlas",
+      "heading": "4. Cómo encajar las almohadillas nuevas en la ranura en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Para retirar las almohadillas gastadas basta con pellizcar el borde interior y tirar suavemente hacia fuera hasta sacar la falda de goma de la ranura circular de la cápsula. Aprovecha este momento para limpiar con un paño seco el polvo acumulado y colocar el disco fino de espuma nuevo sobre la rejilla del altavoz.",
+        "Para montar la almohadilla nueva, introduce primero un tercio del labio trasero dentro de la ranura perimetral, sujétalo con el pulgar para que no se escape y ve rodeando toda la circunferencia girando la cápsula poco a poco con la otra mano. Cuando esté encajada por completo, gírala un par de veces sobre su eje para asegurarte de que ha asentado de forma uniforme."
+      ]
+    },
+    {
+      "id": "limpieza-contactos-y-diadema",
+      "heading": "5. Mantenimiento de los muelles internos y espuma de la diadema",
+      "level": 2,
+      "paragraphs": [
+        "Un problema clásico en HD 25 antiguos no es el cable roto, sino el óxido o suciedad en los pequeños muelles internos donde entran los pines del cable. Si notas chasquidos al mover la cabeza, desconecta los pines y aplica una gota mínima de limpiador de contactos de residuo cero (como DeoxIT) en las puntas metálicas antes de volver a enchufarlos.",
+        "Por último, si las tiras de espuma adhesiva de la diadema superior se han despegado o deshecho, retira los restos de pegamento con un poco de alcohol isopropílico, deja secar cinco minutos y pega el juego nuevo presionando durante treinta segundos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El conector rojo va siempre en el lado derecho (R)?",
+      "answer": "Sí, por convención estándar de audio profesional el color rojo identifica el canal derecho (Right) y el negro o blanco el canal izquierdo (Left). Fíjate también en las letras R y L grabadas en el plástico de las cápsulas."
+    },
+    {
+      "question": "¿Puedo poner el cable hacia arriba o hacia abajo según mi comodidad?",
+      "answer": "Sí. Aunque de fábrica las cápsulas vienen montadas para que el cable salga por arriba (como en el HD 25 clásico), puedes extraer la cápsula del carril, girarla 180 grados y hacer que el cable caiga por debajo de la oreja."
+    },
+    {
+      "question": "¿Sirven las almohadillas del HD 25 Plus para el HD 25 Light?",
+      "answer": "Sí, las cápsulas tienen exactamente el mismo diámetro en toda la familia HD 25 (incluyendo HD 25-1 II, Plus y Light), por lo que las almohadillas de repuesto son intercambiables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-dj-cerrados",
+    "sennheiser-hd-25-analisis",
+    "pioneer-hdj-cue1-analisis",
+    "audio-technica-ath-m50x-para-dj-analisis"
+  ]
+}

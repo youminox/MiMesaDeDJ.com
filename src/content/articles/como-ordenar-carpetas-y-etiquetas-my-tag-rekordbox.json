@@ -1,0 +1,172 @@
+{
+  "id": 265,
+  "slug": "como-ordenar-carpetas-y-etiquetas-my-tag-rekordbox",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-autonomos-reproductores",
+  "title": "Cómo Organizar tu Música con My Tag y Filtros Inteligentes para Club",
+  "metaDescription": "Crea etiquetas de energía, ambiente, horario e instrumentación para encontrar la pista perfecta en menos de 10 segundos en pantalla de CDJ.",
+  "primaryKeyword": "organizar musica my tag rekordbox",
+  "secondaryKeywords": [
+    "organizar musica my tag rekordbox guia",
+    "organizar musica my tag rekordbox paso a paso",
+    "organizar musica my tag rekordbox dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver organizar musica my tag rekordbox en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ XDJ-RX3"
+  ],
+  "gearSpecBadge": {
+    "category": "Gestión de Librería Musical en Rekordbox",
+    "connectivity": "Exportación USB para CDJ-3000, CDJ-2000NXS2 y XDJ-RX3 / XDJ-XZ",
+    "softwareOrFormat": "Rekordbox My Tag + Intelligent Playlists + Track Filter",
+    "idealVenue": "Cabinas de club, festivales, warm-ups y sets largos de formato abierto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1025,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para organizar tu música con My Tag en Rekordbox y encontrar cualquier tema en segundos frente a un CDJ, divide tus etiquetas en cuatro columnas prácticas: Momento/Energía (Warm-up, Peak Time, Cierre), Estilo/Subgénero, Elementos Sonoros (Vocal, Acapella, Piano, Acid) y Vibe (Oscuro, Melódico, Groover). Después combina esas etiquetas con Intelligent Playlists y el botón Track Filter del reproductor.",
+  "products": [
+    {
+      "name": "Pioneer DJ XDJ-RX3",
+      "badge": "Aprovecha My Tag y Track Filter",
+      "bestFor": "DJs que quieren usar filtros combinados por etiquetas directamente en pantalla táctil de 10,1\"",
+      "priceRange": "1.950 - 2.099 € / $1,999 - $2,099",
+      "keySpecs": [
+        "Pantalla táctil de 10,1 pulgadas con soporte completo para Track Filter de Rekordbox",
+        "Permite cruzar en directo BPM, tonalidad (Key) y etiquetas My Tag en dos toques",
+        "Compatible con listas inteligentes (Intelligent Playlists) exportadas en USB",
+        "Visualización rápida de Rating (estrellas), color de pista y comentarios"
+      ],
+      "pros": [
+        "Muestra las cuatro columnas de My Tag con claridad idéntica a la de un CDJ-3000",
+        "Permite preescuchar el tema filtrado con Touch Preview sin cargarlo en el deck"
+      ],
+      "cons": [
+        "Requiere haber etiquetado las canciones previamente en Rekordbox en el ordenador"
+      ],
+      "analysis": "El Pioneer DJ XDJ-RX3 convierte el trabajo previo con My Tag en una ventaja enorme en directo. Gracias a su pantalla de 10,1 pulgadas y al botón Filter integrado en la interfaz de navegación, puedes pedirle al equipo en mitad de un set: 'muéstrame solo temas entre 124 y 128 BPM, en tonalidad compatible y con la etiqueta Peak Time + Vocal'. En menos de cinco segundos tienes una lista corta de diez candidatos perfectos sin recorrer carpetas infinitas.",
+      "queryES": "Pioneer DJ XDJ-RX3",
+      "queryUS": "Pioneer DJ XDJ-RX3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-las-carpetas-tradicionales",
+      "heading": "1. Por qué las carpetas clásicas por género se quedan cortas en cabina",
+      "level": 2,
+      "paragraphs": [
+        "Cuando empiezas a acumular más de 1.000 canciones, organizar tu música en carpetas rígidas como 'Tech House', 'House' o 'Techno' acaba generando bloqueos en directo. Un mismo tema puede ser Tech House, funcionar muy bien a primera hora (Warm-up), tener una vocal masculina potente y encajar también en un set de cierre.",
+        "Si lo metes en una sola carpeta, te olvidarás de él cuando cambies de franja horaria; si lo duplicas en cinco listas manuales, perderás horas manteniendo la biblioteca al día. El sistema My Tag de Rekordbox sustituye esa rigidez por etiquetas múltiples combinables."
+      ]
+    },
+    {
+      "id": "estructura-4-columnas-my-tag",
+      "heading": "2. Cómo diseñar tus 4 columnas de My Tag sin volverte loco",
+      "level": 2,
+      "paragraphs": [
+        "Rekordbox permite crear hasta cuatro grupos o columnas de etiquetas dentro del panel My Tag. La clave para que el sistema sea rápido en directo es limitar cada columna a 6 u 8 etiquetas claras y no crear decenas de sinónimos que luego nunca utilizas.",
+        "Además, activa en las Preferencias de Rekordbox la opción de escribir automáticamente los My Tags en el campo 'Comments' de los archivos: así conservarás tu trabajo incluso si algún día migras a otro software."
+      ],
+      "bullets": [
+        "Columna 1 (Horario / Energía): Intro, Warm-Up, Building, Peak Time, Closing, Afterhours.",
+        "Columna 2 (Sensación / Vibe): Melódico, Oscuro, Hipnótico, Alegre, Funky, Clásico.",
+        "Columna 3 (Instrumentos / Elementos): Vocal Femenina, Vocal Masculina, Piano, Saxo/Trompeta, Acid 303, Percusivo.",
+        "Columna 4 (Contexto / Eventos): Boda Cóctel, Barra Libre, Radio/Podcast, Mashup Tool."
+      ]
+    },
+    {
+      "id": "tabla-ejemplo-etiquetado-my-tag",
+      "heading": "3. Ejemplo real de flujo: de etiquetas My Tag a listas inteligentes",
+      "level": 2,
+      "paragraphs": [
+        "Una vez etiquetadas tus pistas, la verdadera magia ocurre al combinar My Tag con las Intelligent Playlists de Rekordbox, que se actualizan solas cada vez que añades una canción nueva con esas etiquetas."
+      ],
+      "table": {
+        "caption": "Ejemplos de listas inteligentes automáticas creadas con My Tag + metadatos",
+        "headers": [
+          "Nombre de Intelligent Playlist",
+          "Regla de My Tag",
+          "Filtros adicionales (BPM / Rating)",
+          "Cuándo usarla en directo"
+        ],
+        "rows": [
+          [
+            "Warm-Up Melódico",
+            "Contiene 'Warm-Up' Y 'Melódico'",
+            "BPM 118–123, Rating >= 3 estrellas",
+            "Primera hora de sala abriendo pista"
+          ],
+          [
+            "Armas Peak Time",
+            "Contiene 'Peak Time'",
+            "BPM 126–132, Rating >= 4 estrellas",
+            "Momento álgido cuando la pista pide energía"
+          ],
+          [
+            "Vocales para Transición",
+            "Contiene 'Vocal Femenina' O 'Vocal Masculina'",
+            "Cualquier BPM",
+            "Levantar un tramo demasiado instrumental o monótono"
+          ],
+          [
+            "Clásicos Infalibles",
+            "Contiene 'Clásico'",
+            "Rating = 5 estrellas",
+            "Rescatar una pista que se está enfriando"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "usar-track-filter-en-cdj-3000-y-xdj",
+      "heading": "4. Cómo usar Track Filter en un CDJ-3000, CDJ-2000NXS2 o XDJ-RX3",
+      "level": 2,
+      "paragraphs": [
+        "Cuando exportas tu biblioteca a un pendrive USB desde Rekordbox, todas tus etiquetas My Tag viajan dentro de la base de datos. En cabina, al pulsar el botón Track Filter (en CDJ-3000, CDJ-2000NXS2 o XDJ-RX3), aparece una barra lateral donde puedes activar filtros en tiempo real.",
+        "Puedes marcar 'BPM ±6%', 'Key compatible' y tocar dos etiquetas de My Tag (por ejemplo, 'Peak Time' y 'Percusivo'). El reproductor recorta al instante una biblioteca de 5.000 temas a los 12 exactos que necesitas para la siguiente mezcla."
+      ],
+      "callout": {
+        "label": "Usa también el sistema de Estrellas (Rating) para la energía",
+        "text": "Muchos DJs profesionales combinan My Tag con las 5 estrellas de Rekordbox usadas no como 'qué buena es la canción', sino como nivel de intensidad: 1 estrella = ambiente/intro, 3 estrellas = groove sólido de pista, 5 estrellas = bomba de festival."
+      }
+    },
+    {
+      "id": "habito-semanal-para-no-atrasarse",
+      "heading": "5. El hábito de los 10 minutos para mantener tu librería limpia",
+      "level": 2,
+      "paragraphs": [
+        "Intentar etiquetar 3.000 canciones antiguas en una tarde es la receta perfecta para abandonar el sistema. Empieza aplicando My Tag únicamente a los temas nuevos que descargues esta semana y a tus 50 canciones favoritas de cada estilo.",
+        "Dedica diez minutos cada domingo a escuchar tus compras recientes, ajustar el primer Beatgrid si hace falta, marcar 3 Hot Cues útiles y asignar sus cuatro etiquetas. En dos meses tendrás una cabina mental ultrarrápida."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los reproductores antiguos como el CDJ-2000 o XDJ-700 muestran las etiquetas My Tag?",
+      "answer": "La función avanzada de filtro múltiple Track Filter con My Tag está disponible en CDJ-3000, CDJ-2000NXS2, XDJ-1000MK2, XDJ-RX3 y XDJ-XZ. En modelos más antiguos sin Track Filter, las Intelligent Playlists creadas en tu ordenador con My Tag sí aparecen exportadas como listas normales totalmente navegables."
+    },
+    {
+      "question": "¿Qué pasa con mis etiquetas My Tag si cambio de ordenador?",
+      "answer": "Si activas 'Write My Tag to Comments' en las preferencias de Rekordbox y haces copias de seguridad periódicas de tu base de datos (File > Library > Backup Library), no perderás jamás tus etiquetas aunque cambies de portátil."
+    },
+    {
+      "question": "¿Cuántas etiquetas debería ponerle como máximo a cada canción?",
+      "answer": "Lo ideal es poner entre 3 y 5 etiquetas por pista (una de horario/energía, una de sensación, una o dos de elementos sonoros destacados y, si aplica, una de evento). Poner diez etiquetas a cada tema diluye el filtro y vuelve a darte listas demasiado largas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-dj-todo-en-uno-standalone",
+    "denon-dj-sc-live-4-analisis",
+    "pioneer-xdj-rx3-analisis",
+    "denon-dj-prime-4-plus-analisis"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 146,
+  "slug": "diferencia-cabeza-movil-spot-beam-y-wash-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cabeza Móvil Spot vs Beam vs Wash: Qué Tipo Elegir para tus Eventos",
+  "metaDescription": "Ángulo de apertura del haz, gobos proyectados, prisma rotativo y baño suave de color para combinar efectos sin gastar dos veces.",
+  "primaryKeyword": "cabeza movil spot vs beam vs wash",
+  "secondaryKeywords": [
+    "cabeza movil spot vs beam vs wash guia",
+    "cabeza movil spot vs beam vs wash paso a paso",
+    "cabeza movil spot vs beam vs wash dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver cabeza movil spot vs beam vs wash en cabina DJ.",
+  "amazonBrandsModels": [
+    "Betopper Cabeza Móvil 60W",
+    "Chauvet DJ Intimidator Spot 110"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación DMX y Cabezas Móviles LED",
+    "connectivity": "DMX512 (3 pines), modo Automático, Activado por Sonido y Maestro/Esclavo",
+    "softwareOrFormat": "Control DMX físico, SoundSwitch, Rekordbox Lighting o Wolfmix",
+    "idealVenue": "Bodas, fiestas privadas, discotecas móviles y escenarios pequeños"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ],
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre una cabeza móvil Spot, Beam y Wash está en el ángulo de apertura de la luz y sus lentes: una Spot (12°–20°) proyecta figuras nítidas (gobos) y prismas sobre paredes o pista; una Beam (1°–5°) lanza un rayo láser sólido muy concentrado que solo luce con máquina de humo; y una Wash (25°–60°+) baña amplias zonas de color suave sin bordes duros. Para un DJ móvil versátil, empieza siempre con una pareja de cabezas Spot.",
+  "products": [
+    {
+      "name": "Betopper Cabeza Móvil 60W",
+      "badge": "Spot Económica con Prisma",
+      "bestFor": "DJs móviles con presupuesto ajustado que quieren gobos nítidos y efecto prisma en fiestas privadas",
+      "priceRange": "120 - 155 € / $129 - $159",
+      "keySpecs": [
+        "LED blanco de 60 W con rueda de 7 colores + blanco y rueda de 7 gobos rotativos",
+        "Prisma de 3 caras integrado y enfoque manual mediante lente frontal",
+        "Control DMX de 9 u 11 canales, modo automático y activado por sonido",
+        "Peso ligero inferior a 3,5 kg para montar fácilmente en puente o tótem"
+      ],
+      "pros": [
+        "Relación potencia-precio imbatible para bodas medianas y fiestas en interior",
+        "El prisma rotativo multiplica un solo haz en tres figuras dinámicas por toda la sala"
+      ],
+      "cons": [
+        "Ventilador ligeramente audible en entornos completamente silenciosos durante discursos"
+      ],
+      "analysis": "La Betopper Cabeza Móvil 60W representa la puerta de entrada ideal al formato Spot. Sus 60 W reales de LED superan con creces a los antiguos modelos de 10 W o 30 W, permitiendo proyectar gobos nítidos sobre el techo o el suelo incluso cuando el salón tiene algo de luz ambiental.",
+      "queryES": "Betopper cabeza movil LED 60W",
+      "queryUS": "Betopper 60W moving head spot"
+    },
+    {
+      "name": "Chauvet DJ Intimidator Spot 110",
+      "badge": "Spot Ultracompacta Fiable",
+      "bestFor": "DJs de bodas y eventos que priorizan fiabilidad de marca, peso mínimo y compatibilidad con ecosistema ILS",
+      "priceRange": "210 - 250 € / $229 - $249",
+      "keySpecs": [
+        "LED blanco de 10 W de alta eficiencia con haz enfocado de 13 grados",
+        "Ruedas independientes de color y gobos (7 colores + 7 gobos) para cambios rápidos",
+        "Modos Totem integrados para mantener el haz dirigido siempre hacia la pista de baile",
+        "Peso pluma de 2,3 kg ideal para barras transversales o trípodes ligeros"
+      ],
+      "pros": [
+        "Construcción muy fiable pensada para transporte frecuente cada fin de semana",
+        "El modo Totem evita que la luz apunte hacia atrás detrás de la cabina"
+      ],
+      "cons": [
+        "Menor potencia lumínica bruta que focos de 60 W o 100 W en salones muy iluminados"
+      ],
+      "analysis": "La Chauvet DJ Intimidator Spot 110 destaca por su practicidad en eventos reales. Aunque su LED es más modesto en vatios que opciones genéricas, su óptica optimizada, su peso de apenas 2,3 kg y el modo Totem integrado la hacen comodísima para montar sobre dos columnas blancas en bodas.",
+      "queryES": "Chauvet DJ Intimidator Spot 110",
+      "queryUS": "Chauvet DJ Intimidator Spot 110"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-optica-spot-beam-wash",
+      "heading": "1. Qué define a cada tipo: ángulo del haz, óptica y función",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera todas las cabezas móviles parecen iguales (una base motorizada con un yugo que gira en Pan y Tilt), las lentes frontales cambian por completo el resultado en la pista. Una cabeza Spot utiliza un sistema óptico enfocado que permite colocar plantillas metálicas (gobos) y prismas en el camino de la luz para dibujar formas geométricas nítidas.",
+        "Una cabeza Beam concentra toda la potencia en un ángulo diminuto de entre 1 y 5 grados, creando columnas de luz sólidas y rectas que cortan el aire a gran distancia. Por último, una cabeza Wash prescinde de gobos y prismas para montar múltiples LEDs RGBW (a menudo con zoom motorizado) que generan un baño de color amplio, uniforme y suave."
+      ],
+      "bullets": [
+        "Spot (12°–20°): proyecta figuras, logos, puntos nítidos y haces divididos por prisma.",
+        "Beam (1°–5°): lanza rayos concentrados de largo alcance ideales para efectos aéreos en club.",
+        "Wash (25°–60°): baña pistas, paredes, escenarios o artistas con color difuminado sin sombras duras."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-spot-beam-wash",
+      "heading": "2. Tabla comparativa: Spot vs Beam vs Wash en eventos de DJ",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar tu primera pareja de luces, revisa cómo se comporta cada formato cuando trabajas en bodas, bares o discotecas móviles, especialmente en locales donde no permiten usar máquinas de humo."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre cabezas móviles Spot, Beam y Wash",
+        "headers": [
+          "Tipo",
+          "Ángulo de Apertura",
+          "¿Incluye Gobos / Prisma?",
+          "¿Necesita Humo / Haze?",
+          "Mejor uso en cabina DJ"
+        ],
+        "rows": [
+          [
+            "Spot",
+            "12° a 20°",
+            "Sí (gobos + prisma rotativo)",
+            "Opcional (luce bien sobre suelo/techo sin humo)",
+            "Primera pareja versátil para bodas y fiestas"
+          ],
+          [
+            "Beam",
+            "1° a 5°",
+            "No suele tener gobos complejos (solo reductores)",
+            "Imprescindible (sin humo solo se ve un punto)",
+            "Clubs, festivales y salas con permiso de niebla"
+          ],
+          [
+            "Wash",
+            "25° a 60° (a menudo con zoom)",
+            "No (lentes difusoras o panal RGBW)",
+            "No necesita humo",
+            "Iluminar pista, baile nupcial y bañar escenarios"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-error-de-comprar-beam-sin-maquina-de-humo",
+      "heading": "3. El error clásico: comprar cabezas Beam para salones sin humo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs se enamoran de los vídeos de festivales donde decenas de rayos Beam dibujan abanicos espectaculares en el aire, y compran dos cabezas Beam para hacer bodas. Al llegar al salón, el encargado prohíbe encender la máquina de humo porque hace saltar los detectores ópticos de incendios.",
+        "Sin partículas de niebla o neblina (haze) suspendidas en el aire, el haz de un Beam es prácticamente invisible en el espacio y solo verás dos pequeños puntos blancos moviéndose rápido por las paredes. En cambio, una cabeza Spot abre sus gobos y su prisma formando dibujos amplios en el suelo y el techo que lucen atractivos incluso en salones sin una gota de humo."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad para cabezas Beam",
+        "text": "Las cabezas Beam reales (sobre todo las de lámpara de descarga de 230W/7R o LEDs de alta potencia) concentran muchísima energía térmica en un punto estrecho. Nunca las apuntes de forma fija a corta distancia sobre telas, cortinas ni directamente a los ojos de los invitados."
+      }
+    },
+    {
+      "id": "como-combinar-efectos-sin-gastar-dos-veces",
+      "heading": "4. Cómo combinar Spot y Wash (o focos PAR) en un montaje equilibrado",
+      "level": 2,
+      "paragraphs": [
+        "La iluminación profesional de cualquier pista funciona por capas: una capa base de color ambiental y una capa dinámica de movimiento y haces. La capa base la puedes resolver con cabezas Wash colocadas en los extremos del puente o, de forma más económica para DJs móviles, con cuatro focos PAR LED RGBW apuntando a paredes y pista.",
+        "Encima de esa base de color colocas dos cabezas Spot sobre tótems iluminados a ambos lados de tu cabina. Con esa combinación de Wash/PAR + Spot cubres tanto momentos lentos (como un baile nupcial cálido en ámbar o blanco) como la hora de máxima energía electrónica activando el prisma y los gobos rápidos."
+      ]
+    },
+    {
+      "id": "que-mirar-al-elegir-potencia-y-control-dmx",
+      "heading": "5. Potencia LED recomendada y control DMX inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Para salones de bodas y eventos de hasta 150 personas, evita cabezas Spot de menos de 30 W si el lugar tiene mucha iluminación ambiental; busca modelos de 60 W a 100 W LED para que los colores saturados (azul profundo, rojo, magenta) mantengan fuerza frente a las luces del local. En cabezas Wash, cuatro o siete LEDs de 10 W–15 W RGBW por foco ofrecen un baño muy limpio.",
+        "Por último, no dejes todas tus luces en modo activado por sonido descontrolado girando sin sentido hacia el techo. Usar un pequeño controlador DMX o software sincronizado como SoundSwitch o Rekordbox Lighting te permite limitar el rango de movimiento hacia la pista y coordinar los cambios de color con los drops de tus canciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué es una cabeza móvil híbrida (Beam/Spot/Wash o BSW)?",
+      "answer": "Es un foco motorizado de gama media-alta que incorpora un sistema de zoom motorizado muy amplio (por ejemplo, de 2° a 35°) junto con lentes frost difusoras y ruedas de gobos. Permite lanzar rayos estrechos tipo Beam, abrir el zoom para proyectar gobos tipo Spot o activar el filtro difusor para bañar como un Wash, aunque suelen ser más pesados y caros."
+    },
+    {
+      "question": "¿Cuántas cabezas móviles Spot necesito para una boda o fiesta mediana?",
+      "answer": "La configuración estándar y visualmente más simétrica es empezar con una pareja (2 unidades) colocadas a izquierda y derecha de la cabina sobre tótems o en los extremos de un puente de luces. Para eventos de más de 150 personas, añadir una segunda pareja (4 en total) crea cruces de haces mucho más espectaculares."
+    },
+    {
+      "question": "¿Las cabezas Wash sirven para iluminar la mesa del DJ o a los novios?",
+      "answer": "Sí, son las más adecuadas para esa función. Al tener un haz amplio y suave sin bordes duros, permiten bañar al artista, la pista de baile o la zona del primer baile en tonos cálidos o blancos sin deslumbrar tanto como un foco puntual."
+    }
+  ]
+}

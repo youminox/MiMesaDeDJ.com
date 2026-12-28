@@ -1,0 +1,197 @@
+{
+  "id": 216,
+  "slug": "como-digitalizar-vinilos-a-wav-con-giradiscos-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cómo Digitalizar tus Vinilos a WAV de Alta Calidad sin Saturar",
+  "metaDescription": "Configuración de ganancia en -6 dB, frecuencias de muestreo 44.1 kHz / 24 bits y limpieza mínima de clics con software gratuito.",
+  "primaryKeyword": "digitalizar vinilos a wav giradiscos",
+  "secondaryKeywords": [
+    "digitalizar vinilos a wav giradiscos guia",
+    "digitalizar vinilos a wav giradiscos paso a paso",
+    "digitalizar vinilos a wav giradiscos dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver digitalizar vinilos a wav giradiscos en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ PLX-500",
+    "Audio-Technica AT-LP120XUSB"
+  ],
+  "gearSpecBadge": {
+    "category": "Grabación y Archivo en Vinilo",
+    "connectivity": "USB-B integrado o Salida Line/Phono hacia Interfaz de Audio",
+    "softwareOrFormat": "WAV / FLAC sin pérdida (44,1 o 48 kHz / 24 bits) en Audacity",
+    "idealVenue": "Archivo doméstico de colecciones DJ y rescate de ediciones descatalogadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ],
+  "directAnswer": "Para digitalizar un vinilo a WAV sin saturar ni perder rango dinámico, limpia primero el disco y la aguja, conecta el giradiscos al ordenador por USB (o a través de un previo phono e interfaz de audio), ajusta el nivel de entrada para que los picos máximos nunca superen -6 dB y graba a 24 bits y 44,1 kHz (o 48 kHz) en Audacity. Evita aplicar filtros agresivos de reducción de ruido para conservar el brillo natural del máster.",
+  "products": [
+    {
+      "name": "Audio-Technica AT-LP120XUSB",
+      "badge": "Giradiscos USB con Previo Integrado",
+      "bestFor": "Digitalizar colecciones de vinilos directamente al PC/Mac con conversión limpia y pitch de precisión",
+      "priceRange": "285 - 329 € / $349 - $379",
+      "keySpecs": [
+        "Motor de tracción directa con par de arranque de 1,0 kgf·cm y control de pitch +/-8% y +/-16%",
+        "Salida USB integrada (conversión A/D a 44,1 o 48 kHz / 16 bits) compatible sin drivers",
+        "Preamplificador Phono/Line conmutable incorporado y cápsula AT-VM95E elíptica",
+        "Brazo en forma de S con ajuste de contrapeso y antiskating"
+      ],
+      "pros": [
+        "La cápsula elíptica AT-VM95E incluida lee el surco con mayor detalle en agudos que las agujas esféricas DJ",
+        "Se conecta directo al ordenador por USB sin necesitar tarjeta de sonido externa"
+      ],
+      "cons": [
+        "Su par motor es más suave que el de un plato puro de scratch, pensado para escucha, mezcla suave y ripeo"
+      ],
+      "analysis": "El Audio-Technica AT-LP120XUSB es una de las herramientas más agradecidas para pasar discos a formato digital. Su gran ventaja frente a los platos DJ de batalla está en la cápsula AT-VM95E de serie: al montar una aguja elíptica de alta fidelidad, extrae mejor los transitorios de platos, voces y frecuencias altas en comparación con una aguja esférica diseñada para soportar back-cueing agresivo.",
+      "queryES": "Audio-Technica AT-LP120XUSB giradiscos",
+      "queryUS": "Audio-Technica AT-LP120XUSB turntable"
+    },
+    {
+      "name": "Pioneer DJ PLX-500",
+      "badge": "Alternativa Robusta para Cabina y Ripeo",
+      "bestFor": "DJs que quieren un giradiscos de tracción directa para practicar en cabina y digitalizar maxis por USB",
+      "priceRange": "345 - 379 € / $369 - $399",
+      "keySpecs": [
+        "Tracción directa de par alto (1,6 kgf·cm) ideal para mezcla DJ tradicional y DVS",
+        "Puerto USB trasero para grabación directa con Rekordbox o Audacity",
+        "Selector Phono/Line integrado y cubierta antipolvo con soporte para portadas",
+        "Disponible en acabados negro y blanco"
+      ],
+      "pros": [
+        "Sirve perfectamente para pinchar vinilos con técnica DJ y para digitalizar joyas de tu estantería",
+        "Construcción sólida con buen aislamiento frente a vibraciones domésticas"
+      ],
+      "cons": [
+        "La cápsula esférica de serie prioriza la resistencia en mezcla frente al detalle audiófilo de una elíptica"
+      ],
+      "analysis": "Si además de digitalizar tus maxis quieres practicar beatmatching con vinilo real en casa, el Pioneer DJ PLX-500 ofrece un par de arranque más firme que el AT-LP120XUSB y mantiene la interfaz USB integrada en la parte trasera. Un truco habitual consiste en usar su cápsula original para pinchar y tener un portacápsulas secundario con aguja elíptica reservado solo para tus sesiones de grabación a WAV.",
+      "queryES": "Pioneer DJ PLX-500 giradiscos",
+      "queryUS": "Pioneer DJ PLX-500 turntable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-fisica-disco-y-aguja",
+      "heading": "1. Preparación física antes de pulsar REC: limpieza y calibración",
+      "level": 2,
+      "paragraphs": [
+        "La calidad de una digitalización se decide en el plano mecánico, no en el ordenador. Si grabas un vinilo sucio o con una aguja gastada, quedarás atrapado con chasquidos permanentes y distorsión en los agudos (sibilancias) imposible de reparar por software. Antes de cada grabación, pasa un cepillo antiestático de fibra de carbono por las caras del disco y limpia la punta de la aguja con un cepillo fino de atrás hacia delante.",
+        "Comprueba también la calibración básica del brazo: verifica que la fuerza de apoyo (tracking force) coincide con la recomendada por el fabricante de tu cápsula (normalmente entre 1,8 y 2,5 gramos en cápsulas de escucha elípticas, o 3 a 4 gramos en cápsulas DJ esféricas) y ajusta el antiskating al mismo valor para equilibrar ambos canales estéreo."
+      ],
+      "bullets": [
+        "Para ripear con máxima fidelidad sin hacer scratch, utiliza siempre que puedas una aguja de corte elíptico: sigue mejor las curvas agudas del surco.",
+        "Coloca el giradiscos sobre una superficie firme y nivelada, lejos de altavoces encendidos para evitar realimentación de subgraves."
+      ]
+    },
+    {
+      "id": "rutas-de-conexion-usb-vs-interfaz",
+      "heading": "2. Dos rutas para conectar el giradiscos al ordenador",
+      "level": 2,
+      "paragraphs": [
+        "La vía directa consiste en usar un giradiscos con salida USB integrada (como el Audio-Technica AT-LP120XUSB o el Pioneer PLX-500). Es la opción más limpia y rápida: el propio plato aplica la ecualización RIAA interna y envía audio digital directo al puerto USB del PC o Mac sin cables RCA intermedios.",
+        "La vía profesional externa consiste en conectar un giradiscos tradicional (como un Technics SL-1200 o PLX-1000) a un previo phono de calidad o a una mesa de mezclas analógica limpia, y llevar su salida de línea hacia una tarjeta de sonido USB externa (como una Focusrite Scarlett 2i2). Esta segunda ruta permite grabar a 24 bits reales y ofrece mayor margen dinámico (headroom)."
+      ],
+      "callout": {
+        "label": "No dobles la ecualización RIAA",
+        "text": "Si conectas un giradiscos con el selector en LINE a la entrada PHONO de una mesa de mezclas, el sonido saldrá extremadamente saturado y cargado de graves. Line va a Line; Phono va siempre a Phono."
+      }
+    },
+    {
+      "id": "ajustes-de-grabacion-bit-depth-y-ganancia",
+      "heading": "3. Frecuencia de muestreo, profundidad de bits y regla de los -6 dB",
+      "level": 2,
+      "paragraphs": [
+        "Para usos DJ en CDJ, Rekordbox, Serato o Traktor, los formatos más universales y fiables son WAV (sin compresión) o FLAC/AIFF (sin pérdida y con soporte completo de carátulas y etiquetas ID3). Configurar el proyecto a 44,1 kHz y 24 bits (o 16 bits si grabas directo desde el USB de un plato básico) garantiza compatibilidad absoluta con cualquier reproductor de club.",
+        "El ajuste más crítico es la ganancia de entrada. Pon el pasaje más ruidoso y con más bombo del disco y regula el nivel de grabación en Audacity o en tu interfaz hasta que los picos máximos oscilen entre -6 dB y -3 dB. Si la onda toca el 0 dBFS (color rojo), habrás provocado recorte digital (clipping) irreversible."
+      ]
+    },
+    {
+      "id": "tabla-parametros-recomendados-ripeo",
+      "heading": "4. Parámetros técnicos recomendados según el uso final",
+      "level": 2,
+      "paragraphs": [
+        "Grabar a resoluciones descomunales como 192 kHz no aporta beneficios audibles en un sistema PA de discoteca y sí genera archivos gigantescos que tardan más en cargarse en un pendrive. La siguiente tabla resume la configuración óptima."
+      ],
+      "table": {
+        "caption": "Configuración recomendada para digitalizar vinilos en entorno DJ",
+        "headers": [
+          "Parámetro",
+          "Ajuste Estándar DJ",
+          "Ajuste Archivo Audiófilo",
+          "Por qué elegirlo"
+        ],
+        "rows": [
+          [
+            "Frecuencia de muestreo",
+            "44,1 kHz",
+            "48 kHz o 96 kHz",
+            "44,1 kHz es nativo en CDJ antiguos y actuales sin resampled"
+          ],
+          [
+            "Profundidad de bits",
+            "24 bits (exportar a 16/24)",
+            "24 bits",
+            "Ofrece 144 dB de rango dinámico teórico para no saturar"
+          ],
+          [
+            "Nivel pico de grabación",
+            "-6 dB a -3 dB",
+            "-8 dB a -4 dB",
+            "Deja margen de seguridad frente a transitorios inesperados"
+          ],
+          [
+            "Formato final de archivo",
+            "AIFF o WAV (44.1/16-24)",
+            "FLAC o WAV 24-bit",
+            "AIFF conserva metadatos y carátulas igual que MP3 sin compresión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "edicion-minima-en-audacity",
+      "heading": "5. Edición mínima en Audacity: recortar, normalizar y exportar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez grabada la cara completa del vinilo, evita la tentación de aplicar filtros automáticos de 'Reducción de ruido' sobre todo el archivo: esos algoritmos suelen devorar el brillo de los platillos (hi-hats) y dejan un artefacto metálico subacuático en las colas de reverberación.",
+        "Limítate a recortar los silencios iniciales y finales de cada pista, reparar manualmente algún clic aislado muy molesto dibujando la onda o con la herramienta 'Reparar' de Audacity, y aplicar 'Normalizar' a -1,0 dB (desactivando la casilla de canales independientes para no alterar el balance estéreo). Exporta cada tema por separado en WAV o AIFF y añádele sus etiquetas de artista, título y año."
+      ],
+      "bullets": [
+        "Usa AIFF en lugar de WAV si pinchas en Rekordbox/CDJ y quieres que se guarden el título, artista y carátula dentro del propio archivo.",
+        "Guarda los archivos originales en un disco duro externo como copia maestra antes de convertir copias ligeras para tu teléfono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor grabar en WAV o en AIFF para pinchar luego en CDJ o controladora?",
+      "answer": "Ambos tienen exactamente la misma calidad de audio PCM sin compresión. La ventaja práctica del formato AIFF es que soporta de forma estándar etiquetas de texto (Artista, Título, Álbum, Género) y carátulas incrustadas que Rekordbox, Serato y Traktor leen automáticamente, mientras que los metadatos en WAV suelen dar problemas de compatibilidad."
+    },
+    {
+      "question": "¿Puedo usar Audacity gratis tanto en Windows como en macOS?",
+      "answer": "Sí, Audacity es software libre y gratuito para Windows, macOS y Linux. Reconoce de inmediato giradiscos USB y tarjetas de sonido externas, permite monitorizar los picos de -6 dB en tiempo real y exporta directamente en WAV, AIFF y FLAC."
+    },
+    {
+      "question": "¿Por qué mis grabaciones de vinilo suenan más bajas de volumen que un MP3 comprado en Beatport?",
+      "answer": "Los temas digitales modernos pasan por limitadores de masterización muy agresivos hasta rozar los 0 dBFS. Un vinilo tiene un rango dinámico más natural y menos compresión extrema. Tras normalizar tu grabación a -1 dB, es normal que en cabina tengas que subir un par de milímetros la perilla de Trim (ganancia) del canal para igualar la sonoridad."
+    }
+  ],
+  "wordCount": 1412
+}

@@ -1,0 +1,176 @@
+{
+  "id": 74,
+  "slug": "por-que-no-conectar-linea-dj-en-phono-ni-phantom-48v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Por Qué Nunca Conectar tu Controladora en Entrada Phono o con Phantom +48V",
+  "metaDescription": "Diferencia de voltaje y curva RIAA en entradas Phono y el riesgo real de quemar la salida de tu controladora si activas +48V en un canal de micro.",
+  "primaryKeyword": "linea dj entrada phono phantom 48v",
+  "secondaryKeywords": [
+    "linea dj entrada phono phantom 48v guia",
+    "linea dj entrada phono phantom 48v paso a paso",
+    "linea dj entrada phono phantom 48v dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver linea dj entrada phono phantom 48v en cabina DJ.",
+  "amazonBrandsModels": [
+    "Palmer PAN 04 DI Box"
+  ],
+  "gearSpecBadge": {
+    "category": "Seguridad Eléctrica en Cabina",
+    "connectivity": "Entradas Line, Phono (RIAA) y XLR con Phantom +48V",
+    "softwareOrFormat": "Protección de salidas RCA, TRS y XLR",
+    "idealVenue": "Clubes, salas de conciertos, estudios y eventos con mesa de directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Conectar una controladora DJ (nivel de línea, ~0,3 a 1,2 V) en una entrada Phono diseñada para giradiscos (~0,005 V) satura el preamplificador en +40 dB y aplica la curva de ecualización RIAA, destruyendo el sonido con distorsión extrema y exceso de graves. Por otro lado, activar alimentación Phantom +48V en un canal donde entra una controladora con cables desbalanceados o adaptadores envía 48 voltios de corriente continua hacia las salidas de tu mesa, pudiendo quemar sus conversores DAC y etapas de salida.",
+  "products": [
+    {
+      "name": "Palmer PAN 04 Caja de Inyección Directa Pasiva Estéreo (DI Box)",
+      "badge": "Escudo Eléctrico de Cabina",
+      "bestFor": "Conectar controladoras DJ a mesas de sonido de directo con total aislamiento frente a +48V y zumbidos",
+      "priceRange": "75 - 95 € / $85 - $105",
+      "keySpecs": [
+        "Caja DI pasiva de dos canales con transformadores de aislamiento galvánico",
+        "Entradas Jack 6,35 mm con atenuador de -30 dB y salidas XLR balanceadas",
+        "Interruptor Ground Lift para eliminar bucles de masa al instante",
+        "Carcasa metálica ultrarresistente sin necesidad de pilas ni corriente"
+      ],
+      "pros": [
+        "El transformador interno bloquea físicamente el voltaje Phantom +48V impidiendo que llegue a tu controladora",
+        "Convierte señal no balanceada corta en señal balanceada profesional para tiradas largas"
+      ],
+      "cons": [
+        "Requiere un par de cables cortos RCA-a-Jack para entrar desde controladoras básicas"
+      ],
+      "analysis": "La Palmer PAN 04 es un seguro de vida barato para cualquier DJ que pincha en bares, bodas o escenarios compartidos con técnicos de sonido. Al interponer esta caja pasiva entre la salida de tu controladora y la mesa de directo de la sala, sus transformadores internos aíslan eléctricamente ambos equipos: si el técnico olvida desactivar el Phantom +48V en el escenario o hay una derivación de tierra, el voltaje queda bloqueado en la DI Box y los circuitos de tu controladora permanecen intactos.",
+      "queryES": "Palmer PAN 04 DI Box estereo",
+      "queryUS": "Palmer PAN 04 stereo DI box"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-satura-entrada-phono",
+      "heading": "1. Qué ocurre al conectar una salida de línea DJ en una entrada Phono",
+      "level": 2,
+      "paragraphs": [
+        "En la parte trasera de casi cualquier mesa de mezclas DJ (como una Pioneer DJM o una Allen & Heath Xone) conviven tomas RCA etiquetadas como Line y tomas RCA etiquetadas como Phono. Aunque el conector físico sea idéntico, el circuito interno es radicalmente distinto. La cápsula magnética de un giradiscos genera una señal diminuta de entre 2 y 5 milivoltios (0,005 V), mientras que la salida de línea de una controladora, CDJ o teléfono móvil entrega entre 316 milivoltios y más de 2 voltios.",
+        "La entrada Phono multiplica el voltaje entrante por cien (alrededor de +40 dB de ganancia fija) para poder escucharlo. Si enchufas ahí una controladora, el preamplificador de entrada se colapsa al instante: el sonido sale completamente roto, cuadrado y con una distorsión insoportable incluso con el fader casi cerrado. Además, aunque no suele quemar el equipo de inmediato, someter el previo Phono a voltajes 400 veces superiores al previsto puede dañar los condensadores de entrada si se mantiene durante horas."
+      ],
+      "bullets": [
+        "Comprueba siempre el conmutador superior del canal en la mesa de club: debe estar en posición LINE o USB, nunca en PHONO.",
+        "Si escuchas un sonido extremadamente fuerte, opaco y distorsionado nada más subir el fader, revisa de inmediato ese selector."
+      ]
+    },
+    {
+      "id": "curva-riaa-en-entradas-phono",
+      "heading": "2. El efecto invisible de la curva RIAA: graves inflados y agudos muertos",
+      "level": 2,
+      "paragraphs": [
+        "El problema de la entrada Phono no es solo el exceso de volumen. Los discos de vinilo se graban físicamente reduciendo las frecuencias graves (para que el surco no sea demasiado ancho y la aguja no salte) y realzando las frecuencias agudas (para superar el ruido de fricción del vinilo).",
+        "Para devolver la música a su equilibrio original, toda entrada Phono aplica una ecualización inversa fija llamada curva RIAA: suma +20 dB a los graves de 20 Hz y recorta -20 dB a los agudos de 20 kHz. Si metes una canción digital de tu controladora por ahí, esa canción ya tiene sus graves normales; al pasar por la curva RIAA saldrá con un retumbe monstruoso en los subgraves y sin brillo ni platillos en absoluto."
+      ]
+    },
+    {
+      "id": "peligro-real-phantom-48v",
+      "heading": "3. El peligro real de la alimentación Phantom +48V en mesas de directo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pinchas en un festival, un restaurante o una sala con técnico de sonido, es habitual conectar las salidas XLR de tu controladora o mesa DJ a dos canales de la consola principal de FOH (Front of House). Muchas consolas de directo disponen de un botón llamado +48V o Phantom Power pensado para alimentar micrófonos de condensador o cajas DI activas.",
+        "Si ese botón está activado por descuido en los canales donde entra tu equipo DJ, la consola envía 48 voltios de corriente continua por los pines 2 y 3 del cable XLR hacia tu controladora. En equipos profesionales con salidas XLR balanceadas acopladas por transformador o condensadores bien dimensionados, la mesa suele tolerarlo si ambos lados están balanceados; sin embargo, si usas cables adaptadores desbalanceados (RCA a XLR o Jack TS a XLR), esos 48 voltios encuentran un cortocircuito directo hacia la etapa de salida analógica y pueden freír los amplificadores operacionales y el chip DAC de tu controladora en cuestión de segundos."
+      ],
+      "callout": {
+        "label": "Protocolo obligatorio antes de conectar en sala",
+        "text": "Antes de enchufar tus cables XLR a una mesa de directo o cajetín de escenario, pregunta siempre al técnico si el Phantom +48V está apagado en tus canales, o interpone una DI Box pasiva con transformador como barrera física."
+      }
+    },
+    {
+      "id": "tabla-niveles-electricos-cabina",
+      "heading": "4. Tabla de niveles eléctricos en cabina: Micrófono, Phono, Línea y +48V",
+      "level": 2,
+      "paragraphs": [
+        "Visualizar los voltajes y las impedancias de cada tipo de señal explica de un vistazo por qué mezclar entradas incompatibles arruina la mezcla o daña la electrónica."
+      ],
+      "table": {
+        "caption": "Voltajes nominales y compatibilidad eléctrica en equipos DJ",
+        "headers": [
+          "Tipo de señal / Entrada",
+          "Voltaje aproximado",
+          "Ganancia / Curva aplicada",
+          "¿Compatible con salida DJ?"
+        ],
+        "rows": [
+          [
+            "Phono (Giradiscos)",
+            "0,002 - 0,005 V",
+            "+40 dB fijos + Ecualización RIAA",
+            "No (satura y deforma el sonido)"
+          ],
+          [
+            "Micrófono dinámico",
+            "0,001 - 0,01 V",
+            "+30 a +60 dB de previo de micro",
+            "No sin atenuador pad (satura fácilmente)"
+          ],
+          [
+            "Línea doméstica (RCA)",
+            "0,316 V (-10 dBV)",
+            "0 dB (plana)",
+            "Sí (estándar en controladoras básicas)"
+          ],
+          [
+            "Línea profesional (XLR/TRS)",
+            "1,23 V (+4 dBu)",
+            "0 dB (plana, balanceada)",
+            "Sí (estándar en cabinas profesionales)"
+          ],
+          [
+            "Phantom Power (+48V)",
+            "48 V DC continuos",
+            "Alimentación para micros de condensador",
+            "Peligroso si usas adaptadores RCA/TS a XLR"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-conectar-de-forma-segura",
+      "heading": "5. Cómo conectar tu controladora a una mesa de club o consola FOH sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "Si llegas a una cabina de club y tienes que conectar tu controladora a una mesa Pioneer DJM existente, utiliza siempre una entrada de canal libre marcada como Line (por ejemplo, Line 3 o Line 4) con cables RCA a RCA cortos, bajando previamente el Trim de ese canal al mínimo antes de subir el volumen.",
+        "Si en cambio te conectas a una consola de sonido en vivo mediante XLR o Jack TRS, lleva siempre en tu mochila una caja DI pasiva estéreo. Además de bloquear cualquier retorno accidental de +48V, te permite pulsar el interruptor Ground Lift si la red eléctrica del local introduce zumbidos por el cargador de tu portátil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper mi controladora si la conecto por error 5 segundos en una entrada Phono?",
+      "answer": "En la inmensa mayoría de los casos no se quema nada por unos segundos: simplemente escucharás una distorsión brutal y graves saturados. Desenchufa o cambia el selector a Line inmediatamente para evitar daños térmicos prolongados en el previo."
+    },
+    {
+      "question": "¿Por qué algunas mesas DJ tienen un botón o selector Line/Phono en el mismo par de RCA?",
+      "answer": "Para ahorrar espacio en el panel trasero y dar flexibilidad al DJ: ese interruptor interno decide si la señal pasa por el preamplificador RIAA de giradiscos o va directa a la etapa de línea."
+    },
+    {
+      "question": "¿Un cable de Jack TRS a XLR protege contra el Phantom +48V?",
+      "answer": "No protege si la consola tiene el +48V encendido, aunque en una salida TRS auténticamente balanceada suele haber condensadores de bloqueo. El riesgo máximo ocurre con cables RCA a XLR o Jack TS a XLR; la única protección física 100 % segura es una DI Box pasiva con transformador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

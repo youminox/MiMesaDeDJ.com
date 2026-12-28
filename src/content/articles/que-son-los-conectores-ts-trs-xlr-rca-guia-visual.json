@@ -1,0 +1,204 @@
+{
+  "id": 221,
+  "slug": "que-son-los-conectores-ts-trs-xlr-rca-guia-visual",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Guía de Conectores de Audio DJ: TS, TRS, XLR, RCA y Speakon Explicados",
+  "metaDescription": "Cómo reconocer a simple vista un Jack mono TS de un TRS balanceado/estéreo y qué adaptadores llevar siempre en tu maleta de cables.",
+  "primaryKeyword": "conectores audio ts trs xlr rca dj",
+  "secondaryKeywords": [
+    "conectores audio ts trs xlr rca dj guia",
+    "conectores audio ts trs xlr rca dj paso a paso",
+    "conectores audio ts trs xlr rca dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver conectores audio ts trs xlr rca dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Cordial cables XLR",
+    "Hosa adaptadores audio"
+  ],
+  "gearSpecBadge": {
+    "category": "Conectores y Adaptadores de Cabina DJ",
+    "connectivity": "Jack TS, Jack TRS, XLR 3 pines, RCA, Speakon",
+    "softwareOrFormat": "Señal de línea (+4 dBu / -10 dBV) y carga amplificada",
+    "idealVenue": "Cabinas domésticas, clubes, bodas y equipos móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1414,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para identificar los conectores de una cabina DJ de un vistazo, fíjate en los anillos aislantes del Jack: un anillo negro indica TS (mono no balanceado) y dos anillos indican TRS (balanceado mono o estéreo). El XLR de tres pines se usa para tiradas largas balanceadas (+4 dBu), el RCA rojo y blanco transporta señal doméstica no balanceada (-10 dBV) y el Speakon bloquea corriente de potencia hacia altavoces pasivos.",
+  "products": [
+    {
+      "name": "Cordial CFM / CCM Cable XLR Balanceado con Conectores Neutrik/Rean",
+      "badge": "Cable Principal de Cabina",
+      "bestFor": "Conectar salidas Master XLR de mesas o controladoras hacia altavoces PA sin zumbidos",
+      "priceRange": "15 - 28 € / $18 - $32",
+      "keySpecs": [
+        "Conectores metálicos Rean o Neutrik con pestillo de bloqueo mecánico",
+        "Conductor de cobre libre de oxígeno OFC con doble apantallamiento",
+        "Soldadura interna limpia con alivio de tensión en la funda",
+        "Disponible en longitudes de 1,5 m, 3 m, 5 m y 10 m"
+      ],
+      "pros": [
+        "Resiste pisadas y tirones en eventos móviles sin cortar la señal",
+        "Evita interferencias de focos LED y fuentes de alimentación"
+      ],
+      "cons": [
+        "Más voluminoso para enrollar que un cable RCA doméstico"
+      ],
+      "analysis": "Llevar un par de cables XLR Cordial con conectores Neutrik o Rean en la mochila resuelve el 90 % de los montajes profesionales. El pestillo de bloqueo impide desconexiones accidentales si alguien tropieza detrás del soporte del altavoz, y su malla interna mantiene el silencio absoluto incluso pasando junto a regletas eléctricas.",
+      "queryES": "Cordial cable XLR balanceado Neutrik",
+      "queryUS": "Cordial XLR balanced cable Neutrik"
+    },
+    {
+      "name": "Hosa Kit de Adaptadores de Audio (TRS a XLR y RCA a Jack)",
+      "badge": "Seguro de Vida en la Maleta",
+      "bestFor": "Resolver incompatibilidades de última hora entre controladoras, mesas y altavoces ajenos",
+      "priceRange": "14 - 24 € / $15 - $26",
+      "keySpecs": [
+        "Carcasa metálica robusta en adaptadores Jack 6,35 mm y XLR",
+        "Contactos niquelados o chapados en oro de baja resistencia",
+        "Incluye formatos clave como Jack TRS a XLR macho y RCA hembra a Jack TS"
+      ],
+      "pros": [
+        "Ocupa el espacio de un bolsillo y salva bolos cuando falta el cable exacto",
+        "Mejor ajuste mecánico que los adaptadores genéricos de plástico"
+      ],
+      "cons": [
+        "Un adaptador pasivo no convierte una señal no balanceada en balanceada real"
+      ],
+      "analysis": "Cuando llegas a un bar o sala pequeña y te encuentras con que el equipo residente solo tiene entradas XLR libres mientras tu salida Booth es Jack TRS, un adaptador metálico Hosa evita improvisaciones peligrosas. Conviene llevarlos cortos o en formato cable adaptador para no hacer palanca sobre los puertos de la mesa.",
+      "queryES": "Hosa adaptador audio TRS XLR RCA",
+      "queryUS": "Hosa audio adapter TRS XLR RCA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "jack-ts-vs-trs-como-reconocerlos",
+      "heading": "1. Cómo distinguir a simple vista un Jack TS de un Jack TRS",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos comparten exactamente el mismo diámetro exterior (6,35 mm en cabina profesional o 3,5 mm en minijack portátil), la diferencia visual es inmediata si miras la punta metálica. El conector TS (Tip-Sleeve) tiene un único anillo aislante negro que separa la punta del cuerpo largo; solo dispone de dos contactos eléctricos y transporta señal mono no balanceada, exactamente igual que un cable de guitarra eléctrica.",
+        "El conector TRS (Tip-Ring-Sleeve) muestra dos anillos aislantes negros que dividen el vástago en tres zonas metálicas independientes: punta, anillo y cuerpo. Esos tres conductores le permiten cumplir dos funciones distintas según dónde lo enchufes: en una salida Booth o Master balanceada lleva un único canal mono con cancelación de ruido, mientras que en la toma de auriculares envía señal estéreo (izquierdo en punta, derecho en anillo y tierra en el cuerpo)."
+      ],
+      "bullets": [
+        "TS (1 banda negra): 2 polos. Uso típico en pedales, instrumentos mono o salidas de controladoras básicas.",
+        "TRS (2 bandas negras): 3 polos. Uso típico en salidas Booth balanceadas de mesas DJ y en clavijas de auriculares."
+      ]
+    },
+    {
+      "id": "xlr-canon-y-rca-cinch-en-cabina",
+      "heading": "2. XLR (Canon) y RCA (Cinch): los dos extremos de la mesa de mezclas",
+      "level": 2,
+      "paragraphs": [
+        "El conector XLR de tres pines —popularmente llamado Canon— es el rey indiscutible de las salidas Master en cualquier mesa de mezclas seria y en las entradas de altavoces PA autoamplificados. Su cuerpo cilíndrico metálico encaja en una sola posición y cuenta con un seguro de pestillo que solo se libera pulsando la pestaña lateral. Por sus tres pines viajan la señal positiva, la negativa invertida y la tierra, permitiendo tiradas de decenas de metros sin pérdida.",
+        "En el extremo opuesto está el RCA (también llamado Cinch), fácilmente reconocible por su clavija central rodeada de una corona exterior y su código de colores rojo (canal derecho) y blanco o negro (canal izquierdo). Es el estándar en giradiscos de vinilo, reproductores CDJ antiguos y salidas Master de controladoras de iniciación. Al llevar solo dos conductores y operar a bajo voltaje, conviene mantenerlo siempre por debajo de los 3 metros."
+      ],
+      "callout": {
+        "label": "Cuidado con los cables de micro vs. cables DMX",
+        "text": "Físicamente un cable XLR de audio y un cable DMX de iluminación básica de 3 pines parecen idénticos. Sin embargo, el cable DMX tiene una impedancia de 110 ohmios y el de audio ronda los 50-75 ohmios. Para música usa siempre cables de audio específicos; usar cable DMX largo puede alterar la respuesta en agudos, y usar cable de audio en líneas DMX largas provoca parpadeos en los focos."
+      }
+    },
+    {
+      "id": "speakon-neutrik-no-confundir-con-linea",
+      "heading": "3. Conector Speakon: el único diseñado para altavoces pasivos",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez pinchas en una sala con etapas de potencia externas y altavoces pasivos, te encontrarás con conectores Speakon (habitualmente de color azul y negro con cierre por giro de un cuarto de vuelta). A diferencia del XLR o del RCA, que transportan milivoltios de señal de audio sin amplificar, por un cable Speakon circula corriente eléctrica de alta potencia capaz de mover woofers de 15 o 18 pulgadas.",
+        "Su diseño encapsulado evita cualquier contacto accidental de los dedos con los polos eléctricos bajo tensión y soporta decenas de amperios sin calentarse. Nunca intentes fabricar adaptadores raros de RCA o minijack a Speakon: una salida de línea no puede mover un altavoz pasivo y una etapa de potencia quemaría al instante cualquier previo de mesa."
+      ]
+    },
+    {
+      "id": "tabla-visual-conectores-dj",
+      "heading": "4. Tabla de referencia rápida para identificar conectores",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar cableado nuevo o preparar tu bolsa de directos, repasa esta ficha técnica con el aspecto visual, el número de polos y la aplicación correcta de cada estándar en cabina."
+      ],
+      "table": {
+        "caption": "Guía de identificación y uso de conectores de audio DJ",
+        "headers": [
+          "Conector",
+          "Pista visual rápida",
+          "Conductores",
+          "Tipo de señal",
+          "Dónde se usa en cabina"
+        ],
+        "rows": [
+          [
+            "Jack TS 6,35 mm",
+            "1 anillo negro en la punta",
+            "2 polos",
+            "Mono no balanceada (-10 dBV)",
+            "Instrumentos, samplers o salidas cortas"
+          ],
+          [
+            "Jack TRS 6,35 mm",
+            "2 anillos negros en la punta",
+            "3 polos",
+            "Mono balanceada (+4 dBu) o Estéreo",
+            "Salida Booth profesional y auriculares"
+          ],
+          [
+            "XLR (3 pines)",
+            "Cilindro metálico con 3 pines y seguro",
+            "3 pines",
+            "Mono balanceada (+4 dBu)",
+            "Salida Master a PA y entrada de micrófono"
+          ],
+          [
+            "RCA (Cinch)",
+            "Clavija central + corona (Rojo/Blanco)",
+            "2 polos por canal",
+            "Estéreo no balanceada (-10 dBV)",
+            "Platos phono, CDJ en corto y controladoras"
+          ],
+          [
+            "Speakon (NL2/NL4)",
+            "Cabezal ancho azul/negro con giro",
+            "2 o 4 polos",
+            "Potencia amplificada (Altavoz)",
+            "De etapa de potencia a bafle pasivo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kit-supervivencia-adaptadores-dj",
+      "heading": "5. Qué adaptadores llevar siempre en tu maleta de cables",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la cabina mejor planificada, los locales cambian de configuración sin avisar. Un kit de emergencia bien pensado pesa menos de medio kilo y evita que un bolo se retrase media hora buscando un cable en el almacén del bar. La regla de oro es preferir cables adaptadores cortos de 15 a 30 cm frente a bloques rígidos largos, porque los bloques rígidos hacen palanca sobre los conectores soldados a la placa de la controladora si alguien tira del cable.",
+        "Incluye siempre un par de adaptadores Jack TRS macho a XLR macho (para sacar la señal Booth o Master TRS de una controladora intermedia hacia cajas PA con entrada XLR), un par de adaptadores RCA hembra a Jack TS macho (para entrar en mesas de directo ajenas desde una controladora básica) y al menos dos roscas adaptadoras de minijack 3,5 mm a Jack 6,35 mm para tus auriculares."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar un cable Jack TRS en una entrada de guitarra o salida TS?",
+      "answer": "Sí, mecánicamente encaja sin problema. Sin embargo, al conectar un extremo en una toma TS de dos polos, el tercer contacto (anillo) queda puenteado a tierra y la línea pasa a funcionar como no balanceada."
+    },
+    {
+      "question": "¿Por qué algunos conectores de altavoz aceptan tanto XLR como Jack en el mismo agujero?",
+      "answer": "Se llaman conectores Combo Neutrik. Integran los tres orificios del XLR en el exterior y un orificio central para Jack de 6,35 mm (TS o TRS), permitiéndote conectar cualquiera de los dos cables sin llevar adaptadores."
+    },
+    {
+      "question": "¿Es mejor usar un adaptador de rosca o de presión para los auriculares?",
+      "answer": "Siempre es preferible el adaptador de rosca original de tus auriculares (como en Sennheiser HD 25 o Pioneer HDJ). Los adaptadores genéricos de presión suelen perder contacto en un canal tras pocos meses de tirones en cabina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

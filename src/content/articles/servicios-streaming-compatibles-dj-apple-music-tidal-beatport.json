@@ -1,0 +1,224 @@
+{
+  "id": 104,
+  "slug": "servicios-streaming-compatibles-dj-apple-music-tidal-beatport",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Servicios de Streaming Compatibles con Software DJ (Apple Music, Tidal, Beatport)",
+  "metaDescription": "Por qué Spotify dejó de integrarse en programas DJ y qué plataformas legales funcionan hoy con Rekordbox, Serato, djay Pro y Engine DJ.",
+  "primaryKeyword": "servicios streaming compatibles software dj",
+  "secondaryKeywords": [
+    "servicios streaming compatibles software dj guia",
+    "servicios streaming compatibles software dj paso a paso",
+    "servicios streaming compatibles software dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver servicios streaming compatibles software dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Denon DJ SC LIVE 4"
+  ],
+  "gearSpecBadge": {
+    "category": "Guía Técnica de Software y Streaming DJ",
+    "connectivity": "Wi-Fi de cabina / Ethernet / Hotspot 4G-5G en portátil o sistema Standalone",
+    "softwareOrFormat": "Rekordbox, Serato DJ Pro/Lite, Algoriddim djay Pro, Engine DJ, VirtualDJ",
+    "idealVenue": "Práctica en casa, eventos con peticiones en vivo, bodas y cabinas con Wi-Fi estable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1307,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hoy puedes pinchar legalmente en streaming con Beatport Streaming, Beatsource, Tidal (con el complemento DJ Extension), SoundCloud Go+ y Apple Music dentro de Algoriddim djay Pro, Rekordbox y Serato según compatibilidad. Spotify bloqueó su integración con software DJ en 2020 por acuerdos de licencia, por lo que no funciona de forma nativa en ninguna cabina moderna.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Controladora ideal para streaming",
+      "bestFor": "Practicar y mezclar catálogos online en Rekordbox y Serato",
+      "priceRange": "289 € - 319 €",
+      "keySpecs": [
+        "Desbloqueo nativo de Rekordbox Performance y Serato DJ Lite",
+        "Compatible con Tidal, Beatport, Beatsource y SoundCloud Go+",
+        "Conexión USB-C para portátil, tablet iOS/Android",
+        "Interfaz de audio integrada con salida RCA y entrada de micro"
+      ],
+      "pros": [
+        "Permite cargar pistas desde listas de streaming en segundos",
+        "Smart Fader facilita probar transiciones con temas recién descubiertos",
+        "Funciona tanto con ordenador como con app móvil"
+      ],
+      "cons": [
+        "Requiere conexión a internet activa si no usas locker offline",
+        "La grabación interna de sesiones se desactiva al usar streaming"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX4 es la puerta de entrada más práctica si quieres aprovechar suscripciones de streaming como Tidal o Beatport desde el primer día. Al conectar la controladora por USB-C a tu portátil o tablet, Rekordbox desbloquea el modo Performance y te permite iniciar sesión en tu plataforma de música directamente desde el árbol lateral del navegador, analizando BPM, tonalidad y forma de onda en pocos segundos.",
+      "queryES": "Pioneer DJ DDJ-FLX4",
+      "queryUS": "Pioneer DJ DDJ-FLX4"
+    },
+    {
+      "name": "Denon DJ SC LIVE 4",
+      "badge": "Standalone con Wi-Fi nativo",
+      "bestFor": "Pinchar por streaming sin ordenador mediante Engine DJ",
+      "priceRange": "1.199 € - 1.299 €",
+      "keySpecs": [
+        "Chip Wi-Fi integrado y sistema autónomo Engine DJ de 4 canales",
+        "Compatibilidad directa con Amazon Music Unlimited, Apple Music, Tidal y Beatport",
+        "Altavoces de monitorización incorporados para práctica rápida",
+        "Salidas profesionales XLR Master, Booth Jack TRS y puertos USB/SD"
+      ],
+      "pros": [
+        "No necesitas llevar portátil para acceder a millones de pistas por Wi-Fi",
+        "Integra Amazon Music Unlimited y Apple Music directamente en pantalla",
+        "Analiza la pista en el reproductor al descargarla en memoria RAM"
+      ],
+      "cons": [
+        "Exige una red Wi-Fi limpia y sin portales cautivos en el local",
+        "Si pierdes la conexión antes de cargar el tema, no podrás buscar nuevos"
+      ],
+      "analysis": "Para quienes no quieren depender de un portátil en bodas o eventos sociales donde siempre surgen peticiones inesperadas, la Denon DJ SC LIVE 4 lleva el streaming al hardware autónomo. Su pantalla táctil de 7 pulgadas conecta por Wi-Fi con Amazon Music Unlimited, Apple Music, Tidal, Beatport, Beatsource y SoundCloud Go+, descargando la canción completa en memoria antes de reproducirla para evitar cortes si la señal fluctúa.",
+      "queryES": "Denon DJ SC LIVE 4",
+      "queryUS": "Denon DJ SC LIVE 4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-spotify-no-funciona",
+      "heading": "Por qué Spotify desapareció de los programas DJ y no va a volver pronto",
+      "level": 2,
+      "paragraphs": [
+        "Hasta julio de 2020, Spotify permitía integrarse en aplicaciones como Algoriddim djay, pero la compañía sueca cortó el acceso de terceros alegando restricciones de licencias de ejecución pública y modelos de reparto de derechos. Desde entonces, ningún software profesional (Rekordbox, Serato, Traktor, VirtualDJ o Engine DJ) tiene permiso legal para cargar pistas de Spotify.",
+        "Tampoco es legal ni fiable usar conversores de enlaces de Spotify a MP3: suelen entregar archivos recodificados a baja calidad, con picos recortados y metadatos rotos. La alternativa real es migrar tus listas de reproducción mediante herramientas como Soundiiz o TuneMyMusic hacia una plataforma con soporte DJ oficial."
+      ],
+      "bullets": [
+        "No existen plugins oficiales ni API abierta de Spotify para cabinas DJ.",
+        "Los servicios autorizados descargan el archivo temporalmente en caché encriptada para que el audio no se corte si cae el Wi-Fi tras cargar la pista.",
+        "Todas las plataformas bloquean la función de grabación interna (REC) del software cuando detectan temas en streaming."
+      ]
+    },
+    {
+      "id": "tabla-compatibilidad-plataformas",
+      "heading": "Tabla de compatibilidad real: plataformas vs. software DJ",
+      "level": 2,
+      "paragraphs": [
+        "No todos los servicios funcionan en todos los programas, y algunos exigen un suplemento económico específico para uso en cabina (como ocurre con Tidal). Revisa esta matriz actualizada antes de pagar una suscripción anual."
+      ],
+      "table": {
+        "caption": "Compatibilidad de servicios de streaming en los principales software DJ",
+        "headers": [
+          "Plataforma",
+          "Rekordbox",
+          "Serato DJ",
+          "djay Pro",
+          "Engine DJ",
+          "Modo Offline (Locker)"
+        ],
+        "rows": [
+          [
+            "Apple Music",
+            "Sí (v7+ en Mac/PC/iOS)",
+            "Sí (Serato DJ Pro/Lite)",
+            "Sí (Nativo)",
+            "Sí (Hardware compatible)",
+            "No disponible para DJ"
+          ],
+          [
+            "Tidal (con DJ Extension)",
+            "Sí",
+            "Sí (con Stems)",
+            "Sí (con Stems)",
+            "Sí",
+            "No disponible"
+          ],
+          [
+            "Beatport Streaming",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Sí (Plan Professional: 100 a 1000 temas)"
+          ],
+          [
+            "Beatsource",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Sí (Plan Pro+: hasta 1000 temas)"
+          ],
+          [
+            "SoundCloud Go+",
+            "Sí",
+            "Sí",
+            "Sí",
+            "Sí",
+            "No disponible"
+          ],
+          [
+            "Amazon Music Unlimited",
+            "No",
+            "No",
+            "No",
+            "Sí (Solo Denon/Numark)",
+            "No disponible"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tidal-dj-extension-y-stems",
+      "heading": "El cambio en Tidal: el suplemento DJ Extension y el acceso a Stems",
+      "level": 2,
+      "paragraphs": [
+        "Tidal fue durante años la opción favorita de los DJs de eventos por combinar música comercial, hip-hop, electrónica y calidad FLAC sin pérdidas. Sin embargo, para cubrir las licencias de manipulación en tiempo real, Tidal exige ahora contratar el complemento 'DJ Extension' sobre el plan individual estándar.",
+        "Sin ese suplemento activo, tu software DJ mostrará un error de autorización al intentar cargar pistas. La ventaja de pagar el complemento es que desbloquea la separación de Stems (voces, batería, bajo y melodía) en programas como Serato DJ Pro, VirtualDJ y djay Pro, algo que Apple Music mantiene restringido por acuerdos con las discográficas."
+      ],
+      "callout": {
+        "label": "Regla de oro para eventos en directo",
+        "text": "Nunca dependas al 100 % del streaming en un evento pagado sin un respaldo local en pendrive o disco duro. Si el local tiene inhibidores, saturación de antenas 4G por exceso de público o un Wi-Fi con portal de inicio de sesión, te quedarás sin biblioteca en cuestión de minutos."
+      }
+    },
+    {
+      "id": "beatport-beatsource-y-modo-offline",
+      "heading": "Beatport, Beatsource y la ventaja del Offline Locker",
+      "level": 2,
+      "paragraphs": [
+        "Si pinchas música electrónica (house, techno, drum & bass), Beatport Streaming ofrece versiones extendidas (Extended Mix) listas para mezclar con intros de percusión de 32 o 64 compases, en lugar de las versiones cortas de radio que abundan en plataformas generalistas. Beatsource cumple el mismo papel para open-format, urbano, pop y remixes de club con intros limpias.",
+        "Ambos servicios destacan por ofrecer un 'Offline Locker' en sus planes superiores. Esta función permite almacenar localmente de 100 a 1.000 canciones encriptadas dentro del ordenador o equipo Engine DJ, permitiéndote pinchar sin conexión a internet y eliminando el miedo a cortes de red en sótanos o festivales."
+      ]
+    },
+    {
+      "id": "apple-music-y-amazon-music",
+      "heading": "Apple Music y Amazon Music: comodidad frente a restricciones de cabina",
+      "level": 2,
+      "paragraphs": [
+        "La llegada de Apple Music a Algoriddim djay Pro, Rekordbox, Serato y Engine DJ ha simplificado el trabajo a miles de usuarios que ya pagaban su suscripción familiar o individual. Permite acceder a más de 100 millones de canciones sin coste adicional sobre la cuota habitual, con análisis rápido de BPM y tono.",
+        "Sin embargo, presenta dos limitaciones importantes para un DJ avanzado: no permite guardar pistas en caché offline dentro del software DJ y bloquea la separación de Stems en tiempo real por políticas de derechos. Es una herramienta fantástica para ensayar en casa, descubrir música o salvar una petición puntual en una boda usando los datos del móvil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo grabar mi sesión en Rekordbox o Serato si uso canciones en streaming?",
+      "answer": "No mediante el botón de grabación interno del software. Por exigencias legales de las discográficas, todos los programas DJ deshabilitan la grabación interna en cuanto cargas una pista de Tidal, Apple Music, Beatport o SoundCloud. Si quieres grabar tu sesión, debes sacar el audio físico desde la salida Master o Booth hacia una grabadora externa como una Tascam DR-05X."
+    },
+    {
+      "question": "¿Qué calidad de audio entregan los servicios de streaming para DJ?",
+      "answer": "Depende del plan contratado: Tidal con DJ Extension y Beatport Professional ofrecen audio en formato FLAC o AAC de alta tasa (hasta 256 kbps AAC o calidad CD lossless), mientras que SoundCloud Go+ y los planes básicos suelen entregar AAC a 256 kbps, suficiente para club si el archivo de origen está bien masterizado."
+    },
+    {
+      "question": "¿Se guardan mis Hot Cues y Beatgrids en pistas de streaming?",
+      "answer": "Sí. Aunque la canción no sea un archivo MP3 o WAV de tu disco duro, Rekordbox, Serato, djay Pro y Engine DJ guardan localmente los metadatos asociados al identificador de la pista (Hot Cues, loops, tono y correcciones de beatgrid) para que estén listos la próxima vez que la cargues."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

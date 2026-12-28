@@ -1,0 +1,193 @@
+{
+  "id": 189,
+  "slug": "como-conectar-pedales-efectos-send-return-mezcladora-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Conectar Pedales de Reverb y Delay por Send/Return a tu Mesa DJ",
+  "metaDescription": "Ruteo paso a paso de efectos externos (Boss, Strymon, Eventide) en mezcladoras con bucle auxiliar como Xone:96 o DJM-750MK2.",
+  "primaryKeyword": "conectar pedales efectos send return dj",
+  "secondaryKeywords": [
+    "conectar pedales efectos send return dj guia",
+    "conectar pedales efectos send return dj paso a paso",
+    "conectar pedales efectos send return dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver conectar pedales efectos send return dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Allen & Heath Xone:96",
+    "Pioneer DJ DJM-750MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Ruteo de Audio y Efectos Externos",
+    "connectivity": "Send/Return Jack TS/TRS 6,35 mm estéreo",
+    "softwareOrFormat": "Pedales de reverb, delay y multi-efectos en bucle auxiliar",
+    "idealVenue": "Cabinas con mezcladoras analógicas o híbridas de club"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1342,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un pedal de reverb o delay a tu mezcladora DJ debes usar cables Jack de 6,35 mm desde la salida Send de la mesa hasta la entrada Input del pedal, y desde la salida Output del pedal hasta la entrada Return de la mesa. Configura siempre el pedal en modo 100 % Wet (solo señal procesada) para evitar cancelaciones de fase y usa el potenciómetro Send de cada canal para dosificar el efecto.",
+  "products": [
+    {
+      "name": "Allen & Heath Xone:96",
+      "badge": "Referencia Analógica para Pedales",
+      "bestFor": "DJs de techno, house y minimal que usan dos pedales externos independientes en paralelo",
+      "priceRange": "1.999 - 2.199 € / $2,199 - $2,399",
+      "keySpecs": [
+        "Dos bucles Send/Return independientes (Send 1 y Send 2) con selector Pre/Post fader",
+        "Dos canales Return dedicados (A y B) con ecualización de 3 o 4 bandas según canal",
+        "Switch Hi-Z / Line en Send 1 para adaptar impedancia con pedales de guitarra",
+        "Doble interfaz de audio USB y filtros analógicos VCF dobles"
+      ],
+      "pros": [
+        "Permite tener un delay en Send 1 y una reverb en Send 2 ecualizando el retorno por separado",
+        "Los faders dedicados en Return permiten dejar colas de eco infinitas con gran control"
+      ],
+      "cons": [
+        "Requiere invertir en cuatro cables Jack de buena calidad para aprovechar ambos bucles"
+      ],
+      "analysis": "La Allen & Heath Xone:96 es el estándar indiscutible cuando se habla de integrar pedales externos como Boss, Strymon o Eventide en una cabina DJ. Al ofrecer dos envíos independientes por canal y dos canales de retorno completos con ecualización, puedes limpiar los graves de la reverb antes de que vuelvan a la mezcla principal.",
+      "queryES": "Allen Heath Xone 96",
+      "queryUS": "Allen Heath Xone 96 mixer"
+    },
+    {
+      "name": "Pioneer DJ DJM-750MK2",
+      "badge": "Opción Híbrida con Send/Return",
+      "bestFor": "DJs que combinan los Beat FX internos de Pioneer con un pedal analógico o digital externo",
+      "priceRange": "1.249 - 1.329 € / $1,299 - $1,349",
+      "keySpecs": [
+        "Bucle Send/Return en Jack de 6,35 mm con selector de modo Insert o Aux",
+        "Integración adicional Send/Return por USB para efectos en iPad o iPhone",
+        "Compatible con Rekordbox DJ y DVS por hardware"
+      ],
+      "pros": [
+        "Permite elegir entre modo Aux (paralelo) o Insert (en serie) según el tipo de pedal",
+        "Más compacta y económica que las mesas de gama alta de club"
+      ],
+      "cons": [
+        "Solo dispone de un bucle Send/Return físico frente a los dos de la Xone:96"
+      ],
+      "analysis": "Aunque mucha gente asocia el bucle Send/Return solo con mesas analógicas, la DJM-750MK2 incluye un bucle físico muy capaz en su panel trasero. Seleccionando el modo Aux puedes enviar la señal de un canal concreto a un pedal de delay o reverb sin perder la señal seca original.",
+      "queryES": "Pioneer DJ DJM-750MK2",
+      "queryUS": "Pioneer DJ DJM-750MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-bucle-send-return-y-por-que-usarlo",
+      "heading": "1. Qué es el bucle Send/Return y qué pedales funcionan mejor",
+      "level": 2,
+      "paragraphs": [
+        "El bucle Send/Return (envío y retorno) es un circuito paralelo que extrae una copia de la señal de uno o varios canales de tu mezcladora, la envía a un procesador externo y la devuelve a la mezcla general. A diferencia de conectar un pedal entre el reproductor y la mesa, aquí no interrumpes la señal principal ni pierdes calidad al pasar por conversores cuando el efecto está apagado.",
+        "Los pedales más populares en cabina son los delays estéreo (como Boss DD-8, Strymon TimeLine o Eventide TimeFactor) y las reverbs espaciales (como Boss RV-6 o Strymon BigSky). Con ellos consigues colas orgánicas y texturas mucho más musicales que los efectos digitales genéricos de muchas mesas."
+      ],
+      "bullets": [
+        "Reverb estéreo: ideal para crear transiciones suaves y atmósferas en breaks.",
+        "Delay con Tap Tempo: perfecto para doblar golpes de caja o vocales a tiempo.",
+        "Pedales mono vs estéreo: elige siempre pedales con entrada y salida estéreo (2x Jack) para no colapsar la imagen estéreo."
+      ]
+    },
+    {
+      "id": "conexion-fisica-paso-a-paso-cables-jack",
+      "heading": "2. Conexión física paso a paso con cables Jack de 6,35 mm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enchufar nada, baja el volumen Master y los faders de retorno en tu mezcladora para evitar chasquidos en los altavoces. Necesitarás cuatro cables Jack TS (no balanceados de instrumento) cortos, preferiblemente de entre 50 cm y 1,5 metros, para mantener la ruta limpia junto a la mesa.",
+        "Conecta la salida Send L (Mono) y Send R de la mezcladora a las entradas Input L y Input R del pedal. Después, conecta las salidas Output L y Output R del pedal a las entradas Return L y Return R de la mezcladora. Si tu pedal es mono en entrada pero estéreo en salida, conecta únicamente Send L a la entrada del pedal y usa dos cables desde sus salidas L/R hacia Return L/R."
+      ]
+    },
+    {
+      "id": "configuracion-100-wet-y-evitar-el-phasing",
+      "heading": "3. La regla del 100 % Wet para evitar cancelaciones de fase",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al conectar un pedal en una mesa DJ es dejar el potenciómetro Mix o Dry/Wet del pedal al 50 %. Cuando trabajas en un bucle auxiliar paralelo (Aux Send), la señal original (Dry) ya está sonando dentro de la mesa. Si el pedal devuelve además una copia de esa señal seca retrasada unos pocos milisegundos por su conversión digital, ambas se suman generando un sonido hueco y metálico conocido como comb filtering o cancelación de fase.",
+        "Para evitarlo, gira el control Mix del pedal al máximo (100 % Wet) o activa el modo Kill Dry si el pedal dispone de él. Así, el pedal solo devolverá las repeticiones del delay o la cola de la reverb, y tú controlarás la cantidad de efecto desde la mesa."
+      ],
+      "callout": {
+        "label": "Cuidado con el acople interno (Feedback Loop)",
+        "text": "Si tu mesa tiene un canal Return con su propio potenciómetro Send (como ocurre en la Xone:92 o Xone:96), nunca subas el Send del canal Return hacia el mismo pedal del que procede. Enviarías la cola de reverb de vuelta al pedal en un bucle infinito que dispara el volumen en segundos."
+      }
+    },
+    {
+      "id": "tabla-modos-envio-aux-vs-insert-y-pre-post",
+      "heading": "4. Modos de envío: Pre-fader, Post-fader y Aux vs Insert",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo del modelo de mezcladora, encontrarás selectores para definir en qué punto de la ruta se toma la señal hacia el pedal y cómo regresa. Esta tabla te ayuda a elegir el ajuste correcto según tu estilo de mezcla."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de Send/Return en cabina DJ",
+        "headers": [
+          "Ajuste en la mesa",
+          "Comportamiento técnico",
+          "Ventaja en directo",
+          "Cuándo usarlo"
+        ],
+        "rows": [
+          [
+            "Modo Aux (Paralelo)",
+            "Suma la señal del pedal sobre la original",
+            "Permite colas limpias sin cortar el track base",
+            "Siempre con pedales de reverb y delay"
+          ],
+          [
+            "Modo Insert (Serie)",
+            "Interrumpe la señal y la sustituye por el pedal",
+            "Necesario para filtros, distorsiones o compresores",
+            "Pedales de overdrive, bitcrusher o filtro"
+          ],
+          [
+            "Envío Post-Fader",
+            "El envío depende de la altura del fader de canal",
+            "Al bajar el fader, la cola de reverb sigue sonando",
+            "Transiciones y cortes limpios de voz o percusión"
+          ],
+          [
+            "Envío Pre-Fader",
+            "El envío suena aunque el fader esté abajo",
+            "Puedes meter solo la reverb de un track oculto",
+            "Efectos creativos y atmósferas en techno"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-de-ganancia-y-ecualizacion-del-retorno",
+      "heading": "5. Ajuste de nivel y ecualización del retorno",
+      "level": 2,
+      "paragraphs": [
+        "Las mesas DJ trabajan a nivel de línea profesional (+4 dBu o 0 dBV), mientras que muchos pedales diseñados para guitarra eléctrica esperan señales más débiles de instrumento. Si notas que el pedal satura o distorsiona al subir el envío, baja el nivel de envío por canal (alrededor de las 12 en punto) y compensa subiendo el volumen de retorno en la mesa.",
+        "Por último, si tu mezcladora tiene ecualizador en el canal Return (como la Xone:96), recorta los graves por debajo de 120 Hz en el retorno de la reverb. Limpiar los subgraves de la cola de reverberación evita que el bombo se vuelva turbio y mantiene la pista con pegada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar pedales de efectos si mi mesa es una controladora sin Send/Return?",
+      "answer": "No de forma nativa por canal. Sin bucle Send/Return físico tendrías que colocar el pedal en la salida Master entre la controladora y los altavoces, lo que afectaría a toda la mezcla a la vez y añadiría ruido o latencia."
+    },
+    {
+      "question": "¿Qué cables necesito para conectar un pedal estéreo a una Xone:96 o DJM-750MK2?",
+      "answer": "Necesitas cuatro cables Jack de 6,35 mm TS (mono de instrumento) cortos: dos para ir de Send L/R a las entradas del pedal, y dos para volver desde las salidas del pedal hasta Return L/R."
+    },
+    {
+      "question": "¿Por qué suena un eco metálico extraño cuando activo el pedal?",
+      "answer": "Eso ocurre por cancelación de fase al tener mezclada señal seca (Dry) dentro del pedal. Pon el control Mix del pedal al 100 % Wet o activa la función Kill Dry para que solo devuelva el efecto procesado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 57,
+  "slug": "como-sincronizar-luces-con-rekordbox-lighting-y-ddj-flx10",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cómo Sincronizar Luces DMX con Rekordbox Lighting y la DDJ-FLX10",
+  "metaDescription": "Configura frases automáticas (Intro, Verse, Chorus, Drop) para que tus focos cambien de color y patrón exactamente al compás de tus pistas.",
+  "primaryKeyword": "sincronizar luces rekordbox lighting dmx",
+  "secondaryKeywords": [
+    "sincronizar luces rekordbox lighting dmx guia",
+    "sincronizar luces rekordbox lighting dmx paso a paso",
+    "sincronizar luces rekordbox lighting dmx dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver sincronizar luces rekordbox lighting dmx en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX10",
+    "Pioneer DJ RB-DMX1"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación Automatizada en Cabina",
+    "connectivity": "Salida DMX XLR 3 pines directa en FLX10 o interfaz USB RB-DMX1",
+    "softwareOrFormat": "Rekordbox Lighting Mode + Análisis de Frases",
+    "idealVenue": "Bodas, fiestas móviles, bares y directos por streaming"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1434,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para sincronizar luces DMX con Rekordbox Lighting y la Pioneer DJ DDJ-FLX10, activa el análisis de frases en preferencias, conecta tus focos en cadena al puerto DMX Out integrado en la parte trasera de la controladora y cambia al modo Lighting dentro de Rekordbox. El software leerá las secciones Intro, Verse, Chorus y Bridge de cada tema para disparar escenas al compás sin usar mesa de luces externa.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX10",
+      "badge": "Controladora con Salida DMX Integrada",
+      "bestFor": "Controlar música de 4 canales, Stems y un universo DMX512 desde un único chasis",
+      "priceRange": "1.550 - 1.650 € / $1,599 - $1,699",
+      "keySpecs": [
+        "Puerto físico DMX Out (XLR 3 pines) integrado directamente en el panel trasero",
+        "Desbloqueo por hardware de Rekordbox Performance, Modo Lighting y Serato DJ Pro",
+        "Botones dedicados de separación Track Separation (Vocals, Drums, Inst) y Part ISO",
+        "4 canales reales con jog wheels de tamaño completo y pantallas On-Jog a color"
+      ],
+      "pros": [
+        "Ahorra comprar una interfaz DMX externa como la RB-DMX1 o llevar consola de luces",
+        "Transmite datos de frase y tempo directamente al cable DMX con latencia mínima"
+      ],
+      "cons": [
+        "El modo Lighting de Rekordbox solo soporta un universo DMX (512 canales) y no permite editar escenas MIDI tan libres como SoundSwitch"
+      ],
+      "analysis": "La gran ventaja de la Pioneer DJ DDJ-FLX10 frente a otras controladoras de cuatro canales es su conector DMX Out trasero. En lugar de cargar con una interfaz USB adicional o programar escenas en una mesa de 192 canales mientras mezclas, conectas el cable XLR de 110 ohmios directo desde la controladora hacia tu primer foco y Rekordbox asume la dirección artística completa de la sala.",
+      "queryES": "Pioneer DJ DDJ-FLX10 controladora",
+      "queryUS": "Pioneer DJ DDJ-FLX10 controller"
+    },
+    {
+      "name": "Pioneer DJ RB-DMX1",
+      "badge": "Interfaz DMX para Otras Controladoras",
+      "bestFor": "Añadir Rekordbox Lighting a controladoras sin salida DMX como DDJ-FLX4, FLX6 o CDJs",
+      "priceRange": "320 - 370 € / $349 - $399",
+      "keySpecs": [
+        "Interfaz compacta USB-B a DMX XLR 3 pines en chasis metálico unibody",
+        "Compatible con 1 universo DMX512 (512 canales) dentro de Rekordbox Lighting",
+        "Indicadores LED de alimentación y transmisión de señal DMX en tiempo real"
+      ],
+      "pros": [
+        "Permite usar exactamente el mismo flujo de iluminación automática con cualquier equipo Pioneer",
+        "Construcción robusta pensada para viajar en mochila de cabina"
+      ],
+      "cons": [
+        "Precio elevado comparado con interfaces genéricas (aunque solo las de Pioneer funcionan con Rekordbox Lighting)"
+      ],
+      "analysis": "Si todavía no das el salto a una DDJ-FLX10 pero quieres disfrutar de la sincronización automática por frases de Rekordbox con tu DDJ-FLX4 o tu cabina de reproductores, la interfaz Pioneer DJ RB-DMX1 es la llave oficial necesaria. Al conectarla por USB al ordenador, desbloquea el envío de señal DMX dentro del modo Lighting.",
+      "queryES": "Pioneer DJ RB-DMX1 interfaz DMX",
+      "queryUS": "Pioneer DJ RB-DMX1 DMX interface"
+    }
+  ],
+  "sections": [
+    {
+      "id": "requisitos-previos-analisis-frases",
+      "heading": "1. Paso previo obligatorio: activar el Análisis de Frases en Rekordbox",
+      "level": 2,
+      "paragraphs": [
+        "Rekordbox Lighting no reacciona simplemente al volumen del micrófono como los focos baratos; lee la estructura musical interna de cada archivo MP3, WAV o FLAC. Para que eso ocurra, debes activar previamente el análisis de frases (Phrase Analysis). Abre Preferencias > Análisis > Análisis de pista y marca la casilla Frase (Phrase) junto a BPM y Clave.",
+        "Una vez activado, selecciona las listas de reproducción que vas a pinchar en tu evento, haz clic derecho y pulsa Analizar pista. Verás que debajo de la forma de onda aparece una barra segmentada por colores con etiquetas como Intro, Verse, Bridge, Chorus y Outro. Esos bloques son los disparadores que indicarán a tus focos cuándo cambiar de intensidad."
+      ],
+      "bullets": [
+        "Sin análisis de frases, los focos solo parpadearán de forma genérica o quedarán en modo espera.",
+        "El análisis de frases apenas tarda un par de segundos extra por canción y se guarda en la base de datos.",
+        "Si el algoritmo falla en una canción antigua o en un remix raro, puedes editar manualmente los bloques de frase en el modo Edit."
+      ]
+    },
+    {
+      "id": "configurar-aparatos-en-fixture-library",
+      "heading": "2. Cómo añadir tus focos en la Fixture Library de Rekordbox",
+      "level": 2,
+      "paragraphs": [
+        "Cambia al modo Lighting desde el menú superior izquierdo de Rekordbox (donde seleccionas Export / Performance / Lighting) y abre la pestaña Fixture Library. Aquí es donde le dices al programa qué luces físicas tienes conectadas al cable DMX. Busca la marca y el modelo exacto de tus focos en el listado oficial (compatible con la base de datos de AtlaBase, que incluye miles de marcas como Chauvet, ADJ, Cameo, BeamZ o Betopper).",
+        "Arrastra cada aparato al plano virtual, selecciona el modo de canales que hayas configurado en la pantalla trasera del foco (por ejemplo, 8 canales) y asegúrate de que la dirección DMX asignada en Rekordbox coincide exactamente con la dirección que marcaste en el foco físico. También conviene asignar a qué zona pertenece cada foco (Wash, Moving Head, Strobe o Effect) para que Rekordbox los mueva con coherencia."
+      ],
+      "table": {
+        "caption": "Comportamiento de escenas automáticas según la frase detectada",
+        "headers": [
+          "Frase musical",
+          "Energía habitual",
+          "Acción recomendada en Macro",
+          "Efecto visual en pista"
+        ],
+        "rows": [
+          [
+            "Intro / Outro",
+            "Baja (Cool / Natural)",
+            "Wash suave + movimiento lento de cabezas",
+            "Transición elegante sin estrobos durante la mezcla"
+          ],
+          [
+            "Verse (Estrofa)",
+            "Media (Warm / Vivid)",
+            "Colores cálidos fijos y cruce lento en techo",
+            "Acompaña la voz manteniendo el protagonismo musical"
+          ],
+          [
+            "Bridge (Subida)",
+            "Creciente (Buildup)",
+            "Aceleración progresiva de pan/tilt y dimmer",
+            "Genera tensión visual justo antes del golpe"
+          ],
+          [
+            "Chorus / Drop",
+            "Alta (Club / Hot)",
+            "Cambios rápidos RGBW, gobos activos y estrobo puntual",
+            "Máximo impacto sincronizado al primer beat"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conexion-fisica-ddj-flx10-y-modos-macro",
+      "heading": "3. Conexión física a la DDJ-FLX10 y personalización de Macros",
+      "level": 2,
+      "paragraphs": [
+        "Con el ordenador y la DDJ-FLX10 encendidos, conecta un cable DMX de 110 ohmios desde la salida DMX Out trasera de la controladora hacia el DMX In del primer foco, encadenando el resto en Daisy Chain y cerrando el último con un terminador DMX. No necesitas configurar ningún driver adicional: en cuanto Rekordbox detecta la FLX10, el LED DMX del panel empieza a enviar datos.",
+        "En la vista Macro Mapping de Rekordbox Lighting puedes elegir el ambiente visual global (Cool, Natural, Hot, Subtle, Warm, Vivid o Club) según el estilo musical de la pista o el momento de la noche. Por ejemplo, durante un cóctel o cena asigna el perfil Natural/Warm a esas listas, y reserva Club/Hot para la sesión de electrónica o reguetón."
+      ],
+      "callout": {
+        "label": "Control en directo con los Performance Pads",
+        "text": "En la DDJ-FLX10 puedes asignar los botones del modo Lighting directamente a escenas manuales de emergencia: un pad para Blackout total (apagar todo en un segundo), otro para luz blanca fija (ideal si alguien pide el micrófono para un discurso) y otro para disparo manual de Strobe."
+      }
+    },
+    {
+      "id": "trucos-cuando-falla-el-modo-automatico",
+      "heading": "4. Cómo evitar que las luces se vuelvan locas en pistas sin grid claro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pinchas música orgánica con batería acústica (rock clásico, salsa, cumbia o funk de los años 70), el análisis automático de BPM y frases suele tener pequeñas derivas que hacen que los cambios de luz lleguen medio tiempo tarde. En esos casos, utiliza el modo de escena estática o reduce la velocidad del banco de macros a Subtle para evitar parpadeos incómodos.",
+        "También es muy útil comprobar qué deck está marcando el Master de iluminación. Rekordbox sigue siempre el canal que está sonando al aire con el fader arriba (y marcado como Master en el reproductor). Si haces una transición larga de un minuto entre dos temas, el sistema mantiene la coherencia de la frase del tema saliente hasta que cruzas el volumen dominante al tema entrante."
+      ]
+    },
+    {
+      "id": "que-pasa-si-mi-foco-chino-no-esta-en-la-lista",
+      "heading": "5. Qué hacer si tu foco genérico no aparece en la biblioteca de Rekordbox",
+      "level": 2,
+      "paragraphs": [
+        "Es frecuente comprar focos económicos sin marca conocida en Amazon y descubrir que el modelo exacto no figura en el buscador de la Fixture Library. A diferencia de otros programas como SoundSwitch o DMXControl, Rekordbox Lighting no permite crear un perfil de aparato desde cero dentro del propio software de forma libre.",
+        "Para solucionarlo, tienes dos vías rápidas: primero, busca un modelo equivalente de marca conocida con exactamente el mismo mapa de canales en su manual (muchos focos genéricos de 6 o 9 canales clonan exactamente el mapa de Chauvet o BeamZ); segundo, puedes solicitar gratuitamente el añadido del perfil a través del formulario oficial de soporte de Rekordbox adjuntando el PDF del manual DMX de tu foco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona Rekordbox Lighting gratis con la DDJ-FLX10 o requiere suscripción?",
+      "answer": "Al conectar la Pioneer DJ DDJ-FLX10 (o la interfaz RB-DMX1), el modo Lighting de Rekordbox se desbloquea por hardware de forma totalmente gratuita, sin necesidad de pagar el plan Creative ni Core."
+    },
+    {
+      "question": "¿Puedo usar servicios de streaming como Beatport o TIDAL con Rekordbox Lighting?",
+      "answer": "Sí, siempre que la pista se haya cargado y analizado por completo al reproducirse. Sin embargo, para eventos profesionales en directo es mucho más seguro tener los archivos descargados localmente con sus frases ya revisadas de antemano."
+    },
+    {
+      "question": "¿Puedo controlar mis luces con Serato DJ Pro usando la salida DMX de la DDJ-FLX10?",
+      "answer": "No de forma nativa. El puerto DMX integrado en la DDJ-FLX10 está diseñado específicamente para comunicarse con Rekordbox Lighting. Si usas Serato DJ Pro necesitarás una interfaz externa compatible como SoundSwitch Micro DMX."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ]
+}

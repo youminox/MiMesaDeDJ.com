@@ -1,0 +1,173 @@
+{
+  "id": 182,
+  "slug": "como-ajustar-beatgrid-manualmente-en-rekordbox-serato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Corregir un Beatgrid Mal Analizado en Rekordbox y Serato",
+  "metaDescription": "Solución definitiva para temas disco, funk, salsa o electrónica antigua con tempo humano donde la rejilla automática se desplaza.",
+  "primaryKeyword": "ajustar beatgrid manualmente rekordbox serato",
+  "secondaryKeywords": [
+    "ajustar beatgrid manualmente rekordbox serato guia",
+    "ajustar beatgrid manualmente rekordbox serato paso a paso",
+    "ajustar beatgrid manualmente rekordbox serato dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ajustar beatgrid manualmente rekordbox serato en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4"
+  ],
+  "gearSpecBadge": {
+    "category": "Preparación de Biblioteca y Cuantización DJ",
+    "connectivity": "USB-C / USB-B hacia controladora o exportación a CDJ/XDJ",
+    "softwareOrFormat": "Rekordbox (Export/Performance) y Serato DJ Pro",
+    "idealVenue": "Sesiones de música orgánica (disco, funk, rock, salsa) y transiciones con Sync/FX"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1386,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un tema tiene un beatgrid desplazado o un BPM doblado a la mitad, debes abrir la pestaña Grid en Rekordbox o pulsar Edit Grid en Serato DJ, situar el cursor exactamente sobre el primer golpe de bombo real (Downbeat), fijar allí el marcador 1.1 y ajustar el BPM manualmente o añadir marcadores elásticos si la canción fue grabada con batería humana.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Controladora ideal para preparar y testear grids",
+      "bestFor": "DJs que preparan sesiones con Rekordbox y Serato y quieren comprobar loops cuantizados al instante",
+      "priceRange": "299–329 €",
+      "keySpecs": [
+        "Compatibilidad nativa con Rekordbox y Serato DJ sin licencias adicionales básicas",
+        "Botones de Beat Loop y Hot Cue cuantizados que delatan al instante un grid mal puesto",
+        "Jog wheels capacitivos para desplazarse con precisión por el transitorio de audio",
+        "Conexión USB-C de baja latencia para editar en casa con auriculares"
+      ],
+      "pros": [
+        "Permite probar de inmediato si un loop de 4 tiempos cierra limpio tras editar el grid",
+        "Flujo de trabajo directo tanto en macOS como en Windows",
+        "Portátil para repasar playlists en el hotel o antes del bolo"
+      ],
+      "cons": [
+        "Requiere ordenador conectado para visualizar la pestaña completa de edición de rejilla",
+        "Para ediciones rápidas de muchos temas sigue siendo más ágil usar ratón y teclado"
+      ],
+      "analysis": "Corregir beatgrids es una tarea de preparación en software, pero probar los cambios sobre hardware físico como la DDJ-FLX4 acelera mucho el proceso. Cuando un tema disco o house clásico tiene la rejilla un milímetro adelantada, los efectos de Eco o los Beat Loops automáticos de la controladora suenan fuera de tiempo al instante. Usar la FLX4 en modo Export o Performance te permite validar con tus propios oídos que cada entrada, drop y bucle están clavados antes de exportar el pendrive para el club.",
+      "queryES": "Pioneer DJ DDJ-FLX4",
+      "queryUS": "Pioneer DJ DDJ-FLX4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-analisis-automatico",
+      "heading": "Por qué falla el análisis automático de BPM y Beatgrid",
+      "level": 2,
+      "paragraphs": [
+        "Los algoritmos de análisis de Rekordbox y Serato buscan picos de energía regulares para calcular el tempo y dibujar las líneas verticales del beatgrid. En música electrónica moderna producida en DAW (Ableton, FL Studio, Logic), el reloj es matemático y el algoritmo acierta casi el 95% de las veces. Sin embargo, basta una introducción larga con pads ambientales, un redoble de batería antes del primer compás o un ritmo sincopado de reguetón o breakbeat para que el software coloque la línea roja del tiempo 1.1 en el lugar equivocado.",
+        "El segundo gran motivo de fallo es la música grabada por músicos humanos: disco de los años 70, funk, salsa, rock o hip-hop clásico sampleado de vinilo. En estas canciones el batería acelera ligeramente en el estribillo y se relaja en el puente; una rejilla fija con un único BPM empieza clavada en el minuto 0:15 y en el minuto 2:30 ya se ha ido medio tiempo."
+      ],
+      "bullets": [
+        "Error de fase (Grid desplazado): el BPM es exacto, pero todas las líneas caen entre golpes o en la caja en lugar del bombo.",
+        "Error de mitad/doble (Half/Double BPM): un tema de drum & bass a 174 BPM analizado a 87 BPM, o un house a 124 BPM leído a 62 BPM.",
+        "Error de tempo fluctuante: el BPM cambia a lo largo de la pista y exige rejilla dinámica."
+      ]
+    },
+    {
+      "id": "corregir-beatgrid-en-rekordbox",
+      "heading": "Paso a paso para ajustar el Beatgrid en Rekordbox",
+      "level": 2,
+      "paragraphs": [
+        "Cambia al modo Export o Performance, amplía el zoom de la forma de onda al máximo para ver con claridad el inicio exacto del primer transitorio de bombo (donde la onda pasa de línea plana a pico vertical) y abre la pestaña Grid situada bajo el deck. Si el BPM es correcto pero la rejilla está corrida hacia la izquierda o derecha, simplemente sitúa el cabezal sobre el primer golpe fuerte del compás y pulsa el botón 'Set the first beat of bar to the current position' (el icono de barra roja con flecha).",
+        "Si notas que la rejilla empieza bien pero se va descuadrando conforme avanza el tema, utiliza los botones de ajuste fino x2 / ÷2 si está doblado, o los botones de expandir/contraer intervalo (+ / - BPM) hasta que las líneas blancas del minuto 3 coincidan igual de bien que las del principio. Para música con batería en vivo, cambia el modo de análisis a Dynamic en las preferencias o usa el botón 'Make an adjustment from the current position' para fijar nuevos anclajes cada 16 o 32 compases."
+      ],
+      "callout": {
+        "label": "Activa el metrónomo integrado antes de dar por bueno el ajuste",
+        "text": "Tanto Rekordbox como Serato incluyen un botón de metrónomo (Tick) en el panel de edición de Grid. Actívalo y reproduce el principio, la mitad y el final de la canción: si el clic suena perfectamente fusionado con el bombo y no escuchas un doble golpe ('flam'), tu rejilla es impecable."
+      }
+    },
+    {
+      "id": "corregir-beatgrid-en-serato-dj",
+      "heading": "Paso a paso para ajustar el Beatgrid en Serato DJ Pro",
+      "level": 2,
+      "paragraphs": [
+        "En Serato DJ Pro carga la canción en un deck y pulsa el botón Edit Grid situado en la esquina inferior izquierda de la zona del plato virtual (o usa el atajo de teclado Alt + barra espaciadora). Lo primero que debes comprobar es si hay un marcador rojo numerado con el '1' en el primer golpe real de la canción; si no es así, pulsa Clear para borrar el grid automático erróneo.",
+        "Desplaza la forma de onda con el ratón o el jog wheel hasta el inicio exacto del primer bombo y pulsa Set (o la tecla X) para plantar el Downbeat rojo número 1. Si el tempo se desliza más adelante en la pista, avanza hasta donde empieza a irse, ajusta con los botones Adjust (o flechas izquierda/derecha) para estirar o encoger la rejilla desde el anclaje anterior, o pulsa Set de nuevo para crear un punto de cambio de BPM elástico (Warp Marker)."
+      ]
+    },
+    {
+      "id": "tabla-atajos-y-herramientas-grid",
+      "heading": "Comparativa de funciones de Beatgrid: Rekordbox vs Serato DJ",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el objetivo es idéntico, cada software nombra y resuelve el ajuste elástico de forma ligeramente distinta. Tener presentes estas equivalencias te ahorra tiempo si trabajas con ambas plataformas."
+      ],
+      "table": {
+        "caption": "Equivalencias principales para editar Beatgrids en Rekordbox y Serato DJ Pro",
+        "headers": [
+          "Acción en la rejilla",
+          "En Rekordbox",
+          "En Serato DJ Pro",
+          "Cuándo usarla"
+        ],
+        "rows": [
+          [
+            "Fijar tiempo 1.1 (Downbeat)",
+            "Icono barra roja (Set 1st beat)",
+            "Botón Set (Tecla X)",
+            "Cuando la rejilla cae en la caja o en un silencio inicial"
+          ],
+          [
+            "Corregir BPM doblado / mitad",
+            "Botones x2 y 1/2",
+            "Atajos Alt + Flecha Arriba/Abajo",
+            "En Drum & Bass, Dubstep, Trap o Hip-Hop lento"
+          ],
+          [
+            "Desplazar toda la rejilla sin cambiar BPM",
+            "Flechas izquierdas/derechas (Shift)",
+            "Botones Slip (< >)",
+            "En archivos MP3 con milisegundos de silencio al inicio"
+          ],
+          [
+            "Adaptar a batería humana (Tempo variable)",
+            "Análisis Dynamic o anclaje parcial",
+            "Múltiples marcadores Set (Warp)",
+            "En disco 70s, funk, salsa, rock o rips de vinilo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bloquea-el-analisis-para-no-perder-tu-trabajo",
+      "heading": "El paso final que casi todos olvidan: bloquear el análisis",
+      "level": 2,
+      "paragraphs": [
+        "Pocas cosas frustran más en una cabina que pasar una tarde corrigiendo cincuenta canciones de funk o disco y descubrir en el bolo que un reanálisis accidental ha borrado tus ajustes. En Rekordbox, haz clic derecho sobre la canción editada y selecciona 'Lock Analysis' (aparecerá un pequeño candado junto al título).",
+        "En Serato DJ Pro, activa la opción 'Lock Beatgrid' en el menú Edit Grid o dentro del panel de pistas para impedir que el software sobreescriba tus marcadores al reanalizar archivos. Con el grid bloqueado y verificado mediante metrónomo, tus Hot Cues cuantizados, Beat Loops y efectos sincronizados al tempo responderán con precisión quirúrgica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio tener el beatgrid perfecto si mezclo de oído sin usar Sync?",
+      "answer": "Aunque no pulses Sync, un beatgrid bien colocado mejora enormemente tu flujo: permite que los Beat Loops automáticos cierren exactamente a compás, que efectos como Echo o Spiral en mesas DJM sigan el ritmo real del tema y que la función Quantize clave tus Hot Cues sin errores de milisegundos."
+    },
+    {
+      "question": "¿Por qué mis MP3 a veces tienen el beatgrid ligeramente desplazado respecto al WAV?",
+      "answer": "El formato MP3 añade un pequeño encabezado de silencio al principio del archivo al codificarse (conocido como encoder delay) que varía según el codificador usado. Por eso al pasar un tema de WAV a MP3 el transitorio puede desplazarse unos 20 o 30 milisegundos y requiere mover la rejilla con Slip o Set 1st Beat."
+    },
+    {
+      "question": "¿Puedo preparar beatgrids elásticos en Rekordbox y leerlos en CDJ antiguos?",
+      "answer": "Los CDJ modernos (CDJ-2000NXS2, CDJ-3000, XDJ-RX3) leen perfectamente los beatgrids dinámicos exportados desde Rekordbox. En reproductores muy antiguos como el CDJ-350 o CDJ-850, las variaciones múltiples de BPM dentro de un mismo tema pueden no mostrarse con precisión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

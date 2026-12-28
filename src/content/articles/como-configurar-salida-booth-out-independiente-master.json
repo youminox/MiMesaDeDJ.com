@@ -1,0 +1,184 @@
+{
+  "id": 117,
+  "slug": "como-configurar-salida-booth-out-independiente-master",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Configurar la Salida Booth Out Independiente del Master Out",
+  "metaDescription": "Controla el volumen de tus monitores de cabina sin alterar lo que escucha el público en pista y evita el retardo acústico de salas grandes.",
+  "primaryKeyword": "salida booth out independiente master dj",
+  "secondaryKeywords": [
+    "salida booth out independiente master dj guia",
+    "salida booth out independiente master dj paso a paso",
+    "salida booth out independiente master dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver salida booth out independiente master dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ XDJ-RX3",
+    "Pioneer DJ DJM-450"
+  ],
+  "gearSpecBadge": {
+    "category": "Conexiones y Monitoreo de Cabina",
+    "connectivity": "Master Out (XLR/RCA) + Booth Out independiente (Jack TRS 6,3 mm / XLR)",
+    "softwareOrFormat": "Mesas de mezclas, sistemas standalone y controladoras profesionales",
+    "idealVenue": "Clubes, bodas, eventos móviles y cabinas con altavoces PA alejados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1604,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar la salida Booth Out de forma independiente, conecta los altavoces del público (PA) a la salida Master Out mediante cables XLR balanceados y conecta tus monitores cercanos de cabina a la salida Booth Out mediante cables Jack TRS de 6,3 mm balanceados. Así podrás subir o bajar el volumen de tu monitor con la perilla Booth Level sin alterar el nivel de la pista, y evitarás el retardo acústico de escuchar el PA lejano con eco.",
+  "products": [
+    {
+      "name": "Pioneer DJ XDJ-RX3",
+      "badge": "Standalone con Booth TRS Independiente",
+      "bestFor": "DJs de eventos y clubes que necesitan control rápido de Booth Out en un sistema todo en uno",
+      "priceRange": "1.999 - 2.099 € / $2.099 - $2.199",
+      "keySpecs": [
+        "Salidas Master 1 XLR balanceadas + Master 2 RCA para conectar PA principal y grabadora",
+        "Salida Booth Out dedicada en doble Jack TRS de 6,3 mm con potenciómetro frontal independiente",
+        "Ajuste por software en pantalla para elegir envío estéreo o mono en el Booth Out",
+        "Atenuador interno configurable (Booth Attenuator) para evitar distorsión en monitores potentes"
+      ],
+      "pros": [
+        "Separación física total entre el nivel que va al público y el monitor del DJ",
+        "Incluye ajuste en Utility para proteger los altavoces de cabina o cambiar a modo mono"
+      ],
+      "cons": [
+        "No incorpora ecualizador físico dedicado en la salida Booth (solo mediante menú o en el monitor)"
+      ],
+      "analysis": "El Pioneer DJ XDJ-RX3 resuelve con limpieza la gestión de monitoreo en eventos medianos y cabinas móviles. Mientras sus salidas Master XLR alimentan el sistema de sonido de la pista con señal balanceada de alto voltaje, la toma Booth Out en Jack TRS de 6,3 mm se regula desde la esquina superior derecha con su propia perilla física. Si pinchas en una sala con mucha reverberación o en una boda al aire libre donde las cajas principales están a 15 metros de ti, conectar un monitor activo cercano a esa salida Booth elimina al instante el molesto retardo del sonido rebotado.",
+      "queryES": "Pioneer DJ XDJ-RX3",
+      "queryUS": "Pioneer DJ XDJ-RX3"
+    },
+    {
+      "name": "Pioneer DJ DJM-450",
+      "badge": "Mezcladora 2 Canales con Master XLR",
+      "bestFor": "Cabinas domésticas o pequeñas que combinan salidas XLR y RCA con gestión de monitoreo",
+      "priceRange": "699 - 749 € / $699 - $749",
+      "keySpecs": [
+        "Mezcladora de 2 canales con salidas Master 1 (XLR balanceado) y Master 2 (RCA)",
+        "Fader Magvel, Sound Color FX y Beat FX heredados de la serie club",
+        "Tarjeta de sonido USB integrada con desbloqueo de Rekordbox Performance y DVS",
+        "Entradas Phono/Line independientes por canal para giradiscos o reproductores"
+      ],
+      "pros": [
+        "Permite enviar XLR a un equipo principal y RCA a monitores cercanos o grabadora",
+        "Calidad de construcción robusta en formato compacto de 2 canales"
+      ],
+      "cons": [
+        "Carece de potenciómetro Booth Level independiente (ambas salidas comparten el Master Level)"
+      ],
+      "analysis": "La Pioneer DJ DJM-450 es un buen ejemplo de la diferencia práctica entre tener doble salida Master (XLR + RCA) y tener un Booth Out real. Aunque la DJM-450 te permite conectar dos parejas de altavoces a la vez usando XLR y RCA, ambas dependen de la misma perilla de Master Level, por lo que para controlar el monitor por separado tendrías que regular el volumen desde la parte trasera del propio altavoz activo. Si buscas control frontal independiente, necesitarás subir a una mesa con Booth dedicado como la DJM-750MK2 o una controladora con Booth TRS.",
+      "queryES": "Pioneer DJ DJM-450",
+      "queryUS": "Pioneer DJ DJM-450"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-booth-out-real",
+      "heading": "1. Por qué es clave separar Booth Out y Master Out en cabina",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pinchas en casa con los altavoces a medio metro de tu cara, la salida Master es suficiente. Pero en cuanto sales a un bar, una boda o una discoteca, los altavoces principales (PA) apuntan hacia el público, no hacia ti. Además, suelen estar colocados a varios metros de distancia o elevados en trípodes.",
+        "El sonido viaja por el aire a unos 343 metros por segundo. Si el PA está a 12 metros de distancia o rebota en una pared trasera a 20 metros, el golpe de bombo llega a tus oídos con entre 35 y 100 milisegundos de retraso respecto a lo que estás oyendo en tiempo real por tus auriculares. Intentar cuadrar a oído así es un infierno. Un monitor conectado al Booth Out junto a tu hombro te devuelve la mezcla instantánea sin retardo y te permite bajar o subir tu referencia sin molestar al público ni al técnico de sala."
+      ]
+    },
+    {
+      "id": "cableado-correcto-master-y-booth",
+      "heading": "2. Cableado paso a paso: qué conectores usar en cada salida",
+      "level": 2,
+      "paragraphs": [
+        "En la inmensa mayoría de mesas de mezclas, sistemas autónomos y controladoras de gama media-alta, el Master Out principal utiliza conectores XLR macho de 3 pines (Canon) balanceados, mientras que el Booth Out emplea conectores Jack TRS (estéreo balanceado) de 6,3 mm. Algunos modelos de gama muy alta o mesas como la Allen & Heath Xone:96 utilizan TRS también en Booth.",
+        "Usa siempre cables balanceados (XLR o TRS de tres contactos, con dos anillos negros en la punta del Jack) para evitar zumbidos de corriente en salas con iluminación DMX. Si tu monitor de cabina solo tiene entrada XLR hembra, utiliza un cable de Jack TRS macho a XLR macho (sin puentear pines en cables balanceados)."
+      ],
+      "table": {
+        "caption": "Esquema estándar de conexión entre cabina, pista y monitoreo",
+        "headers": [
+          "Salida de la mesa",
+          "Conector habitual",
+          "Destino recomendado",
+          "Quién controla el volumen"
+        ],
+        "rows": [
+          [
+            "Master Out 1",
+            "XLR Balanceado (L/R)",
+            "Etapa de potencia, procesador DSP o PA del público",
+            "Perilla Master Level + Limitador del técnico de sala"
+          ],
+          [
+            "Master Out 2",
+            "RCA no balanceado",
+            "Grabadora portátil (Tascam/Zoom) o zona secundaria corta",
+            "Perilla Master Level (o nivel fijo según mesa)"
+          ],
+          [
+            "Booth Out",
+            "Jack TRS 6,3 mm (L/R) o XLR",
+            "Monitores activos de cabina junto al DJ",
+            "Perilla Booth Monitor Level (100% independiente)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-booth-y-master-2",
+      "heading": "3. Atención: por qué Master 2 (RCA) NO sustituye a un Booth Out",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy habitual al comprar una controladora económica (como la DDJ-FLX4 o mesas básicas de 2 canales) es pensar que si tiene dos salidas detrás ya puedes usar una para el público y otra para monitores. Si ambas salidas están etiquetadas como Master (por ejemplo Master 1 XLR y Master 2 RCA), comparten exactamente el mismo potenciómetro de volumen.",
+        "Esto significa que si el técnico te pide bajar el Master porque la pista está saturando, también bajará tu monitor. Y si subes el Master para oírte mejor porque la gente grita, dispararás el volumen de toda la sala. Un Booth Out auténtico tiene su propia rueda de ganancia física en el panel superior y no se ve afectado cuando tocas el Master Level (aunque sí responde a los faders de canal y al crossfader)."
+      ],
+      "callout": {
+        "label": "Acoples de micrófono en cabina",
+        "text": "Si vas a hablar por el micrófono en una boda o evento, recuerda que en muchas mesas la señal del micrófono también sale por el Booth Out por defecto. Para evitar pitidos agudos (feedback), baja la perilla del Booth antes de encender el micro o desactiva el envío de Mic a Booth en el menú Utility de tu mesa."
+      }
+    },
+    {
+      "id": "ajuste-de-niveles-y-ecualizacion",
+      "heading": "4. Cómo calibrar el volumen del Booth sin fatigarte los oídos",
+      "level": 2,
+      "paragraphs": [
+        "Durante la prueba de sonido, deja la perilla Master de tu mesa alrededor de las 12 o la 1 en punto (asegurando picos saludables en verde y primer amarillo sin entrar en rojo) y pide al técnico que fije el volumen máximo de la pista desde los amplificadores o el procesador del local.",
+        "A continuación, ajusta la ganancia trasera de tus monitores activos de cabina a la mitad (0 dB o posición central) y sube poco a poco la perilla Booth Level de tu mesa hasta que escuches con claridad la pegada del bombo y los charles por encima del sonido rebotado de la sala. Coloca los monitores apuntando directamente a tus oídos (a la altura del pecho o cabeza, inclinados hacia arriba) y nunca a la altura de las rodillas: así necesitarás mucho menos volumen y protegerás tu audición tras cuatro horas de sesión."
+      ]
+    },
+    {
+      "id": "alternativas-si-tu-mesa-no-tiene-booth",
+      "heading": "5. Qué hacer si tu controladora actual no tiene salida Booth Out",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una controladora de iniciación con una sola salida Master RCA o minijack y te toca pinchar en un evento con PA grande, tienes dos soluciones limpias sin cambiar de mesa. La primera es interponer una pequeña submezcladora analógica de estudio (como una Mackie Mix5 o Yamaha MG06) entre tu controladora y los altavoces: envías la señal de tu mesa a un canal estéreo de la submezcladora y sacas el Main Out hacia el PA del público y el Control Room/Phones hacia tu monitor cercano.",
+        "La segunda opción, válida si usas auriculares cerrados con buen aislamiento (como unos Sennheiser HD 25), es practicar y mezclar íntegramente dentro de los auriculares activando el modo Split Cue o jugando con la perilla Cue/Master Mix para escuchar la pista entrante y la mezcla saliente sin depender del sonido externo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si bajo el Master Level a cero se sigue oyendo la música por el Booth Out?",
+      "answer": "En la mayoría de mesas profesionales (como Pioneer DJ DJM-A9, XDJ-RX3 o Allen & Heath Xone:96), el Booth Out toma la señal antes del potenciómetro Master (pre-master), por lo que puedes bajar el Master de la pista a cero y seguir escuchando por el Booth. No obstante, algunos modelos económicos vinculan el Booth después del Master; compruébalo en tu equipo antes de un bolo."
+    },
+    {
+      "question": "¿Conviene conectar el monitor de cabina en estéreo o en mono?",
+      "answer": "Si llevas dos monitores (izquierdo y derecho a ambos lados de la cabina), conéctalos en estéreo. Si solo dispones de un único monitor de cabina —algo muy común en bares y bodas—, activa la opción Booth Mono en los ajustes Utility de tu mesa o utiliza un cable sumador/entrada mono para no perder la mitad de los efectos panorámicos de las canciones."
+    },
+    {
+      "question": "¿Puedo grabar mi sesión desde la salida Booth Out?",
+      "answer": "No es recomendable, porque cada vez que subas o bajes el volumen de tus monitores de cabina con la perilla Booth Level estarás subiendo o bajando el volumen de tu grabación. Usa siempre la salida Rec Out (nivel fijo) o Master 2."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

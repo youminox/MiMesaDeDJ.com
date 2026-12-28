@@ -1,0 +1,182 @@
+{
+  "id": 232,
+  "slug": "cuando-cambiar-la-aguja-de-tu-giradiscos-dj-senales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cuándo Cambiar la Aguja de tu Giradiscos DJ: 6 Señales Claras",
+  "metaDescription": "Horas reales de vida útil (500–800 h), pérdida de agudos, sibilancia en voces y cómo una aguja gastada destruye los surcos de tus vinilos.",
+  "primaryKeyword": "cuando cambiar aguja giradiscos dj",
+  "secondaryKeywords": [
+    "cuando cambiar aguja giradiscos dj guia",
+    "cuando cambiar aguja giradiscos dj paso a paso",
+    "cuando cambiar aguja giradiscos dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver cuando cambiar aguja giradiscos dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Ortofon Concorde MKII Mix"
+  ],
+  "gearSpecBadge": {
+    "category": "Mantenimiento de Cápsulas y Agujas DJ",
+    "connectivity": "Montura SME / Ortofon Concorde y cabezal estándar 1/2\"",
+    "softwareOrFormat": "Vinilo analógico y Timecode DVS (Serato / Rekordbox / Traktor)",
+    "idealVenue": "Cabinas de vinilo, scratch, DVS y escucha en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1210,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una aguja esférica de DJ suele durar entre 500 y 800 horas de reproducción real (algo menos si practicas scratch intensivo). Debes cambiarla en cuanto notes seis señales claras: pérdida de brillo en los agudos, sibilancia áspera en las 'S' vocales, saltos de surco sin motivo aparente, ruido de fondo creciente en zonas silenciosas, señal DVS inestable en pantalla o un aspecto achatado al mirarla con lupa.",
+  "products": [
+    {
+      "name": "Ortofon Concorde MKII Mix (Cápsula + Aguja o Repuesto Stylus)",
+      "badge": "Estándar Versátil de Cabina",
+      "bestFor": "DJs que alternan mezcla de vinilo tradicional, sesiones en bar y código de tiempo DVS",
+      "priceRange": "95 - 115 € (cápsula) / 35 - 45 € (aguja) / $109 / $45",
+      "keySpecs": [
+        "Punta esférica robusta diseñada para back-cueing y mezcla continua",
+        "Voltaje de salida sólido de 6 mV para previos phono y tarjetas DVS",
+        "Fuerza de apoyo recomendada de 3,0 gramos (rango 2–4 g)",
+        "Cuerpo ancho táctil con recorte frontal para ver el surco con facilidad"
+      ],
+      "pros": [
+        "Sustitución de la punta (stylus) en cinco segundos tirando hacia delante",
+        "Buen equilibrio entre fidelidad sonora, tracción firme y desgaste moderado del vinilo"
+      ],
+      "cons": [
+        "Para turntablism extremo y saltos agresivos es preferible la versión Scratch o Club"
+      ],
+      "analysis": "La Ortofon Concorde MKII Mix es la referencia más equilibrada cuando llega el momento de renovar tu juego de agujas. Su diamante esférico aguanta horas de back-cueing sin castigar en exceso tus discos más queridos, y su salida de 6 mV ofrece una lectura limpia tanto en mesas analógicas como en sistemas DVS de Serato o Rekordbox.",
+      "queryES": "Ortofon Concorde MKII Mix aguja",
+      "queryUS": "Ortofon Concorde MKII Mix stylus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vida-util-real-en-horas-de-cabina",
+      "heading": "1. Cuántas horas dura realmente una aguja de DJ",
+      "level": 2,
+      "paragraphs": [
+        "La punta de una aguja DJ está tallada en diamante industrial, un material durísimo que aun así se desgasta por la fricción continua contra las paredes de PVC del vinilo y las micro partículas de polvo atrapadas en el surco. En condiciones normales de mezcla limpia con fuerza de apoyo correcta (alrededor de 3 gramos), una aguja esférica ofrece entre 500 y 800 horas de uso fiable.",
+        "Si pinchas una hora al día en casa, una aguja te durará alrededor de un año y medio o dos años. Sin embargo, si haces sesiones de cuatro horas todos los fines de semana o practicas scratch y back-cueing constante sobre el primer compás, la vida útil cae fácilmente a 300–400 horas. Pasado ese umbral, las caras redondeadas del diamante se aplanan formando filos cortantes."
+      ],
+      "bullets": [
+        "Alargar el cambio de una aguja de 40 € acaba arruinando irremediablemente discos de vinilo que cuestan 25 o 30 € cada uno.",
+        "Una vez que un diamante desgastado talla el surco, ningún repuesto nuevo podrá devolver el sonido original a ese disco."
+      ]
+    },
+    {
+      "id": "seis-senales-de-que-toca-cambiar-la-aguja",
+      "heading": "2. Las 6 señales inequívocas de desgaste en tu aguja",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta tener un microscopio de laboratorio para saber que tu aguja ha llegado al final de su vida útil. Tu oído y el comportamiento del brazo sobre el disco te avisan con claridad si prestas atención a estos síntomas:"
+      ],
+      "table": {
+        "caption": "Guía de diagnóstico para agujas de giradiscos DJ",
+        "headers": [
+          "Señal observada",
+          "Causa física en el diamante",
+          "Comprobación rápida",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Pérdida de agudos y brillo",
+            "Punta achatada que no sigue curvas rápidas",
+            "Compara con un disco recién limpiado",
+            "Sustituir stylus de inmediato"
+          ],
+          [
+            "Sibilancia áspera ('S' distorsionada)",
+            "Mala lectura en frecuencias de 5–9 kHz",
+            "Escucha pistas vocales cerca del centro del disco",
+            "Revisar peso y cambiar aguja"
+          ],
+          [
+            "Saltos frecuentes sin golpes",
+            "Pérdida de geometría en la punta",
+            "Descarta vibración de mesa o antiskating",
+            "Cambiar stylus"
+          ],
+          [
+            "Ruido de fondo / chasquidos altos",
+            "Bordes afilados rozando paredes del surco",
+            "Prueba en las pausas entre canciones",
+            "Limpiar o sustituir aguja"
+          ],
+          [
+            "Onda DVS ovalada o irregular",
+            "Lectura asimétrica L/R del código de tiempo",
+            "Mira el osciloscopio en Serato o Rekordbox",
+            "Limpiar pines y cambiar stylus"
+          ],
+          [
+            "Punta doblada o muy sucia",
+            "Golpe accidental sobre el plato o pelusa pegada",
+            "Observa el cantiléver de frente y perfil",
+            "Si está doblado, cambiar al instante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-dano-invisible-sobre-tus-vinilos",
+      "heading": "3. Cómo una aguja gastada destruye los surcos de tus discos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una aguja es nueva, su punta es perfectamente lisa y se apoya con suavidad en las dos paredes inclinadas en V del surco. Al desgastarse, las zonas de contacto se aplanan formando dos aristas vivas a ambos lados. En lugar de deslizarse sobre el vinilo, esas aristas actúan como un pequeño cincel microscópico.",
+        "Cada vez que pasas una aguja gastada por tu disco favorito, especialmente en los surcos interiores cercanos a la etiqueta donde la velocidad lineal es menor y las curvas son más cerradas, el diamante va arrancando microvirutas de las frecuencias agudas. Si ves un polvillo blanco acumulado alrededor de la punta tras reproducir un disco limpio, es una señal crítica de que estás fresando el vinilo."
+      ],
+      "callout": {
+        "label": "No compenses una aguja vieja subiendo el peso",
+        "text": "Si notas que la aguja empieza a saltar o distorsionar, nunca añadas más gramos al contrapeso ni pegues una moneda sobre el cabezal para forzarla a quedarse en el surco. Eso solo acelera la destrucción del disco; la única solución sana es cambiar el stylus."
+      }
+    },
+    {
+      "id": "aguja-gastada-vs-aguja-sucia",
+      "heading": "4. Cómo distinguir una aguja gastada de una aguja simplemente sucia",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en un repuesto nuevo, asegúrate de que el problema no sea una simple bola de pelusa adherida con electricidad estática. En cabinas de bares o casas con polvo es muy habitual que la suciedad de los surcos se acumule justo debajo del diamante, levantando la aguja y provocando un sonido apagado y saltos constantes.",
+        "Utiliza un cepillo específico de cerdas de carbono para agujas pasándolo siempre de atrás hacia delante (en el mismo sentido en que gira el disco, nunca de lado a lado para no arrancar el cantiléver). Si tras limpiarla a fondo el sonido vuelve a ser cristalino y el osciloscopio DVS recupera su círculo perfecto, tu aguja todavía tiene vida por delante."
+      ]
+    },
+    {
+      "id": "que-repuesto-elegir-segun-tu-estilo",
+      "heading": "5. Qué tipo de punta elegir al renovar tu juego",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de comprar el recambio, verás que existen dos geometrías principales: esférica (spherical) y elíptica (elliptical). Para prácticamente cualquier DJ que haga mezcla beatmatching manual, back-cueing o scratch, la punta esférica es la opción correcta porque ofrece menor desgaste cuando el disco gira hacia atrás y aguanta mejor las sacudidas.",
+        "Las agujas elípticas (como algunas versiones Club o Hi-Fi) penetran más profundo en el surco y extraen un detalle superior en agudos, pero exigen no hacer scratch agresivo ni retrocesos bruscos repetidos. Sea cual sea tu elección, recuerda cambiar el par completo si notas desgaste en ambos platos para mantener el mismo nivel de salida y tono en los dos canales de tu mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar agujas de una marca distinta en mi cápsula Ortofon Concorde?",
+      "answer": "En la mayoría de casos no es recomendable ni encaja bien. Respeta el ecosistema de tu cápsula (por ejemplo, agujas MKII en cuerpos Concorde MKII) para garantizar que la suspensión interna y los imanes trabajen alineados."
+    },
+    {
+      "question": "¿Las agujas usadas con vinilos Timecode DVS duran lo mismo?",
+      "answer": "Suelen durar un poco menos en uso intensivo porque el tono continuo de 1 kHz / 2 kHz de los discos DVS es muy exigente y el back-cueing constante desgasta la punta. A cambio, el software te avisa visualmente si la señal pierde calidad."
+    },
+    {
+      "question": "¿Puedo limpiar la aguja con el dedo o soplando?",
+      "answer": "Evita tocarla con los dedos porque la grasa natural de la piel atrapa más polvo sobre el diamante, y al soplar puedes humedecer los contactos. Usa siempre un cepillo seco específico para agujas o un gel limpiador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": 140,
+  "slug": "como-evitar-acoples-y-vibraciones-giradiscos-en-cabina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cómo Evitar Acoples de Graves (Feedback) y Vibraciones en Giradiscos",
+  "metaDescription": "Técnicas probadas en cabina: aislamiento con patas absorbentes, ubicación respecto a subwoofers y base pesada para que los platos no retumben.",
+  "primaryKeyword": "evitar vibraciones acoples giradiscos dj",
+  "secondaryKeywords": [
+    "evitar vibraciones acoples giradiscos dj guia",
+    "evitar vibraciones acoples giradiscos dj paso a paso",
+    "evitar vibraciones acoples giradiscos dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver evitar vibraciones acoples giradiscos dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ PLX-1000"
+  ],
+  "gearSpecBadge": {
+    "category": "Aislamiento Acústico y Mecánico en Cabina",
+    "connectivity": "Phono RCA con toma de tierra (GND)",
+    "softwareOrFormat": "Vinilo tradicional y sistemas DVS (Serato / Traktor / Rekordbox)",
+    "idealVenue": "Clubs con subwoofers potentes, tarimas de madera y cabinas móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ],
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar acoples de graves (feedback) y saltos de aguja en cabina, debes desacoplar mecánicamente el giradiscos de la mesa usando una base pesada de hormigón o granito sobre espuma de alta densidad, alejar los platos de la línea directa de los subwoofers y activar el filtro subsónico o paso alto en el sistema PA. La combinación de masa inercial y absorción elástica corta la retroalimentación entre los 35 y 90 Hz.",
+  "products": [
+    {
+      "name": "Pioneer DJ PLX-1000",
+      "badge": "Chasis de Alto Aislamiento",
+      "bestFor": "Cabinas de club con subwoofers cercanos donde un plato ligero sufriría acoples inmediatos",
+      "priceRange": "690 - 750 € / $699 - $749",
+      "keySpecs": [
+        "Chasis superior de zinc fundido a presión combinado con base de resina de 8 mm y goma antivibración",
+        "Peso total de 14,6 kg que aporta gran inercia frente a resonancias de tarima",
+        "Brazo en S con tubería aislada internamente mediante goma para amortiguar vibraciones",
+        "Alto par de arranque (4,5 kgf·cm) y rango de pitch conmutable ±8 %, ±16 % y ±50 %"
+      ],
+      "pros": [
+        "Uno de los mejores aislamientos internos del mercado en giradiscos actuales",
+        "Cables RCA y de corriente desmontables para mantenimiento limpio en cabina"
+      ],
+      "cons": [
+        "No incluye cápsula ni aguja de serie; requiere añadir cartucho DJ aparte"
+      ],
+      "analysis": "Cuando pinchas en salas con presión sonora alta, la masa y la construcción interna del giradiscos marcan la diferencia entre una sesión fluida y un zumbido constante en graves. El Pioneer DJ PLX-1000 destaca precisamente por su estructura multicapa de zinc, resina y goma interna en el brazo, heredando la filosofía de aislamiento del mítico Technics SL-1200MK2 para resistir mejor la cercanía de los monitores de cabina.",
+      "queryES": "Pioneer DJ PLX 1000 giradiscos",
+      "queryUS": "Pioneer DJ PLX 1000 turntable"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-produce-el-feedback-en-giradiscos",
+      "heading": "1. Por qué se acoplan los giradiscos en frecuencias graves",
+      "level": 2,
+      "paragraphs": [
+        "Un giradiscos es, en esencia, un micrófono mecánico extremadamente sensible. La aguja traduce cualquier microdesplazamiento entre el vinilo y el brazo en señal eléctrica que la etapa Phono amplifica cientos de veces. Cuando los subwoofers del club o los monitores de cabina emiten ondas de baja frecuencia, hacen vibrar tanto el aire como la estructura de la mesa.",
+        "Esa vibración vuelve a entrar por las patas del plato, alcanza la cápsula y regresa al amplificador formando un bucle cerrado. El resultado es un zumbido grave continuo (normalmente entre 40 Hz y 100 Hz) que ensucia la mezcla, dispara los limitadores del equipo PA y puede llegar a dañar los altavoces si no bajas el volumen a tiempo."
+      ],
+      "bullets": [
+        "Acoplamiento estructural: la vibración viaja por el suelo, la tarima hueca y la mesa hasta las patas.",
+        "Acoplamiento aéreo: la presión acústica directa de subwoofers o monitores hace resonar el chasis o la tapa.",
+        "En sistemas DVS (código de tiempo), la vibración también provoca fluctuaciones de BPM o pérdida de señal."
+      ]
+    },
+    {
+      "id": "metodo-del-bloque-pesado-y-espuma",
+      "heading": "2. El método clásico de cabina: masa pesada + material elástico",
+      "level": 2,
+      "paragraphs": [
+        "El truco más efectivo y económico que utilizan los técnicos de clubs y festivales consiste en combinar dos capas con propiedades físicas opuestas debajo de cada giradiscos. Primero se coloca un material blando y elástico (espuma acústica de alta densidad, bloques de goma o pelotas de tenis cortadas por la mitad dentro de tapones) directamente sobre la mesa de la cabina.",
+        "Encima de esa capa elástica se apoya una losa pesada e inerte, como una baldosa de hormigón, granito o mármol de al menos 3 o 4 centímetros de grosor. Sobre la losa descansa el giradiscos. La espuma absorbe las vibraciones de media frecuencia y la gran masa de la piedra impide que los subgraves muevan el conjunto."
+      ]
+    },
+    {
+      "id": "soluciones-de-aislamiento-comparadas",
+      "heading": "3. Comparativa de soluciones de aislamiento según el entorno",
+      "level": 2,
+      "paragraphs": [
+        "No todas las cabinas permiten cargar losas de piedra, especialmente si trabajas como DJ móvil o pinchas en bares con mesas estrechas. A continuación tienes una referencia real de eficacia y portabilidad para elegir el sistema que mejor se adapta a tu montaje."
+      ],
+      "table": {
+        "caption": "Eficacia de distintos sistemas antivibración para cabinas con vinilo",
+        "headers": [
+          "Solución",
+          "Frecuencias que atenúa",
+          "Portabilidad",
+          "Coste aprox.",
+          "Escenario ideal"
+        ],
+        "rows": [
+          [
+            "Losa de hormigón/granito + espuma alta densidad",
+            "Muy alta (35 - 120 Hz)",
+            "Baja (instalación fija)",
+            "15 - 30 €",
+            "Clubs fijos, tarimas huecas y estudios"
+          ],
+          [
+            "Plataformas de aislamiento (ej. IsoAcoustics / Isonoe)",
+            "Alta (45 - 150 Hz)",
+            "Alta (cabe en mochila)",
+            "90 - 180 €",
+            "DJs móviles y giras en clubs variables"
+          ],
+          [
+            "Patas de goma tipo Sorbothane o Freefloat",
+            "Media-Alta (60 - 200 Hz)",
+            "Muy alta",
+            "40 - 70 €",
+            "Bares medianos y mesas de madera rígidas"
+          ],
+          [
+            "Solo alfombrilla de goma fina bajo el plato",
+            "Baja (solo > 150 Hz)",
+            "Muy alta",
+            "10 - 20 €",
+            "Uso doméstico a volumen moderado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ubicacion-subwoofers-y-monitores-cabina",
+      "heading": "4. Dónde colocar los platos respecto a subwoofers y monitores",
+      "level": 2,
+      "paragraphs": [
+        "Nunca apoyes un monitor de cabina o un altavoz sobre la misma mesa o estructura metálica donde están los giradiscos. Aunque el monitor sea de solo 8 pulgadas, la energía mecánica transmitida por el tablero llegará directa a la aguja. Usa siempre soportes de suelo independientes o brazos anclados a la pared.",
+        "Respecto a los subwoofers de pista, evita colocarlos justo debajo de la cabina. Si el diseño del local obliga a tenerlos cerca, desacopla los platos con losa pesada y aplica un filtro paso alto (High Pass Filter) en los monitores de cabina alrededor de 70 u 80 Hz; en cabina necesitas nitidez en medios y bombos definidos para cuadrar, no subgraves retumbando a 40 Hz junto al brazo."
+      ],
+      "callout": {
+        "label": "Error frecuente con la tapa guardapolvos",
+        "text": "Retira siempre la tapa acrílica de los giradiscos mientras pinchas en un evento. Dejarla abierta actúa como una vela parabólica que recoge la presión sonora de la pista y la canaliza directamente hacia la cápsula, multiplicando el riesgo de acople."
+      }
+    },
+    {
+      "id": "ajustes-de-brazo-capsula-y-cableado",
+      "heading": "5. Ajustes de brazo, cápsula y filtro subsónico en la mesa",
+      "level": 2,
+      "paragraphs": [
+        "Una fuerza de apoyo demasiado baja hace que la aguja pierda contacto con el surco ante cualquier sacudida del suelo. Verifica las especificaciones de tu cápsula DJ (habitualmente entre 3 y 4 gramos en modelos tipo Ortofon Concorde o Shure) y ajusta el contrapeso en el rango óptimo recomendado por el fabricante.",
+        "Por último, comprueba que la mesa de mezclas o el procesador PA disponga de filtro subsónico a 25–30 Hz para cortar frecuencias inaudibles que solo consumen energía del amplificador. Si trabajas con control horario DVS y notas que el acople distorsiona la onda de código de tiempo, revisa también la toma de tierra (GND) y asegúrate de que los conectores RCA estén firmes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las hueveras de cartón o espuma fina debajo del giradiscos?",
+      "answer": "No para graves. El cartón fino o la espuma blanda convencional solo absorben vibraciones agudas, pero se aplastan bajo los 12 o 15 kg de un giradiscos profesional y transmiten intactas las ondas de 40 a 90 Hz. Necesitas elastómeros densos (goma de neopreno, Sorbothane) o cámaras de aire combinadas con masa."
+    },
+    {
+      "question": "¿Por qué me saltan las agujas aunque no haya acople audible?",
+      "answer": "Cuando la cabina está montada sobre una tarima de madera hueca sin refuerzo central, el propio peso de la gente bailando o el paso del DJ hace flexar el suelo y provoca saltos físicos de aguja. En esos casos, además de aislar los platos, conviene subir ligeramente la fuerza de apoyo dentro del límite seguro de la cápsula."
+    },
+    {
+      "question": "¿Los giradiscos de gama económica se acoplan más que un PLX-1000 o Technics SL-1200?",
+      "answer": "Sí. Los platos económicos suelen tener chasis de plástico ligero y hueco que entra en resonancia con mucha facilidad frente a un subwoofer. Modelos pesados de entre 11 y 15 kg con bases de goma y metal amortiguado resisten mucha más presión sonora antes de empezar a retumbar."
+    }
+  ]
+}

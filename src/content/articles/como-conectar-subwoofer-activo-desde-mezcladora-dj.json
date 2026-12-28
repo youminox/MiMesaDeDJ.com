@@ -1,0 +1,199 @@
+{
+  "id": 269,
+  "slug": "como-conectar-subwoofer-activo-desde-mezcladora-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Conectar un Subwoofer Activo y Dos Tops PA Desde tu Cabina DJ",
+  "metaDescription": "Flujo correcto usando el crossover integrado del subwoofer (Master -> Sub In -> High-Pass Out -> Tops) para multiplicar la claridad y pegada.",
+  "primaryKeyword": "conectar subwoofer activo mezcladora dj",
+  "secondaryKeywords": [
+    "conectar subwoofer activo mezcladora dj guia",
+    "conectar subwoofer activo mezcladora dj paso a paso",
+    "conectar subwoofer activo mezcladora dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver conectar subwoofer activo mezcladora dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Electro-Voice ZLX-12P-G2",
+    "Cordial cable XLR"
+  ],
+  "gearSpecBadge": {
+    "category": "Conexión de Sonido PA 2.1 / 2.2",
+    "connectivity": "Cables XLR balanceados (Master L/R -> Sub In -> High-Pass Out -> Tops)",
+    "softwareOrFormat": "Crossover activo integrado (80 Hz - 120 Hz)",
+    "idealVenue": "Bodas, fiestas privadas, salas medianas y eventos móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma correcta de conectar un subwoofer activo y dos altavoces PA desde tu mezcladora DJ es enviar las salidas Master L y R en XLR balanceado hacia las entradas Input A/B del subwoofer, y desde sus salidas con filtro paso alto (High-Pass Out) subir hacia cada altavoz superior. Así el crossover interno separa las frecuencias, evitando que los tops reproduzcan subgraves innecesarios.",
+  "products": [
+    {
+      "name": "Cordial cable XLR",
+      "badge": "Cableado Profesional Recomendado",
+      "bestFor": "Tiradas largas desde cabina DJ hasta subwoofers y cajas PA sin ruidos ni interferencias",
+      "priceRange": "18 - 28 € / $20 - $32",
+      "keySpecs": [
+        "Conectores XLR macho a hembra Neutrik de alta retención mecánica",
+        "Conductor de cobre libre de oxígeno (OFC) apantallado en espiral",
+        "Señal balanceada inmune a zumbidos de red eléctrica o cables de iluminación DMX",
+        "Disponible en longitudes de 3 m, 5 m y 10 m con cubierta flexible"
+      ],
+      "pros": [
+        "Cero pérdidas de señal o chasquidos al mover la cabina",
+        "Conectores metálicos duraderos que no se atascan en los altavoces"
+      ],
+      "cons": [
+        "Ligeramente más caro que cables genéricos sin marca, aunque dura años"
+      ],
+      "analysis": "Al cablear un sistema con subwoofer activo y dos tops necesitas al menos cuatro cables XLR balanceados: dos desde la mesa al subwoofer y dos desde el subwoofer hasta los altavoces en trípode. Usar cables con conectores Neutrik como los de Cordial evita cortes intermitentes por vibraciones del propio subgrave y protege tus etapas contra falsos contactos.",
+      "queryES": "Cordial cable XLR Neutrik microfono altavoz",
+      "queryUS": "XLR cable Neutrik balanced PA"
+    },
+    {
+      "name": "Electro-Voice ZLX-12P-G2",
+      "badge": "Top PA Ideal con Subwoofer",
+      "bestFor": "Pareja de satélites de 12 pulgadas con DSP optimizado para trabajar cortados a 100 Hz",
+      "priceRange": "520 - 590 € / $549 - $599",
+      "keySpecs": [
+        "Woofer de 12 pulgadas con DSP integrado y presets específicos para subwoofer",
+        "Doble entrada combo XLR/TRS y salida XLR Link para encadenado",
+        "SPL máximo de 127 dB con gran claridad en voces y medios",
+        "Peso ligero de 14,8 kg fácil de montar en barra sobre el subwoofer"
+      ],
+      "pros": [
+        "Su DSP interno incluye ajustes exactos de corte para subwoofers de 15\" y 18\"",
+        "Gana muchísimo margen dinámico cuando se descarga de los graves"
+      ],
+      "cons": [
+        "Para eventos de más de 120 personas en exterior es recomendable acompañarlo de al menos un sub de 18\""
+      ],
+      "analysis": "El Electro-Voice ZLX-12P-G2 muestra todo su potencial cuando se empareja con un subwoofer activo. Al activar el filtro paso alto en el subwoofer o seleccionar el preset de corte en el propio altavoz, el cono de 12 pulgadas deja de desperdiciar energía en frecuencias de 45 a 90 Hz y proyecta las voces y bombos con mucha mayor pegada.",
+      "queryES": "Electro Voice ZLX 12P G2",
+      "queryUS": "Electro Voice ZLX 12P G2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flujo-senal-correcto-crossover",
+      "heading": "1. El flujo de señal paso a paso: Master -> Sub In -> High-Pass Out -> Tops",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs principiantes cometen el error de conectar los altavoces superiores a la salida Master XLR de la mesa y el subwoofer a la salida Booth o RCA, o bien encadenar el audio primero por los tops y luego al subwoofer en modo Thru sin filtro. Aunque suene fuerte, ese método provoca que los tops y el subwoofer reproduzcan las mismas frecuencias graves al mismo tiempo, generando cancelaciones de fase y distorsión temprana.",
+        "La conexión profesional utiliza el filtro divisor de frecuencias (crossover) que casi todos los subwoofers activos modernos integran en su panel trasero. Envías dos cables XLR desde el Master L y R de tu mezcladora o controladora hacia las entradas Input A y Input B del subwoofer. Luego, sacas dos cables desde las salidas marcadas como High-Pass Out (o X-Over Out) hacia cada altavoz superior."
+      ],
+      "bullets": [
+        "Paso 1: Salida Master L/R (XLR) de la mezcladora -> Entradas L/R del Subwoofer.",
+        "Paso 2: Salidas High-Pass Out L/R del Subwoofer -> Entradas de los Tops L/R.",
+        "Paso 3: Si usas dos subwoofers, envía Master L al Sub Izquierdo y Master R al Sub Derecho."
+      ]
+    },
+    {
+      "id": "high-pass-out-vs-thru",
+      "heading": "2. Diferencia crítica entre la salida High-Pass Out y la salida Thru/Link",
+      "level": 2,
+      "paragraphs": [
+        "Al mirar la parte trasera de un subwoofer activo verás a menudo un selector o dos parejas de conectores XLR etiquetados como Link/Thru y High-Pass (o HPF). La salida Thru o Link entrega exactamente la misma señal completa de rango entero que entró desde tu mesa, sin filtrar nada. Solo debes usarla si vas a encadenar un segundo subwoofer en paralelo.",
+        "En cambio, la salida High-Pass Out recorta todas las frecuencias por debajo del punto de cruce (normalmente 80 Hz, 100 Hz o 120 Hz) antes de enviar el audio a los altavoces superiores. Al liberar a los tops de tener que mover el aire de los subgraves, sus amplificadores trabajan mucho más frescos, soportan más volumen sin encender el LED de Limit y reproducen las voces con una limpieza espectacular."
+      ],
+      "callout": {
+        "label": "No apliques doble filtro paso alto",
+        "text": "Si ya estás sacando la señal filtrada desde la salida High-Pass Out del subwoofer a 100 Hz, deja el interruptor de tus altavoces superiores en modo Full Range / Music. Si activas también el filtro paso alto en el DSP del top, sumarás dos cortes y crearás un hueco audible en los medios-graves."
+      }
+    },
+    {
+      "id": "ajustes-crossover-fase-ganancia",
+      "heading": "3. Cómo ajustar la frecuencia de corte, la fase (0°/180°) y el volumen",
+      "level": 2,
+      "paragraphs": [
+        "La frecuencia de cruce ideal depende del tamaño de tus altavoces superiores. Si acompañas el subwoofer con tops de 10 o 12 pulgadas, fija el crossover en 100 Hz (o entre 95 y 110 Hz); si tus tops son de 15 pulgadas, puedes bajar el corte a 80 Hz para aprovechar su mayor cono en la zona de pegada del bombo.",
+        "Después, revisa el interruptor de polaridad o fase (0° / 180°) en el subwoofer. Pon un tema con un bombo constante a volumen medio, colócate en el centro de la pista y pídele a alguien que conmute entre 0° y 180° (o hazlo desde la app si el sub tiene DSP). Quédate con la posición en la que los graves suenen más llenos, sólidos y presentes en el pecho; la posición contraria suele sonar hueca por cancelación."
+      ]
+    },
+    {
+      "id": "tabla-configuraciones-pa",
+      "heading": "4. Tabla de referencia rápida según tu combinación de altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume la configuración recomendada de frecuencia de corte y cableado para los montajes más habituales en eventos móviles y salas."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de crossover y balance de ganancia para sistemas 2.1 y 2.2",
+        "headers": [
+          "Configuración",
+          "Corte Crossover",
+          "Cableado desde Mesa",
+          "Ajuste de Nivel Sub vs Tops",
+          "Aforo aproximado"
+        ],
+        "rows": [
+          [
+            "2x Tops 10\" + 1x Sub 15\"",
+            "100 Hz - 110 Hz",
+            "Master L/R -> Sub -> HPF Out a Tops",
+            "Tops a las 12h / Sub entre 12h y 1h",
+            "80 - 120 personas"
+          ],
+          [
+            "2x Tops 12\" + 1x Sub 18\"",
+            "90 Hz - 100 Hz",
+            "Master L/R -> Sub -> HPF Out a Tops",
+            "Tops a las 12h / Sub a las 12h",
+            "120 - 180 personas"
+          ],
+          [
+            "2x Tops 12\" + 2x Sub 18\"",
+            "90 Hz - 100 Hz",
+            "Master L -> Sub L -> Top L (ídem R)",
+            "Tops a las 12h / Subs a las 11h-12h",
+            "200 - 300 personas"
+          ],
+          [
+            "2x Tops 15\" + 1x Sub 18\"",
+            "80 Hz",
+            "Master L/R -> Sub -> HPF Out a Tops",
+            "Tops a las 12h / Sub a las 12h",
+            "150 - 220 personas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "orden-encendido-y-controladora-rca",
+      "heading": "5. Qué hacer si tu controladora solo tiene salida RCA y orden de encendido",
+      "level": 2,
+      "paragraphs": [
+        "Si pinchas con una controladora básica que únicamente ofrece salidas RCA (como una Pioneer DDJ-FLX4), no conectes un cable RCA de 10 metros directamente al subwoofer porque recogerá zumbidos eléctricos. En su lugar, pasa la señal primero por una caja de inyección directa (DI Box) estéreo o por una pequeña mesa de mezclas auxiliar junto a tu cabina para convertirla en señal XLR balanceada.",
+        "Por último, respeta siempre el orden de encendido y apagado para proteger los altavoces: enciende primero la controladora y la mezcladora, después los tops y por último el subwoofer. Al terminar la fiesta, apaga primero el subwoofer, luego los tops y al final tu equipo de cabina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar solo un cable Mono desde la mezcladora si tengo un único subwoofer?",
+      "answer": "No es recomendable enviar solo el canal izquierdo (L) porque perderías los graves que estén paneados o masterizados en el canal derecho. Si tu subwoofer tiene dos entradas (L y R), conecta ambos cables Master L y R desde la mesa para que el subwoofer sume los dos canales internamente antes de enviarlos por separado a los tops."
+    },
+    {
+      "question": "¿Es mejor poner los dos subwoofers juntos en el centro o uno debajo de cada top?",
+      "answer": "Acústicamente, colocar los dos subwoofers juntos en el centro pegados frente a la cabina (acoplamiento mutuo) suma hasta +3 o +6 dB extra de presión sonora y evita zonas muertas de graves por la pista. Si prefieres estética simétrica con barras de distancia para los tops, asegúrate de mantenerlos a menos de 2 metros entre sí si es posible."
+    },
+    {
+      "question": "¿Qué pasa si mi subwoofer antiguo solo tiene salidas Thru sin filtro High-Pass?",
+      "answer": "En ese caso activa el filtro paso alto (HPF o modo Sub) directamente en el menú DSP de tus altavoces superiores si cuentan con él, normalmente a 100 Hz. Si ni el subwoofer ni los tops tienen filtro paso alto, necesitarás un crossover externo en rack (como un dbx 223xs) entre la mesa y los altavoces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

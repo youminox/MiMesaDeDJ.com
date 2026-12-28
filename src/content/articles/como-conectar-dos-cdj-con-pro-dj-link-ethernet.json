@@ -1,0 +1,169 @@
+{
+  "id": 112,
+  "slug": "como-conectar-dos-cdj-con-pro-dj-link-ethernet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-autonomos-reproductores",
+  "title": "Cómo Conectar Reproductores con Pro DJ Link y Switch Ethernet",
+  "metaDescription": "Comparte un único pendrive USB entre 2 o 4 reproductores, sincroniza Quantize/Beat Sync con la mezcladora y elige un switch Gigabit fiable.",
+  "primaryKeyword": "como conectar pro dj link ethernet",
+  "secondaryKeywords": [
+    "como conectar pro dj link ethernet guia",
+    "como conectar pro dj link ethernet paso a paso",
+    "como conectar pro dj link ethernet dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver como conectar pro dj link ethernet en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ CDJ-3000"
+  ],
+  "gearSpecBadge": {
+    "category": "Redes y Cabina Pro DJ Link",
+    "connectivity": "Ethernet RJ45 (Cat5e/Cat6), Switch Gigabit no gestionado",
+    "softwareOrFormat": "Rekordbox Export, Pro DJ Link, Beat Sync, Quantize",
+    "idealVenue": "Cabinas de club, festivales y sets B2B con 2 a 4 reproductores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1397,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar dos CDJ mediante Pro DJ Link basta un cable Ethernet RJ45 directo entre los puertos LINK de ambos reproductores. Si quieres enlazar tres o cuatro reproductores junto con la mesa de mezclas (como una DJM-A9 o DJM-900NXS2) y un portátil, debes conectar todos los equipos en estrella a un switch Ethernet Gigabit no gestionado usando cables Cat5e o Cat6 apantallados.",
+  "products": [
+    {
+      "name": "Pioneer DJ CDJ-3000",
+      "badge": "Referencia Estándar Pro DJ Link",
+      "bestFor": "Cabinas de club y DJs que exigen Gigabit Pro DJ Link, Key Sync y streaming de formas de onda sin lag",
+      "priceRange": "2.499 - 2.599 € / $2.549 - $2.699",
+      "keySpecs": [
+        "Puerto Gigabit Ethernet (1000 Mbps) compatible con hasta 6 unidades en red Pro DJ Link",
+        "Carga ultrarrápida de pistas, formas de onda 3Band y Touch Preview desde USB compartidos",
+        "Sincronización de fase, Beat Sync y Key Sync en red con mesas DJM compatibles",
+        "Salida digital coaxial S/PDIF de 24 bits / 96 kHz y salida analógica RCA"
+      ],
+      "pros": [
+        "Red Gigabit capaz de transmitir audio en vista previa (Touch Preview) mientras otro DJ pincha",
+        "Iluminación de estado On-Air en el aro del jog cuando se enlaza con mesas DJM vía LAN"
+      ],
+      "cons": [
+        "Requiere un switch Gigabit para aprovechar la velocidad máxima cuando conectas 3 o más equipos"
+      ],
+      "analysis": "El Pioneer DJ CDJ-3000 dio el salto definitivo a la red Gigabit Ethernet dentro del ecosistema Pro DJ Link, ampliando el límite clásico de cuatro a seis reproductores conectados simultáneamente. En la práctica, esto permite que un solo pendrive USB o tarjeta SD alimente toda la cabina con tiempos de carga casi instantáneos, incluso cuando varios decks leen formas de onda de alta resolución o utilizan Touch Preview para preescuchar temas por auriculares sin cargarlos en el plato. Al enlazarlo también con una mezcladora compatible como la DJM-A9, el sistema envía información de Beat Grid para sincronizar efectos de tiempo, activa el aviso luminoso On-Air en el plato que está sonando en pista y coordina visuales DMX externos.",
+      "queryES": "Pioneer DJ CDJ-3000",
+      "queryUS": "Pioneer DJ CDJ-3000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "conexion-directa-2-reproductores",
+      "heading": "1. Conexión directa entre dos reproductores (sin switch)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu cabina consta únicamente de dos reproductores (por ejemplo, una pareja de CDJ-2000NXS2, CDJ-3000 o XDJ-1000MK2) y no necesitas enlazar la mesa de mezclas ni un portátil por red, no te hace falta ningún switch ni router. Basta con conectar un cable Ethernet estándar directamente desde el puerto LINK trasero del reproductor izquierdo al puerto LINK del reproductor derecho.",
+        "Una vez encendidos ambos equipos, introduce tu pendrive USB o tarjeta SD en uno de ellos y pulsa el botón LINK en la pantalla o panel del reproductor contrario. Verás aparecer el nombre del dispositivo de almacenamiento ajeno y podrás navegar por sus carpetas, listas de reproducción, Hot Cues y formas de onda como si la memoria estuviera conectada localmente."
+      ],
+      "bullets": [
+        "Cable válido: utiliza latiguillos Ethernet Cat5e o Cat6 directos (no hace falta cable cruzado en equipos modernos gracias a Auto-MDIX).",
+        "Player Number: revisa en el menú Utility que un reproductor esté asignado como Player 1 y el otro como Player 2 (o en modo Auto)."
+      ]
+    },
+    {
+      "id": "topologia-estrella-con-switch",
+      "heading": "2. Cómo conectar 3 o 4 reproductores y la mesa con un switch Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto añades un tercer reproductor, quieres conectar la mezcladora (DJM-900NXS2, DJM-V10 o DJM-A9) o deseas pinchar en modo Export directo desde un portátil con Rekordbox, necesitas un switch Ethernet en topología de estrella. Cada equipo lleva su propio cable RJ45 hasta uno de los puertos libres del switch.",
+        "Conectar la mezcladora a la red Pro DJ Link aporta tres ventajas técnicas inmediatas: primero, los efectos Beat FX de la mesa (Echo, Delay, Trans) leen el BPM exacto y la rejilla de fase del reproductor Master; segundo, los aros de los platos cambian a color rojo (On-Air Status) cuando su fader está abierto en la mezcla; y tercero, puedes usar Cue Link para preescuchar pistas directamente desde el navegador de un CDJ-3000."
+      ],
+      "table": {
+        "caption": "Requisitos de red según el tamaño de tu cabina Pro DJ Link",
+        "headers": [
+          "Configuración de cabina",
+          "Dispositivo de red necesario",
+          "Tipo de cable recomendado",
+          "Ventajas desbloqueadas"
+        ],
+        "rows": [
+          [
+            "2 CDJ / XDJ sin mesa en red",
+            "Ninguno (cable directo)",
+            "Cat5e / Cat6 STP (apantallado)",
+            "Compartir 1 USB, Beat Sync y Quantize entre ambos platos"
+          ],
+          [
+            "2 CDJ + Mesa DJM (+ portátil)",
+            "Switch Gigabit 5 puertos no gestionado",
+            "Cat5e / Cat6 STP",
+            "Compartir USB + BPM exacto en Beat FX + aviso On-Air"
+          ],
+          [
+            "4 CDJ + Mesa DJM + Portátil",
+            "Switch Gigabit 8 puertos no gestionado",
+            "Cat6 S/FTP con conectores robustos",
+            "Cabina completa de club, Cue Link y respaldo de red estable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-switch-ethernet-elegir",
+      "heading": "3. Qué switch Ethernet elegir (y cuáles evitar en cabina)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más comunes en cabinas improvisadas es utilizar un switch antiguo de 10/100 Mbps, un router doméstico con DHCP mal configurado o un switch gestionado con funciones de ahorro de energía (Green Ethernet / EEE) agresivas. Si el switch intenta dormir puertos inactivos o ralentiza la negociación de IPs, los reproductores perderán el enlace LINK a mitad de una sesión.",
+        "Compra siempre un switch Gigabit (1000 Mbps) no gestionado (unmanaged), preferiblemente con carcasa metálica para disipar calor y resistir golpes dentro del rack o flightcase. Modelos económicos y fiables de marcas como TP-Link (serie TL-SG105 o TL-SG108) o Netgear (GS105/GS108) funcionan sin configuración previa: enchufar y listo."
+      ],
+      "callout": {
+        "label": "Precaución con el cableado en clubes",
+        "text": "Evita usar cables Ethernet planos baratos sin apantallamiento cerca de regletas de corriente o transformadores de iluminación DMX. El ruido electromagnético puede provocar desconexiones puntuales del Pro DJ Link; usa siempre cable Cat5e o Cat6 apantallado (STP) con pestañas de bloqueo intactas."
+      }
+    },
+    {
+      "id": "problemas-frecuentes-link",
+      "heading": "4. Solución a los fallos habituales: no aparece el USB o falla Beat Sync",
+      "level": 2,
+      "paragraphs": [
+        "Si conectas los cables y el botón LINK no muestra el pendrive del otro reproductor, comprueba primero los LEDs de actividad junto al puerto RJ45 trasero: debe encenderse una luz fija y otra parpadeante. Si no hay luz, cambia el cable o prueba otro puerto del switch. Si hay luz pero no se ven entre sí, verifica que ningún reproductor tenga asignado el mismo Player Number fijo (por ejemplo, dos unidades forzadas en Player 1).",
+        "Cuando conectes un portátil con Rekordbox en modo Export por Ethernet para cargar canciones directamente desde el disco duro del ordenador, recuerda desactivar temporalmente el firewall de Windows o macOS para Rekordbox, y desconectar el Wi-Fi si el ordenador intenta priorizar la red inalámbrica sobre el cable Ethernet."
+      ]
+    },
+    {
+      "id": "consejo-pendrive-respaldo",
+      "heading": "5. Por qué siempre debes llevar dos pendrives aunque uses Pro DJ Link",
+      "level": 2,
+      "paragraphs": [
+        "Aunque compartir un único pendrive mediante Pro DJ Link es comodísimo para no duplicar cambios de última hora, depender de una sola memoria física en directo supone un riesgo innecesario. Si alguien roza el cable de red por detrás de la cabina o un conector RJ45 fatigado hace mal contacto, el reproductor que no tiene el USB insertado entrará en modo Emergency Loop tras reproducir el bloque en memoria.",
+        "La práctica estándar entre residentes y cabezas de cartel es exportar exactamente la misma biblioteca en dos pendrives rápidos (preferiblemente USB 3.2 con buena velocidad de escritura aleatoria). Usa el enlace Pro DJ Link para disfrutar de Beat Sync, Quantize, On-Air y navegación cruzada, pero ten el segundo USB conectado o a mano para reaccionar en segundos si falla la red."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede conectar Pro DJ Link usando un switch normal o hace falta uno de Pioneer DJ?",
+      "answer": "Cualquier switch Gigabit no gestionado estándar (como TP-Link o Netgear de 5 u 8 puertos) funciona perfectamente con Pro DJ Link. No necesitas comprar un switch específico de marca DJ salvo que busques montaje profesional en rack con conectores EtherCON."
+    },
+    {
+      "question": "¿El audio de las canciones viaja por el cable Ethernet Pro DJ Link?",
+      "answer": "No el audio principal hacia la pista. Los cables Ethernet transmiten los datos de los archivos del pendrive hacia el otro reproductor (para que los cargue en su memoria RAM), la información de BPM/rejilla y las preescuchas Touch Preview, pero la salida sonora de cada plato sigue yendo por sus cables RCA o digitales S/PDIF hacia la mesa."
+    },
+    {
+      "question": "¿Cuántos reproductores se pueden conectar como máximo en Pro DJ Link?",
+      "answer": "En la generación clásica (CDJ-2000NXS2, XDJ-1000MK2) el límite es de 4 reproductores más 1 mesa y portátiles. Con la llegada del CDJ-3000 y la DJM-A9/V10 mediante red Gigabit, el límite se amplía hasta 6 reproductores simultáneos."
+    },
+    {
+      "question": "¿Puedo mezclar marcas distintas como Denon DJ y Pioneer DJ en la misma red Link?",
+      "answer": "No. Pro DJ Link es un protocolo propietario de Pioneer DJ / AlphaTheta, mientras que Denon DJ utiliza Engine DJ / StagelinQ. No puedes compartir un pendrive por Ethernet entre un CDJ-3000 y un Denon SC6000."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-dj-todo-en-uno-standalone",
+    "denon-dj-sc-live-4-analisis",
+    "pioneer-xdj-rx3-analisis",
+    "denon-dj-prime-4-plus-analisis"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 252,
+  "slug": "como-hacer-prueba-de-sonido-soundcheck-dj-antes-evento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Protocolo de Prueba de Sonido (Soundcheck) en 10 Minutos Antes del Evento",
+  "metaDescription": "Pistas de referencia, comprobación de fase estéreo, nivel del micrófono de animación y lectura de picos antes de que entren los invitados.",
+  "primaryKeyword": "prueba sonido soundcheck dj evento",
+  "secondaryKeywords": [
+    "prueba sonido soundcheck dj evento guia",
+    "prueba sonido soundcheck dj evento paso a paso",
+    "prueba sonido soundcheck dj evento dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver prueba sonido soundcheck dj evento en cabina DJ.",
+  "amazonBrandsModels": [
+    "Shure SM58",
+    "Electro-Voice ZLX-12P-G2"
+  ],
+  "gearSpecBadge": {
+    "category": "Sonorización y Protocolo de Directo",
+    "connectivity": "Salidas XLR balanceadas Master/Booth, micrófono dinámico XLR y altavoces PA",
+    "softwareOrFormat": "Pistas de referencia WAV/FLAC, barrido de frecuencias y ajuste de limitadores",
+    "idealVenue": "Bodas, eventos corporativos, salas de fiestas, carpas y terrazas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1437,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ],
+  "directAnswer": "Una prueba de sonido profesional para DJ dura 10 minutos y sigue un orden estricto: 1) verificar polaridad y cableado estéreo L/R antes de abrir volumen; 2) reproducir dos pistas de referencia conocidas en WAV/MP3 320 kbps hasta marcar 0 dB en el vúmetro de la mesa; 3) caminar por la pista vacía comprobando que no clipean los limitadores de los altavoces PA; y 4) probar el micrófono de mano justo delante de los altavoces para detectar y cortar acoples antes de que lleguen los invitados.",
+  "products": [
+    {
+      "name": "Electro-Voice ZLX-12P-G2",
+      "badge": "PA Activo con DSP de Sala",
+      "bestFor": "DJs móviles que necesitan altavoces de 12 pulgadas con ecualizador DSP y lectura clara de picos",
+      "priceRange": "540 - 610 € / $549 - $599 (unidad)",
+      "keySpecs": [
+        "Amplificador Clase D de 1.000 W pico y 127 dB de SPL máximo",
+        "DSP QuickSmart con modos Music, Live, Speech, Club y ubicación (Tripod, Wall, Monitor)",
+        "Pantalla trasera con vúmetro de entrada e indicador visual claro de LIMIT",
+        "Mezclador digital integrado con 2 entradas combo XLR/TRS y control Bluetooth"
+      ],
+      "pros": [
+        "Los presets de ubicación en pared o trípode corrigen resonancias graves en segundos durante el soundcheck",
+        "El aviso de LIMIT en pantalla te avisa antes de que el altavoz distorsione"
+      ],
+      "cons": [
+        "Si el evento supera 120 personas en pista de baile, conviene acompañarlos de un subwoofer de 15 o 18 pulgadas"
+      ],
+      "analysis": "Durante una prueba de sonido contrarreloj en una boda o evento corporativo, el DSP trasero del Electro-Voice ZLX-12P-G2 ahorra muchísimo tiempo. Si tienes que pegar una caja a la pared por falta de espacio, basta con seleccionar el ajuste de ubicación para limpiar el exceso de graves de 100 Hz sin necesidad de un ecualizador gráfico externo.",
+      "queryES": "Electro Voice ZLX 12P G2",
+      "queryUS": "Electro Voice ZLX 12P G2"
+    },
+    {
+      "name": "Shure SM58",
+      "badge": "Micrófono Estándar Anti-Acople",
+      "bestFor": "Animación, presentaciones y discursos en eventos con máximo rechazo a la realimentación",
+      "priceRange": "99 - 119 € / $99 - $109",
+      "keySpecs": [
+        "Patrón polar cardioide muy cerrado que rechaza sonido lateral y trasero de los altavoces",
+        "Respuesta de frecuencia optimizada para voz (50 Hz – 15 kHz) con corte suave en subgraves",
+        "Sistema antigolpes neumático interno que reduce ruidos de manejo al pasar el micro",
+        "Construcción metálica prácticamente indestructible"
+      ],
+      "pros": [
+        "Mucho más resistente a los acoples (pitidos) que los micrófonos baratos omnidireccionales",
+        "No requiere pilas ni alimentación Phantom"
+      ],
+      "cons": [
+        "Incluye cable aparte según la versión de caja; revisa si trae XLR en el paquete"
+      ],
+      "analysis": "Gran parte de los sustos en eventos ocurren cuando un invitado coge el micrófono y se coloca delante de un altavoz. Un Shure SM58 con patrón cardioide bien probado durante el soundcheck te da un margen de ganancia mucho mayor antes de que aparezca el temido pitido de feedback.",
+      "queryES": "Shure SM58 microfono",
+      "queryUS": "Shure SM58 microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "minuto-1-a-3-cableado-estereo-y-estructura-ganancia",
+      "heading": "1. Minutos 1 a 3: cableado L/R, fase estéreo y estructura de ganancia a 0 dB",
+      "level": 2,
+      "paragraphs": [
+        "Antes de subir el volumen general del equipo de sonido, comprueba que los cables están bien conectados en ambos lados. Pon el Master de la mesa al mínimo, carga una pista conocida en tu deck 1, ajusta el Trim del canal para que los LEDs del vúmetro bailen alrededor del 0 dB (tocando el primer LED ámbar en los golpes de bombo, nunca el rojo fijo) y sube el fader del canal al máximo.",
+        "Ahora sube el Master poco a poco hasta un nivel moderado de conversación y verifica el panorama estéreo: mueve el potenciómetro de Balance o usa un tema con percusión claramente paneada para confirmar que el altavoz izquierdo suena cuando envías señal por Left y el derecho por Right. Si notas que al poner la señal en estéreo los graves desaparecen por arte de magia y vuelven si apagas un altavoz, tienes un cable con la polaridad invertida provocando cancelación de fase."
+      ]
+    },
+    {
+      "id": "minuto-4-a-6-pistas-de-referencia-y-paseo-por-pista",
+      "heading": "2. Minutos 4 a 6: pistas de referencia y paseo por toda la sala",
+      "level": 2,
+      "paragraphs": [
+        "Nunca hagas una prueba de sonido con una canción cualquiera descargada esa misma mañana. Lleva siempre en una carpeta fija dos o tres 'pistas de referencia' en formato WAV, AIFF o MP3 a 320 kbps que hayas escuchado cientos de veces en distintos equipos: una con subgrave limpio y profundo (por ejemplo, un tema moderno de deep house o hip-hop bien masterizado) y otra con voz femenina clara y platillos definidos (pop o disco).",
+        "Sube el Master hasta alcanzar el volumen máximo real que prevés usar en hora punta durante unos 20 segundos y camina fuera de la cabina hasta el centro de la pista, las esquinas y la zona de mesas. Escucha si hay vibraciones metálicas en lámparas o cristales de la sala, si el sonido es demasiado estridente en agudos (típico en salas vacías con mucho mármol o cristal) y echa un vistazo a la parte trasera de tus altavoces PA activos: el LED rojo de 'CLIP' o 'LIMIT' no debe encenderse de forma continua en este punto."
+      ]
+    },
+    {
+      "id": "tabla-checklist-soundcheck-10-minutos",
+      "heading": "3. Hoja de ruta cronometrada para un soundcheck sin olvidos",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume el orden exacto de comprobaciones para completar toda la prueba en diez minutos antes de abrir puertas."
+      ],
+      "table": {
+        "caption": "Protocolo paso a paso de prueba de sonido DJ en 10 minutos",
+        "headers": [
+          "Tramo de tiempo",
+          "Acción técnica",
+          "Qué comprobar exactamente"
+        ],
+        "rows": [
+          [
+            "Minutos 0 – 2",
+            "Chequeo de ganancia y cableado L/R",
+            "Canal a 0 dB en vúmetro; izquierda y derecha coinciden con la sala"
+          ],
+          [
+            "Minutos 2 – 5",
+            "Pistas de referencia y límite PA",
+            "Paseo por sala; LED de Limit/Clip en altavoces apagado o muy puntual"
+          ],
+          [
+            "Minutos 5 – 7",
+            "Prueba de monitor de cabina (Booth)",
+            "Volumen cómodo en cabina sin invadir el sonido de la pista"
+          ],
+          [
+            "Minutos 7 – 9",
+            "Prueba de micrófono (cable o inalámbrico)",
+            "Hablar delante de los PA; activar filtro paso alto (HPF) y cortar acoples"
+          ],
+          [
+            "Minuto 9 – 10",
+            "Volumen de apertura y bloqueo",
+            "Bajar Master a nivel ambiente y dejar música de recepción lista"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "minuto-7-a-9-prueba-de-microfono-y-acople",
+      "heading": "4. Minutos 7 a 9: cómo probar el micrófono para evitar acoples",
+      "level": 2,
+      "paragraphs": [
+        "El micrófono es la fuente número uno de incidentes en eventos sociales. Durante el soundcheck, enciende el micro, sube su ganancia hasta el punto donde tu voz suene firme por encima de la música de fondo y sal de la cabina con el micro en la mano. Sitúate en el borde de la pista donde hablarán los novios o los presentadores —siempre detrás de la línea imaginaria de los altavoces PA, nunca por delante mirando hacia los conos— y habla a volumen real.",
+        "Si escuchas un zumbido grave retumbante ('boom'), recorta los graves (Low) del canal de micrófono en tu mesa o activa el filtro paso alto (Low Cut / Talkover). Si oyes un principio de pitido agudo al subir el volumen, baja un punto la ganancia del micro o atenúa ligeramente los agudos (High) del canal de micro. Además, recuerda que si usas micrófonos inalámbricos UHF, debes escanear un canal limpio en la propia sala para evitar interferencias de antenas locales."
+      ],
+      "callout": {
+        "label": "La sala vacía engaña al oído",
+        "text": "Una sala vacía con paredes duras suena mucho más brillante y resonante que cuando entran 150 personas con ropa que absorbe el sonido. No recortes en exceso los agudos ni el volumen total basándote solo en la sala vacía; guarda al menos 6 dB de margen extra en el Master para compensar cuando la pista se llene."
+      }
+    },
+    {
+      "id": "minuto-10-preparacion-final",
+      "heading": "5. Minuto 10: deja el nivel de apertura listo y guarda tus referencias",
+      "level": 2,
+      "paragraphs": [
+        "Una vez verificado que tanto los altavoces principales como tu monitor Booth, los micrófonos y el sistema de respaldo funcionan sin ruidos eléctricos ni distorsión, baja el Master hasta un nivel de música ambiental agradable para la llegada de los primeros asistentes.",
+        "Anota mentalmente (o marca con un pequeño trozo de cinta de carrocero junto al potenciómetro) hasta dónde pudiste subir el Master antes de que los altavoces mostraran aviso de límite. Ese límite visual te dará total tranquilidad durante la noche cuando suba la euforia en cabina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo probar el sonido usando archivos de YouTube o Spotify?",
+      "answer": "Porque la compresión con pérdida y la normalización de volumen de esas plataformas recortan los subgraves y los agudos extremos, ocultando problemas reales de vibración o saturación que luego aparecerán en cuanto pongas un archivo WAV o MP3 320 kbps de club."
+    },
+    {
+      "question": "¿Qué hago si los invitados se ponen con el micrófono justo delante de un altavoz?",
+      "answer": "Coloca siempre los altavoces PA en trípodes elevados por encima de las cabezas del público y ligeramente adelantados respecto a la cabina. Si alguien pasa por delante con el micro y empieza a acoplar, atenúa suavemente el fader de volumen del micro un 15 % y recorta agudos."
+    },
+    {
+      "question": "¿A qué volumen debe estar la ganancia del altavoz PA activo detrás de la caja?",
+      "answer": "Como norma general en equipos activos (JBL, Electro-Voice, QSC, Yamaha), deja la rueda trasera de nivel en la posición central '0 dB' o '12 en punto' (Line) y controla todo el volumen desde el Master de tu mesa de mezclas, salvo que el técnico de sala indique otro ajuste."
+    }
+  ]
+}

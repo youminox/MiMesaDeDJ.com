@@ -1,0 +1,168 @@
+{
+  "id": 122,
+  "slug": "como-migrar-playlists-y-cues-entre-rekordbox-serato-traktor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Migrar Playlists, Hot Cues y Beatgrids entre Rekordbox, Serato y Engine",
+  "metaDescription": "Flujo seguro usando herramientas especializadas como Lexicon DJ o DJCU para cambiar de plataforma sin perder años de trabajo.",
+  "primaryKeyword": "migrar playlists cues rekordbox serato",
+  "secondaryKeywords": [
+    "migrar playlists cues rekordbox serato guia",
+    "migrar playlists cues rekordbox serato paso a paso",
+    "migrar playlists cues rekordbox serato dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver migrar playlists cues rekordbox serato en cabina DJ.",
+  "amazonBrandsModels": [
+    "Denon DJ SC LIVE 4"
+  ],
+  "gearSpecBadge": {
+    "category": "Gestión de Bibliotecas y Software DJ",
+    "connectivity": "Bases de datos XML, SQLite, crates de Serato, Engine Library",
+    "softwareOrFormat": "Rekordbox, Serato DJ Pro, Traktor Pro, Engine DJ, VirtualDJ",
+    "idealVenue": "Cambio de equipo, sets en clubs con CDJ o transición a sistemas autónomos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para migrar playlists, Hot Cues, loops y beatgrids entre Rekordbox, Serato, Traktor o Engine DJ sin perder información, debes usar software puente como Lexicon DJ (Windows/macOS) o DJ Conversion Utility (macOS). Arrastrar las carpetas de MP3 manualmente conserva los archivos, pero borra por completo tus puntos de cue, colores y rejillas de tempo porque cada programa guarda esos datos en bases locales incompatibles.",
+  "products": [
+    {
+      "name": "Denon DJ SC LIVE 4",
+      "badge": "Compatible con Bibliotecas Migradas",
+      "bestFor": "DJs que vienen de Rekordbox o Serato y quieren dar el salto a un equipo standalone de 4 canales",
+      "priceRange": "1.199 - 1.299 € / $1,299 - $1,399",
+      "keySpecs": [
+        "Sistema autónomo de 4 canales impulsado por Engine DJ OS",
+        "Lectura directa de pendrives exportados desde Rekordbox desde el propio equipo",
+        "Altavoces integrados y pantalla multitáctil de 7 pulgadas",
+        "Modo ordenador compatible con Serato DJ Pro y VirtualDJ"
+      ],
+      "pros": [
+        "Permite importar playlists y Hot Cues de Rekordbox directamente al insertar el USB",
+        "Ideal para probar el salto entre plataformas sin abandonar tus librerías anteriores"
+      ],
+      "cons": [
+        "La conversión interna en el propio equipo es más lenta que prepararla en ordenador con Engine DJ"
+      ],
+      "analysis": "Uno de los mayores frenos al cambiar de Pioneer DJ a Denon DJ es el miedo a perder años de trabajo marcando puntos de entrada. La Denon DJ SC LIVE 4 facilita mucho ese tránsito gracias a Engine DJ, que permite importar bibliotecas completas de Rekordbox, Serato y Traktor conservando carpetas, Hot Cues y loops. Si además limpias y unificas tu base de datos antes con herramientas como Lexicon DJ, pasarás de un ecosistema a otro con total seguridad.",
+      "queryES": "Denon DJ SC LIVE 4",
+      "queryUS": "Denon DJ SC LIVE 4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-basta-copiar-mp3",
+      "heading": "1. Por qué copiar tus archivos MP3 o WAV no traslada tus Cues ni Playlists",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs descubren por las malas que los puntos de Hot Cue, las etiquetas de color, las carpetas inteligentes y los beatgrids corregidos no suelen viajar dentro del propio archivo MP3 o FLAC. Cada programa crea su propia base de datos propietaria en una carpeta oculta del disco duro o dentro de metadatos específicos que los demás competidores ignoran.",
+        "Por ejemplo, Serato almacena sus cues y crates en subcarpetas `_Serato_` y en etiquetas ID3 privadas, Rekordbox utiliza una base de datos SQLite cifrada junto con exportación en XML, y Traktor guarda todo en un archivo gigante llamado `collection.nml`. Si abres tus canciones en un programa nuevo sin traducir esa estructura, tendrás que volver a analizar el BPM y marcar miles de pistas desde cero."
+      ],
+      "bullets": [
+        "Excepción parcial: Engine DJ Desktop importa nativamente bases de Rekordbox, Serato y Traktor, aunque a veces desplaza ligeramente el beatgrid.",
+        "Los archivos WAV apenas admiten etiquetas estándar fiables frente a MP3, AIFF o FLAC."
+      ]
+    },
+    {
+      "id": "herramientas-recomendadas-lexicon-djcu",
+      "heading": "2. Mejores herramientas de conversión: Lexicon DJ frente a DJCU",
+      "level": 2,
+      "paragraphs": [
+        "Para realizar una migración profesional con fidelidad milimétrica en los beatgrids, existen dos programas de referencia absoluta en la comunidad DJ. La elección depende de tu sistema operativo y de si quieres hacer una migración puntual o mantener varias plataformas sincronizadas cada semana."
+      ],
+      "table": {
+        "caption": "Comparativa de software especializado para migrar bibliotecas DJ",
+        "headers": [
+          "Herramienta",
+          "Sistema operativo",
+          "Modelo de precio",
+          "Plataformas soportadas",
+          "Punto fuerte"
+        ],
+        "rows": [
+          [
+            "Lexicon DJ",
+            "Windows y macOS",
+            "Suscripción mensual (puedes pagar 1 mes)",
+            "Rekordbox, Serato, Traktor, Engine DJ, VirtualDJ, djay",
+            "Interfaz moderna, limpieza de duplicados y corrección automática de Beatgrid Shift"
+          ],
+          [
+            "DJ Conversion Utility (DJCU)",
+            "Solo macOS",
+            "Pago único (~20 $)",
+            "Rekordbox, Serato, Traktor, Engine DJ, Algoriddim djay",
+            "Muy ligero, sin suscripciones recurrentes y traducción muy fiel"
+          ],
+          [
+            "Importación nativa Engine DJ",
+            "Windows y macOS",
+            "Gratuito",
+            "Hacia Engine DJ (desde Rekordbox/Serato/Traktor)",
+            "Sin coste adicional si tu destino es Denon DJ o Numark"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "flujo-paso-a-paso-migracion-segura",
+      "heading": "3. Flujo paso a paso para migrar sin corromper tu biblioteca original",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar un solo archivo de configuración, la regla de oro es trabajar siempre sobre una copia de seguridad. Tanto Rekordbox como Serato disponen de funciones integradas para respaldar la base de datos completa en un disco externo. Si algo falla durante la traducción, podrás restaurar tu biblioteca anterior en cinco minutos.",
+        "El procedimiento estándar con Lexicon DJ sigue tres fases ordenadas: importar tu biblioteca de origen (por ejemplo, Serato), revisar que no existan pistas rotas o archivos duplicados dentro de la interfaz de Lexicon, y finalmente exportar hacia la base de datos de destino (por ejemplo, el archivo XML de Rekordbox 6/7 o directamente a Engine DJ). Al abrir el programa de destino, solo tendrás que importar ese XML o activar la sincronización."
+      ],
+      "callout": {
+        "label": "Cuidado con el desplazamiento de Beatgrid (MP3 Offset)",
+        "text": "Al migrar MP3 entre Serato, Traktor y Rekordbox, es habitual que los cues aparezcan desplazados unos 20 a 50 milisegundos por diferencias en los decodificadores LAME/CoreAudio. Tanto Lexicon DJ como DJCU aplican correcciones automáticas de offset según el par de programas elegidos; asegúrate de marcar esa casilla antes de exportar."
+      }
+    },
+    {
+      "id": "diferencias-hot-cues-memory-cues",
+      "heading": "4. Qué pasa con los Hot Cues, Memory Cues y Loops guardados",
+      "level": 2,
+      "paragraphs": [
+        "Cada software interpreta los marcadores de forma ligeramente distinta. Serato y Traktor trabajan con hasta 8 Hot Cues por canción, mientras que Rekordbox distingue entre 8 Hot Cues (pads de disparo instantáneo) y 10 Memory Cues (marcadores visuales de referencia usados en reproductores CDJ antiguos).",
+        "Al migrar desde Serato hacia Rekordbox, te conviene configurar la herramienta de conversión para que duplique tus Hot Cues también como Memory Cues. De este modo, si alguna vez llegas a un club con unos CDJ-2000NXS2 o CDJ-900 antiguos que cargan lento los Hot Cues, seguirás viendo todas tus marcas de mezcla en la pantalla superior."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-cambiar-de-software",
+      "heading": "5. Tres errores frecuentes que debes evitar tras la migración",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es reanalizar todas las pistas en el programa nuevo nada más importarlas. Si pulsas 'Analizar todo' con la opción de Beatgrid y BPM activada, el nuevo software sobrescribirá las rejillas cuidadosamente ajustadas que acabas de importar. Configura el análisis inicial para analizar únicamente la forma de onda o la tonalidad si fuera necesario, manteniendo bloqueados el BPM y el grid.",
+        "El segundo fallo habitual es mover las carpetas de música de disco duro después de convertir la base de datos, rompiendo todas las rutas de archivo. Mueve o consolida tus carpetas primero, y ejecuta la migración al final. Por último, verifica siempre diez canciones de distintos géneros (house, hip-hop antiguo con tempo variable, techno) en el nuevo programa antes de aceptar una actuación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Lexicon DJ solo un mes para migrar y luego cancelar?",
+      "answer": "Sí. Muchos DJs pagan únicamente un mes de suscripción, realizan la migración completa de Serato a Rekordbox (o viceversa), comprueban que todo ha quedado en orden y cancelan la renovación. Tus bibliotecas convertidas siguen funcionando en Rekordbox o Serato para siempre."
+    },
+    {
+      "question": "¿Se pierden los colores de los Hot Cues al pasar de Serato a Rekordbox?",
+      "answer": "Las herramientas especializadas como Lexicon DJ y DJCU mapean automáticamente la paleta de colores de Serato al equivalente más cercano en Rekordbox o Engine DJ. Solo en tonos muy específicos puede haber una ligera variación de matiz."
+    },
+    {
+      "question": "¿Cómo paso mis listas de Rekordbox a un equipo Denon Prime sin pagar software externo?",
+      "answer": "Solo tienes que exportar tu música a un pendrive desde Rekordbox, insertarlo en el Denon Prime 4+ o SC LIVE 4 (o abrir Engine DJ Desktop en tu ordenador) y aceptar la importación directa de la base de datos de Rekordbox."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

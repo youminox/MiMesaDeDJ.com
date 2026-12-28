@@ -1,0 +1,175 @@
+{
+  "id": 158,
+  "slug": "como-colocar-altavoces-pa-en-bodas-y-salones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Dónde Colocar los Altavoces PA en Salones de Boda y Terrazas",
+  "metaDescription": "Altura sobre cabezas, inclinación hacia la pista y alejamiento de paredes de cristal para evitar rebotes metálicos y quejas en mesas cercanas.",
+  "primaryKeyword": "colocar altavoces pa bodas salones",
+  "secondaryKeywords": [
+    "colocar altavoces pa bodas salones guia",
+    "colocar altavoces pa bodas salones paso a paso",
+    "colocar altavoces pa bodas salones dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver colocar altavoces pa bodas salones en cabina DJ.",
+  "amazonBrandsModels": [
+    "Gravity SP 5211 tripodes PA"
+  ],
+  "gearSpecBadge": {
+    "category": "Acústica Práctica y Montaje PA",
+    "connectivity": "Trípodes de 35 mm, barras extensibles sobre subwoofer y cableado XLR",
+    "softwareOrFormat": "Cobertura direccional de 90° x 60° en recintos cerrados y exteriores",
+    "idealVenue": "Salones de boda, fincas con carpa, terrazas de hotel y restaurantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar altavoces PA en bodas y salones sin generar quejas ni rebotes, eleva la base de cada caja hasta que el motor de agudos supere las cabezas del público (aproximadamente 1,80–2,10 metros hasta la base), sepáralos al menos 1 metro de paredes rígidas o cristaleras y oriéntalos ligeramente hacia el centro de la pista de baile, nunca apuntando directamente a las mesas de invitados mayores.",
+  "products": [
+    {
+      "name": "Gravity SP 5211 B Trípode Altavoz PA",
+      "badge": "Soporte Estable Profesional",
+      "bestFor": "DJs de bodas y eventos que necesitan elevar cajas de 12\" y 15\" con seguridad hasta 1,95 m",
+      "priceRange": "55 - 70 € / $65 - $85",
+      "keySpecs": [
+        "Construcción en aluminio ligero con collarín de fundición y tubo de 35 mm estándar",
+        "Altura regulable desde 106 cm hasta 195 cm con pasador metálico de bloqueo",
+        "Capacidad de carga certificada de hasta 50 kg por trípode",
+        "Peso propio de solo 2,2 kg con anillos intercambiables para estética discreta"
+      ],
+      "pros": [
+        "Permite superar fácilmente la altura de las cabezas incluso con invitados altos",
+        "Base de trípode amplia y muy estable frente a golpes accidentales en barra libre"
+      ],
+      "cons": [
+        "Si el salón tiene poco espacio detrás de la cabina, las patas abiertas ocupan casi 1 metro de diámetro"
+      ],
+      "analysis": "Un buen altavoz PA pierde la mitad de su claridad si se queda bajo. El Gravity SP 5211 B resuelve ese problema sin castigar la espalda al cargar la furgoneta: soporta cajas pesadas de hasta 50 kg manteniendo el tubo de 35 mm firme y sin vibraciones parásitas cuando suenan los graves.",
+      "queryES": "Gravity SP 5211 tripode altavoz PA",
+      "queryUS": "Gravity SP 5211 speaker stand"
+    }
+  ],
+  "sections": [
+    {
+      "id": "altura-correcta-y-dispersion-agudos",
+      "heading": "1. La altura exacta: por qué el tweeter debe superar las cabezas",
+      "level": 2,
+      "paragraphs": [
+        "El error más repetido en salones de boda es dejar los altavoces bajos para que «no estorben en las fotos». El cuerpo humano está compuesto mayoritariamente por agua y absorbe de inmediato las frecuencias medias y agudas. Si el motor de compresión (tweeter) queda a la altura del pecho o de la cara de la primera fila de invitados, quienes están delante reciben un volumen molesto mientras el fondo de la pista solo escucha una bola confusa de graves.",
+        "La regla práctica consiste en subir el trípode hasta que la parte inferior del altavoz quede entre 1,80 y 2 metros del suelo. De este modo, el tweeter trabaja por encima de las cabezas, la energía de alta frecuencia viaja limpia hacia toda la pista y puedes pinchar a un volumen general mucho más moderado y agradable."
+      ],
+      "bullets": [
+        "Altura de la base del altavoz: 1,80 m a 2,10 m en barra libre; 1,60 m si todo el público está sentado.",
+        "Inclinación vertical: usa adaptadores de ángulo (tilt) de 5° a 10° si montas el altavoz muy alto para apuntar hacia el centro de la pista."
+      ]
+    },
+    {
+      "id": "distancia-de-paredes-y-cristales",
+      "heading": "2. Cómo evitar rebotes metálicos en cristaleras y paredes de piedra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos salones de fincas y hoteles combinan techos altos, suelos de mármol y grandes ventanales de cristal. Esas superficies reflejan el sonido casi al 100 %, provocando un eco metálico en las voces del micrófono y cancelaciones en graves cuando la onda reflejada choca contra la onda directa del altavoz.",
+        "Separa cada altavoz al menos entre 80 cm y 1,20 metros de cualquier pared lateral o trasera y evita pegarlos a las esquinas. Pegar un altavoz o subwoofer a una esquina multiplica los graves de forma descontrolada (+6 a +9 dB en ciertas frecuencias) y hace que las copas de las mesas cercanas vibren antes de que empiece el baile."
+      ],
+      "callout": {
+        "label": "Truco rápido para bodas en carpas o cristaleras",
+        "text": "Si no tienes más remedio que colocar la cabina frente a un ventanal grande, gira los altavoces unos 15 grados hacia el centro de la pista (toe-in). Así concentras la dispersión horizontal de 90° sobre la gente que baila y reduces la energía que rebota contra los cristales laterales."
+      }
+    },
+    {
+      "id": "cobertura-en-banquete-vs-barra-libre",
+      "heading": "3. Colocación durante el banquete frente a la barra libre",
+      "level": 2,
+      "paragraphs": [
+        "Durante el cóctel o la cena, los invitados quieren conversar sin gritar. Si colocas dos altavoces potentes solo junto a la mesa presidencial, las mesas del fondo no oirán la entrada de los novios y las mesas delanteras sufrirán un volumen excesivo. La solución más limpia es repartir el sonido usando menos presión por punto: si el salón es alargado, añade un altavoz de refuerzo (delay) a mitad de sala retardado en milisegundos según la distancia.",
+        "Cuando llega la barra libre, el objetivo cambia por completo: necesitas energía concentrada en la pista de baile y calma relativa en las mesas de descanso. Sitúa los altavoces en los extremos frontales de la zona de baile apuntando hacia adentro, y nunca dejes un altavoz mirando de frente a las mesas donde suelen sentarse los familiares mayores."
+      ]
+    },
+    {
+      "id": "tabla-colocacion-segun-espacio",
+      "heading": "4. Guía de colocación según el tipo de salón o terraza",
+      "level": 2,
+      "paragraphs": [
+        "Cada recinto exige una geometría distinta para equilibrar cobertura, estética y control de reverberación. Esta tabla resume los ajustes recomendados."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de altavoces PA según tipo de evento y espacio",
+        "headers": [
+          "Escenario",
+          "Altura de base",
+          "Separación entre L y R",
+          "Ubicación de subwoofer",
+          "Ajuste DSP recomendado"
+        ],
+        "rows": [
+          [
+            "Salón cuadrado (80–120 pax)",
+            "1,85 – 2,00 m",
+            "3,5 – 5 metros",
+            "Juntos en el centro o acoplados a 1 lado",
+            "Corte HPF a 90–100 Hz en tops"
+          ],
+          [
+            "Salón muy alargado",
+            "1,90 – 2,10 m",
+            "3 – 4 m + pareja delay a 12 m",
+            "Centro de la pista principal",
+            "Retardo de 35 ms aprox. en pareja delay"
+          ],
+          [
+            "Terraza abierta / jardín",
+            "1,80 – 1,95 m",
+            "4 – 6 metros (con inclinación)",
+            "En el suelo agrupados (acoplamiento)",
+            "Modo Live/Club; sin recorte excesivo de graves"
+          ],
+          [
+            "Cóctel o ceremonia",
+            "1,60 – 1,80 m",
+            "4 – 5 metros",
+            "No necesario (salvo música ambiente)",
+            "Modo Speech para claridad vocal sin acoples"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "terrazas-exteriores-y-subwoofers",
+      "heading": "5. Terrazas exteriores y el truco del acoplamiento de subwoofers",
+      "level": 2,
+      "paragraphs": [
+        "En terrazas abiertas y jardines no existen paredes que contengan los graves; las frecuencias bajas se dispersan en 360 grados y desaparecen rápido en el aire. Si llevas dos subwoofers activos, evita separarlos uno debajo de cada trípode a seis metros de distancia: esa separación clásica crea zonas de cancelación (valle de fase) justo en el centro de la pista donde debería haber más pegada.",
+        "Junta ambos subwoofers pegados uno al otro en el centro, delante o debajo de la mesa del DJ, y monta los altavoces superiores en trípodes independientes a los lados. Al acoplar físicamente los dos subwoofers ganas hasta +6 dB reales de presión en graves sin exigir más potencia a los amplificadores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo poner los altavoces delante o detrás de mi mesa de DJ?",
+      "answer": "Siempre delante de la línea frontal de tu mesa, o como mínimo alineados con el borde delantero. Si colocas los altavoces PA detrás de ti apuntando al público, la señal llegará directa al micrófono inalámbrico cuando alguien hable, provocando acoples (feedback) inmediatos."
+    },
+    {
+      "question": "¿Es mejor usar barra extensible sobre el subwoofer o trípodes aparte?",
+      "answer": "En salones pequeños con poco espacio, la barra sobre subwoofer ahorra sitio y queda más estética. Sin embargo, si tienes dos subwoofers, juntarlos en el centro y abrir los tops en trípodes laterales mejora muchísimo la respuesta de graves y la imagen estéreo."
+    },
+    {
+      "question": "¿Qué hago si el local tiene limitador de sonido por decibelios?",
+      "answer": "Coloca los altavoces lo más cerca posible de la pista de baile, elévalos bien e inclínalos hacia abajo. Cuanto más cerca esté el público del altavoz, menor volumen necesitarás en la cabina para que sientan energía en la pista sin disparar el sensor del limitador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ]
+}

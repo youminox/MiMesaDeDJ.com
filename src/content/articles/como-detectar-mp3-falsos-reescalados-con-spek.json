@@ -1,0 +1,185 @@
+{
+  "id": 86,
+  "slug": "como-detectar-mp3-falsos-reescalados-con-spek",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Detectar Archivos MP3 Falsos (Transcodes) con Spek Antes de un Bolo",
+  "metaDescription": "Aprende a leer el corte de frecuencia a 16 kHz vs 20 kHz en el espectrograma para eliminar pistas comprimidas que suenan metálicas en club.",
+  "primaryKeyword": "detectar mp3 falsos spek dj",
+  "secondaryKeywords": [
+    "detectar mp3 falsos spek dj guia",
+    "detectar mp3 falsos spek dj paso a paso",
+    "detectar mp3 falsos spek dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver detectar mp3 falsos spek dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "SanDisk Extreme Pro USB 3.2"
+  ],
+  "gearSpecBadge": {
+    "category": "Control de Calidad de Audio y Biblioteca",
+    "connectivity": "USB 3.2 / Lectura local WAV, AIFF, FLAC, MP3",
+    "softwareOrFormat": "Spek Acoustic Spectrum Analyser (Windows / macOS / Linux)",
+    "idealVenue": "Preparación de sets antes de clubes, festivales y eventos PA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1468,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar un MP3 falso o transcode con Spek debes abrir el archivo y observar el techo de frecuencias en el eje vertical. Un MP3 auténtico de 320 kbps mantiene información espectral hasta los 20 kHz, mientras que un archivo reescalado desde 128 kbps o un ripeo de YouTube muestra un corte horizontal recto y brusco en los 16 kHz o incluso en los 15 kHz.",
+  "products": [
+    {
+      "name": "SanDisk Extreme Pro USB 3.2 Solid State Flash Drive",
+      "badge": "Pendrive Recomendado para Cabina",
+      "bestFor": "Transportar archivos sin pérdida (WAV/AIFF) y MP3 a 320 kbps verificados sin cuellos de botella en CDJ",
+      "priceRange": "32 - 55 € / $34 - $59",
+      "keySpecs": [
+        "Velocidad de lectura de hasta 420 MB/s y escritura de hasta 380 MB/s",
+        "Carcasa metálica de aluminio resistente a golpes y calor en cabina",
+        "Conector retráctil USB-A 3.2 compatible con reproductores Pioneer DJ y Denon DJ",
+        "Capacidades habituales de 128 GB, 256 GB y 512 GB para bibliotecas lossless"
+      ],
+      "pros": [
+        "Exporta playlists completas desde Rekordbox en una fracción del tiempo frente a memorias convencionales",
+        "Soporta archivos AIFF y WAV pesados con carga instantánea de formas de onda en CDJ-3000 y XDJ-RX3"
+      ],
+      "cons": [
+        "No incluye conector USB-C nativo, por lo que requiere adaptador en portátiles modernos sin puerto USB-A"
+      ],
+      "analysis": "Cuando limpias tu librería con Spek y sustituyes los MP3 falsos por archivos AIFF o FLAC reales, el tamaño de tus carpetas se multiplica por cuatro. El SanDisk Extreme Pro USB 3.2 evita que las exportaciones de Rekordbox tarden horas y previene congelamientos al cargar pistas de 60 MB en reproductores autónomos durante una sesión en directo.",
+      "queryES": "SanDisk Extreme Pro USB 3.2 256GB",
+      "queryUS": "SanDisk Extreme Pro USB 3.2 256GB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-mp3-falso-o-transcode",
+      "heading": "1. Qué es un MP3 falso (transcode) y por qué destruye tu sonido en un PA",
+      "level": 2,
+      "paragraphs": [
+        "Un transcode o archivo reescalado ocurre cuando alguien toma un audio ya comprimido con pérdidas —por ejemplo, un MP3 a 128 kbps, un AAC descargado de streaming o un ripeo de YouTube a 126 kbps— y lo vuelve a exportar como MP3 de 320 kbps o incluso como WAV de 1411 kbps. Al inspeccionar las propiedades del archivo en Windows, macOS o Rekordbox, el sistema indica 320 kbps o 44.1 kHz / 16 bits, pero la información musical eliminada en la primera compresión jamás regresa.",
+        "En los auriculares de casa o en unos altavoces pequeños de ordenador la diferencia puede pasar desapercibida. Sin embargo, al reproducir esa pista en un sistema PA de club con subgraves de 18 pulgadas y motores de compresión para agudos, los artefactos de compresión quedan al descubierto: los charles suenan acuosos o metálicos (efecto pre-eco), el bombo pierde pegada en los transitorios y el volumen percibido cae respecto al tema anterior."
+      ],
+      "bullets": [
+        "El algoritmo MP3 elimina frecuencias altas y enmascara detalles que considera inaudibles para ahorrar espacio.",
+        "Reconvertir un archivo con pérdidas a WAV o FLAC solo infla el peso en megabytes sin restaurar ni un solo hercio."
+      ]
+    },
+    {
+      "id": "como-leer-espectrograma-en-spek",
+      "heading": "2. Cómo interpretar el espectrograma de Spek paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Spek es un analizador acústico gratuito y ligero disponible para Windows, macOS y Linux que dibuja el contenido frecuencial de cualquier pista de audio en segundos. El eje horizontal representa la duración de la canción en minutos y segundos, el eje vertical muestra las frecuencias desde 0 Hz hasta 22 kHz, y la escala de color indica la intensidad en decibelios (de azul oscuro a rojo y blanco para las zonas con mayor energía).",
+        "Para auditar una pista, simplemente arrastra el archivo dentro de la ventana de Spek y fíjate en la frontera superior donde desaparece el color y empieza el negro absoluto. Un archivo sin pérdida real (WAV, AIFF o FLAC procedente de máster) muestra energía orgánica hasta los 22 kHz en platos, sintetizadores y ruido de sala. En cambio, los códecs con pérdida aplican filtros paso bajo estrictos para ahorrar bits, dejando un corte horizontal plano fácilmente identificable."
+      ],
+      "callout": {
+        "label": "Cuidado con los temas lo-fi o masters oscuros",
+        "text": "Algunas producciones de dub techno, hip-hop lo-fi o grabaciones antiguas en vinilo tienen poca energía por encima de 16 kHz de forma natural. La clave para distinguir un transcode es observar si el corte es una línea recta hecha con regla (filtro digital del códec) o una caída orgánica e irregular propia del instrumento."
+      }
+    },
+    {
+      "id": "tabla-cortes-frecuencia-spek",
+      "heading": "3. Tabla de referencia rápida: cortes de frecuencia según el bitrate real",
+      "level": 2,
+      "paragraphs": [
+        "Cada nivel de compresión MP3 y AAC aplica un umbral de corte distinto para concentrar los datos disponibles en las frecuencias medias y graves. Utilizar esta referencia visual te permite detectar en tres segundos si un supuesto tema promocional de 320 kbps proviene en realidad de una descarga comprimida.",
+        "Ten en cuenta que el códec LAME utilizado en tiendas como Beatport, Bandcamp o Juno Download conserva información hasta los 20 kHz o 20.5 kHz en su perfil CBR 320 kbps. Si ves un muro negro sólido justo en 16 kHz, ese archivo no tiene calidad de club."
+      ],
+      "table": {
+        "caption": "Lectura de espectrograma en Spek según formato y bitrate auténtico",
+        "headers": [
+          "Formato / Bitrate real",
+          "Corte aproximado en Spek",
+          "Aspecto visual del techo",
+          "Apto para club / PA"
+        ],
+        "rows": [
+          [
+            "WAV / AIFF / FLAC (Lossless)",
+            "Hasta 22.05 kHz (Nyquist)",
+            "Sin corte artificial; caída natural",
+            "Óptimo (estándar profesional)"
+          ],
+          [
+            "MP3 320 kbps CBR (LAME)",
+            "20.0 kHz - 20.5 kHz",
+            "Corte limpio muy arriba, buena densidad",
+            "Sí, válido para cabina"
+          ],
+          [
+            "MP3 256 kbps / AAC 256",
+            "19.0 kHz - 19.5 kHz",
+            "Corte perceptible por debajo de 20 kHz",
+            "Aceptable en salas pequeñas"
+          ],
+          [
+            "MP3 192 kbps",
+            "18.0 kHz - 18.5 kHz",
+            "Pérdida notable en brillo de platos",
+            "No recomendado en PA grande"
+          ],
+          [
+            "MP3 128 kbps / Ripeo YouTube",
+            "15.5 kHz - 16.0 kHz",
+            "Línea horizontal recta muy marcada + huecos",
+            "No usar en directo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-al-auditar-musica",
+      "heading": "4. Errores comunes al analizar tracks y cómo evitar falsos positivos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al empezar a usar Spek es borrar pistas legítimas solo porque tienen zonas oscuras en los agudos durante la intro o el break. En muchos temas de house o techno minimalista, los primeros 32 compases únicamente contienen bombo y subgrave, por lo que el espectro por encima de 5 kHz estará vacío hasta que entren los hi-hats. Fíjate siempre en el clímax o drop de la canción, donde suenan todos los elementos a la vez.",
+        "Otro detalle importante aparece en las versiones extendidas o edits creados por otros DJs. A veces un productor monta un mashup utilizando una acapella extraída en baja calidad sobre una instrumental en WAV. En Spek verás la base instrumental llegando hasta 22 kHz mientras los armónicos de la voz se cortan a 16 kHz. En ese caso el archivo es utilizable, pero conviene probarlo antes en monitores de estudio para confirmar que la voz no suena metálica."
+      ],
+      "bullets": [
+        "Analiza siempre el tramo central del drop, nunca únicamente los primeros segundos del tema.",
+        "Desconfía de archivos FLAC o WAV descargados de sitios no oficiales: muchos son MP3 de 128 kbps reconvertidos."
+      ]
+    },
+    {
+      "id": "flujo-trabajo-limpieza-biblioteca",
+      "heading": "5. Flujo de trabajo para mantener tu librería libre de transcodes",
+      "level": 2,
+      "paragraphs": [
+        "Revisar archivo por archivo cuando ya tienes tres mil canciones resulta inviable, pero puedes aplicar una rutina preventiva muy sencilla. Crea una carpeta de entrada llamada 'Auditar' donde descargues todas tus novedades semanales de promos, pools o tiendas independientes antes de importarlas a Rekordbox, Serato o Engine DJ.",
+        "Si necesitas analizar lotes grandes en poco tiempo, combina Spek para verificaciones puntuales con herramientas de escaneo masivo como Fakin' The Funk o Lossless Audio Checker, y confirma manualmente en Spek cualquier pista marcada en rojo. Una vez validada, muévela a tu carpeta definitiva de sesión y sincronízala en tu pendrive USB 3.2 con copias de seguridad duplicadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Un archivo WAV o FLAC puede ser un MP3 falso?",
+      "answer": "Sí. Convertir un MP3 de 128 kbps a WAV o FLAC no recupera las frecuencias perdidas, solo cambia el contenedor y multiplica el peso del archivo. Al abrir ese WAV en Spek verás exactamente el mismo corte abrupto a 16 kHz que tenía el MP3 original."
+    },
+    {
+      "question": "¿Qué pasa si un MP3 de 320 kbps corta en 20 kHz en Spek?",
+      "answer": "Es completamente normal. El codificador MP3 LAME a 320 kbps aplica un filtro paso bajo alrededor de los 20 a 20.5 kHz para optimizar la compresión en el rango audible humano. Un corte a 20 kHz indica que el archivo es un 320 kbps auténtico apto para pinchar en club."
+    },
+    {
+      "question": "¿Cómo saber en Spek si una canción fue descargada de YouTube?",
+      "answer": "Los vídeos de YouTube utilizan audio AAC o Opus con un límite de bitrate cercano a 126-160 kbps. Al pasar un ripeo de YouTube por Spek observarás un corte plano muy nítido alrededor de los 15.8 o 16 kHz, acompañado de pequeños bloques vacíos en la zona media-alta."
+    },
+    {
+      "question": "¿Se nota realmente la diferencia entre 128 kbps y 320 kbps al pinchar?",
+      "answer": "En un equipo doméstico pequeño puede disimularse, pero en un sistema PA de discoteca la diferencia es enorme. Los 128 kbps pierden definición en los agudos, generan fatiga auditiva por artefactos metálicos y entregan menor pegada en graves al aplicar ecualización o filtros en la mesa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

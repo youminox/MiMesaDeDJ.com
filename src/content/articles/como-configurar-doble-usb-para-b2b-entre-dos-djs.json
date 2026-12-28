@@ -1,0 +1,192 @@
+{
+  "id": 259,
+  "slug": "como-configurar-doble-usb-para-b2b-entre-dos-djs",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Cómo Hacer un Cambio de DJ o Sesión B2B con Doble Puerto USB",
+  "metaDescription": "Paso a paso para conectar dos portátiles en una controladora con Dual USB sin detener la música ni provocar cortes en la pista.",
+  "primaryKeyword": "doble usb b2b dos djs cambio turno",
+  "secondaryKeywords": [
+    "doble usb b2b dos djs cambio turno guia",
+    "doble usb b2b dos djs cambio turno paso a paso",
+    "doble usb b2b dos djs cambio turno dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver doble usb b2b dos djs cambio turno en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX10",
+    "Pioneer DJ DDJ-REV5"
+  ],
+  "gearSpecBadge": {
+    "category": "Flujo de Trabajo B2B en Cabina",
+    "connectivity": "Doble puerto USB-C / USB-B (Switch A/B por canal)",
+    "softwareOrFormat": "Rekordbox y Serato DJ Pro simultáneos",
+    "idealVenue": "Clubes, sesiones Back-to-Back, bodas con dos DJs y relevos en directo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer un cambio de DJ o sesión B2B con doble puerto USB sin cortar la música, conecta el portátil del DJ entrante al puerto USB B mientras el DJ saliente pincha por el USB A. Cuando solo quede un canal sonando en el USB A, gira el selector de entrada del canal libre hacia USB B, carga el tema del nuevo DJ, mezcla con normalidad y, una vez completada la transición, pasa el resto de canales a USB B.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX10",
+      "badge": "4 Canales con Dual USB-C",
+      "bestFor": "Relevos fluidos entre Rekordbox y Serato DJ Pro en clubes o eventos profesionales",
+      "priceRange": "1.550 - 1.650 € / $1,599 - $1,699",
+      "keySpecs": [
+        "Doble puerto USB-C trasero con selectores independientes A/B en los 4 canales",
+        "Compatible simultáneamente con Rekordbox en un ordenador y Serato DJ Pro en el otro",
+        "Salidas Master XLR + RCA, Booth TRS balanceado y puerto DMX integrado",
+        "Pantallas a color en los jog wheels y botones dedicados de separación Stems"
+      ],
+      "pros": [
+        "Permite sesiones B2B reales de 2+2 canales usando dos ordenadores distintos a la vez",
+        "Mezclador hardware autónomo que mantiene el audio estable durante el cambio de selector"
+      ],
+      "cons": [
+        "Los dos portátiles no comparten señal de sincronización MIDI Clock por defecto para Auto Sync"
+      ],
+      "analysis": "La Pioneer DJ DDJ-FLX10 convierte el cambio de turno entre DJs en una operación invisible para la pista. Al contar con cuatro canales físicos y un conmutador USB A / USB B en la parte superior de cada canal, dos DJs pueden incluso pinchar back-to-back manteniendo los canales 1 y 2 asignados al primer portátil y los canales 3 y 4 al segundo. Incluso si uno utiliza Rekordbox y el compañero llega con Serato DJ Pro, la tarjeta de sonido doble de la FLX10 gestiona ambos flujos de audio sin chasquidos.",
+      "queryES": "Pioneer DJ DDJ-FLX10",
+      "queryUS": "Pioneer DJ DDJ-FLX10"
+    },
+    {
+      "name": "Pioneer DJ DDJ-REV5",
+      "badge": "Doble USB-C Estilo Scratch",
+      "bestFor": "DJs de formato abierto y turntablism que hacen relevos rápidos con dos portátiles",
+      "priceRange": "1.050 - 1.150 € / $1,099 - $1,149",
+      "keySpecs": [
+        "Doble puerto USB-C con conmutadores frontales para cambiar entre Deck A/B y portátil 1/2",
+        "Disposición battle con faders de pitch horizontales y crossfader Magvel",
+        "Desbloqueo nativo de Serato DJ Pro y Rekordbox",
+        "Salidas profesionales Master XLR y Booth TRS"
+      ],
+      "pros": [
+        "Cambio de ordenador en segundos incluso en cabinas estrechas de dos canales",
+        "Alimentación externa dedicada para que la controladora no dependa del USB de un solo portátil"
+      ],
+      "cons": [
+        "Al tener dos canales físicos principales, el B2B continuo exige cuadrar bien qué deck cede cada DJ"
+      ],
+      "analysis": "En formato de dos canales, la Pioneer DJ DDJ-REV5 incluye doble interfaz de audio USB-C para que el relevo entre dos DJs no requiera conectar un cable auxiliar de emergencia al móvil. Basta con que el primer DJ deje sonando su pista en el Deck 1 mientras el segundo DJ enchufa su ordenador al puerto B y cambia el selector del Deck 2. Una vez realizada la mezcla hacia el Deck 2, el primer DJ puede desconectar su USB sin que el audio principal sufra ni un milisegundo de silencio.",
+      "queryES": "Pioneer DJ DDJ-REV5",
+      "queryUS": "Pioneer DJ DDJ-REV5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tarjeta-sonido-doble",
+      "heading": "1. Qué ocurre dentro de una controladora con doble interfaz USB",
+      "level": 2,
+      "paragraphs": [
+        "Una controladora con Dual USB (como la DDJ-FLX10, DDJ-GRV6, DDJ-REV5 o mesas como la DJM-A9) no es un simple ladrón USB. En su interior integra dos tarjetas de sonido independientes que comparten la misma etapa de mezcla hardware (faders, ecualizadores y salidas Master/Booth).",
+        "Gracias a esa arquitectura dual, el ordenador conectado al puerto USB A envía su audio estéreo y recibe señales MIDI exclusivamente para los canales asignados a A, mientras el ordenador del puerto USB B hace lo propio con los canales asignados a B, sin interferencias ni conflictos de drivers."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cambio-sin-cortes",
+      "heading": "2. Paso a paso para hacer un cambio de turno sin cortar la música",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en un relevo nervioso es girar los selectores de todos los canales a la vez o desconectar el cable USB del primer ordenador antes de que su pista haya terminado de sonar. Sigue esta secuencia ordenada para garantizar un relevo limpio.",
+        "Antes de tocar nada en los selectores de entrada, asegúrate de que el segundo ordenador ya tiene su software abierto (Rekordbox o Serato) y los drivers reconocidos."
+      ],
+      "bullets": [
+        "1. El DJ saliente deja sonando su último tema únicamente en el Canal 1 (asignado a USB A) y baja el fader del Canal 2.",
+        "2. El DJ entrante conecta su portátil al puerto USB B y espera 5 segundos a que la controladora aparezca como dispositivo de audio.",
+        "3. Cambia el selector superior del Canal 2 de USB A a USB B (comprueba que el fader del Canal 2 está abajo).",
+        "4. Carga la primera canción en el Deck 2 del nuevo portátil, pré-escúchala en auriculares (Cue) y ajusta la ganancia.",
+        "5. Cuadra el tempo de oído (el botón Sync no sincroniza entre dos ordenadores distintos) y realiza la mezcla hacia el Canal 2.",
+        "6. Con el fader del Canal 1 ya abajo, pasa el selector del Canal 1 a USB B y el DJ saliente ya puede desconectar su cable."
+      ]
+    },
+    {
+      "id": "tabla-errores-y-soluciones-dual-usb",
+      "heading": "3. Problemas frecuentes en sesiones B2B con doble USB y cómo resolverlos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el hardware esté preparado, pequeños despistes en la configuración del portátil o en los selectores de la mesa pueden provocar silencios o problemas en la preescucha."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de incidencias en cambios con doble puerto USB",
+        "headers": [
+          "Síntoma en cabina",
+          "Causa habitual",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "La música se corta al cambiar el selector",
+            "Se giró el selector del canal que estaba sonando al aire",
+            "Verifica qué canal tiene el fader arriba antes de mover ningún conmutador"
+          ],
+          [
+            "No hay preescucha (Cue) en el portátil B",
+            "El botón Cue del canal asignado a USB B está apagado o falta driver",
+            "Activa el Cue físico del canal y revisa que la salida Cue en software apunte a la mesa"
+          ],
+          [
+            "El botón Sync no cuadra los dos portátiles",
+            "Dos ordenadores independientes no comparten reloj de tempo",
+            "Desactiva Sync y cuadra el pitch manualmente de oído con el jog wheel"
+          ],
+          [
+            "La controladora se apaga al desconectar USB A",
+            "Controladora alimentada solo por bus USB sin fuente externa",
+            "Usa siempre el transformador de corriente de la controladora en cambios B2B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configurar-b2b-simultaneo-4-canales",
+      "heading": "4. Cómo montar un B2B real con 2 canales por cada DJ",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de una controladora de 4 canales con selectores independientes (como la DDJ-FLX10 o DDJ-GRV6), puedes mantener la sesión B2B durante horas sin necesidad de turnaros con un solo ordenador. La configuración estándar consiste en asignar los canales 1 y 2 al portátil A, y los canales 3 y 4 al portátil B.",
+        "De este modo, cada DJ gestiona sus propios dos decks, sus efectos por canal y su biblioteca musical, pero ojo con la preescucha: ambos compartiréis la misma salida física de auriculares de la controladora, así que conviene acordar quién activa su botón Cue en cada momento o usar un pequeño divisor con control de volumen."
+      ],
+      "callout": {
+        "label": "Atención al adaptador de corriente en B2B",
+        "text": "Si tu controladora permite funcionar alimentada por USB o con adaptador de pared, conecta siempre el adaptador de corriente antes de empezar un relevo. Así evitarás que la mesa se reinicie si el primer DJ tira del cable USB A demasiado rápido."
+      }
+    },
+    {
+      "id": "alternativa-si-tu-controladora-tiene-un-solo-usb",
+      "heading": "5. Qué hacer si tu controladora solo tiene un puerto USB",
+      "level": 2,
+      "paragraphs": [
+        "En modelos de entrada como la Pioneer DDJ-FLX4 o Hercules Inpulse 500, solo hay una conexión USB hacia el ordenador. Si necesitas hacer un relevo sin corte, la única vía limpia es conectar un teléfono, tablet o reproductor secundario a la entrada AUX RCA de la controladora (o a un canal libre de una mesa externa) y lanzar un tema puente de 3 minutos mientras desconectas el primer portátil y enchufas el segundo.",
+        "Nunca intentes usar un hub USB pasivo para conectar dos portátiles a la vez a un único puerto de la controladora: no funcionará y puede bloquear el audio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Rekordbox en un portátil y Serato DJ Pro en el otro al mismo tiempo?",
+      "answer": "Sí, siempre que la controladora o mesa sea compatible con ambos programas (como la Pioneer DJ DDJ-FLX10, DDJ-GRV6, DDJ-REV5 o DJM-A9). Cada puerto USB actúa como una interfaz de audio y MIDI independiente, así que un DJ puede pinchar con Rekordbox en el puerto A y el otro con Serato en el puerto B."
+    },
+    {
+      "question": "¿Funciona el botón Beat Sync entre dos ordenadores conectados por Dual USB?",
+      "answer": "No de forma automática entre los dos ordenadores, porque cada software solo conoce el BPM de sus propios decks. En los momentos de transición entre el portátil A y el portátil B tendrás que igualar el tempo moviendo el fader de pitch y ajustando el jog wheel de oído."
+    },
+    {
+      "question": "¿Se puede usar la entrada de corriente USB-C de la DDJ-FLX4 como segundo puerto para otro ordenador?",
+      "answer": "No. En controladoras como la DDJ-FLX4, uno de los puertos USB-C es exclusivamente para alimentación eléctrica (Power Delivery) y no transmite datos de audio ni MIDI. Para relevos reales sin cortes hace falta una controladora con Dual USB de datos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 137,
+  "slug": "como-configurar-my-settings-rekordbox-en-cabina-club",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-autonomos-reproductores",
+  "title": "Cómo Configurar 'My Settings' en Rekordbox para Llegar y Pinchar",
+  "metaDescription": "Guarda tus preferencias de Vinyl Mode, Auto Cue, Quantize, brillo de pantalla y curva de fader en tu USB para cargarlas con un solo botón en cabina.",
+  "primaryKeyword": "my settings rekordbox cdj",
+  "secondaryKeywords": [
+    "my settings rekordbox cdj guia",
+    "my settings rekordbox cdj paso a paso",
+    "my settings rekordbox cdj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver my settings rekordbox cdj en cabina DJ.",
+  "amazonBrandsModels": [
+    "SanDisk Extreme Pro USB 3.2"
+  ],
+  "gearSpecBadge": {
+    "category": "Flujo de Trabajo Rekordbox y CDJ",
+    "connectivity": "Pendrive USB FAT32/HFS+ hacia CDJ-3000, CDJ-2000NXS2, XDJ-XZ/RX3",
+    "softwareOrFormat": "Rekordbox Export Mode (pestaña My Settings)",
+    "idealVenue": "Clubs, festivales, salas con relevos rápidos y cabinas compartidas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1146,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-sistemas-dj-todo-en-uno-standalone",
+    "denon-dj-sc-live-4-analisis",
+    "pioneer-xdj-rx3-analisis",
+    "denon-dj-prime-4-plus-analisis"
+  ],
+  "directAnswer": "La función 'My Settings' de Rekordbox guarda tus ajustes personales de cabina (Vinyl Mode, Auto Cue, Quantize, paso del fader de tempo, brillo de pantalla y curva de fader) directamente dentro de tu pendrive USB. Al llegar al club e insertar el USB en un CDJ-3000 o CDJ-2000NXS2, basta con pulsar el botón 'Load My Settings' en la pantalla para configurar toda la cabina en dos segundos.",
+  "products": [
+    {
+      "name": "SanDisk Extreme Pro USB 3.2 (128 GB / 256 GB)",
+      "badge": "Pendrive Referencia en Club",
+      "bestFor": "DJs que exportan bibliotecas grandes desde Rekordbox con My Settings y buscan lectura instantánea en CDJ",
+      "priceRange": "32 - 55 € / $34 - $58",
+      "keySpecs": [
+        "Velocidades de lectura de hasta 420 MB/s y escritura de hasta 380 MB/s (arquitectura SSD)",
+        "Carcasa metálica de aluminio resistente a golpes en mochila y cabina",
+        "Conector retráctil sin tapón suelto que se pueda perder",
+        "Compatible con formateo FAT32 / HFS+ para CDJ-3000, CDJ-2000NXS2 y XDJ"
+      ],
+      "pros": [
+        "Exporta 1.000 canciones desde Rekordbox en una fracción del tiempo de un USB convencional",
+        "Carga instantánea de formas de onda, Hot Cues y archivo My Settings en reproductores de club"
+      ],
+      "cons": [
+        "Viene formateado de fábrica en exFAT; debes reformatearlo a FAT32 o HFS+ antes de usarlo en CDJ"
+      ],
+      "analysis": "El SanDisk Extreme Pro USB 3.2 es el estándar no oficial en las cabinas de todo el mundo porque internamente funciona como un disco SSD en formato pendrive. Además de evitar esperas eternas al sincronizar listas desde Rekordbox, su estabilidad de lectura garantiza que tanto tus pistas WAV/FLAC como tu perfil de configuración My Settings carguen sin errores al instante en plena sesión.",
+      "queryES": "SanDisk Extreme Pro USB 3.2 128GB",
+      "queryUS": "SanDisk Extreme Pro USB 3.2 128GB"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-my-settings-en-relevos-de-cabina",
+      "heading": "1. Por qué 'My Settings' te salva en relevos rápidos de cabina",
+      "level": 2,
+      "paragraphs": [
+        "Imagina llegar a la cabina de un club a las tres de la madrugada mientras el DJ anterior está terminando su último tema. Te toca entrar a pinchar y descubres que ha dejado el modo Vinyl desactivado, el Auto Cue apagado, el rango de pitch en ±16 %, la pantalla al mínimo de brillo y el fader de volumen en curva lenta.",
+        "Perder un minuto repasando menús ocultos bajo presión suele acabar en errores tontos en tu primera mezcla. Configurando previamente la pestaña My Settings en Rekordbox desde tu ordenador, toda tu ergonomía habitual viaja guardada dentro del propio pendrive USB y se aplica al instante en los reproductores y mesas compatibles mediante red Pro DJ Link."
+      ],
+      "bullets": [
+        "Funciona en reproductores CDJ-3000, CDJ-2000NXS2, XDJ-1000MK2 y sistemas todo en uno como XDJ-RX3 o XDJ-XZ.",
+        "También configura automáticamente la curva del crossfader y los faders de canal si la mesa es una DJM-900NXS2 o DJM-A9 conectada por cable Ethernet Link."
+      ]
+    },
+    {
+      "id": "tabla-ajustes-recomendados-my-settings",
+      "heading": "2. Parámetros clave de 'My Settings' y configuración recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de Rekordbox encontrarás más de veinte opciones configurables. Esta tabla recoge los ajustes críticos que conviene revisar antes de exportar tu USB:"
+      ],
+      "table": {
+        "caption": "Guía de valores recomendados en My Settings para cabina de club",
+        "headers": [
+          "Parámetro en My Settings",
+          "Opción recomendada",
+          "Efecto práctico en el CDJ / DJM"
+        ],
+        "rows": [
+          [
+            "Jog Mode",
+            "Vinyl Mode (ON)",
+            "Permite parar el tema tocando la parte superior del plato"
+          ],
+          [
+            "Auto Cue",
+            "ON (Memory / -60 dB)",
+            "Para la pista automáticamente en el primer golpe al cargarla"
+          ],
+          [
+            "Quantize",
+            "ON (1 Beat)",
+            "Clava Hot Cues y Loops a la rejilla rítmica sin desfasar"
+          ],
+          [
+            "Master Tempo",
+            "ON",
+            "Mantiene el tono original al mover el fader de BPM"
+          ],
+          [
+            "Tempo Range",
+            "±6 % o ±10 %",
+            "Mayor precisión milimétrica al cuadrar a oído"
+          ],
+          [
+            "Hot Cue Auto Load",
+            "ON",
+            "Carga tus puntos de color automáticamente al abrir la pista"
+          ],
+          [
+            "Phase Meter",
+            "Type 2 (cuadrados)",
+            "Lectura visual clara de compases frente al deck maestro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-como-configurar-en-rekordbox",
+      "heading": "3. Cómo configurar y guardar 'My Settings' en Rekordbox paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El proceso se realiza en menos de dos minutos desde el modo Export de Rekordbox en tu ordenador. Abre las Preferencias del programa (icono de rueda dentada arriba a la derecha) y dirígete a la pestaña 'Dispositivo' o busca el apartado 'CDJ & Device > My Settings'.",
+        "Ajusta cada parámetro a tu gusto (especialmente Vinyl Mode, Auto Cue, Quantize, Master Tempo, brillo de la pantalla LCD y color de la luz del aro del jog si pinchas en CDJ-3000). A continuación, ve al panel izquierdo de Rekordbox donde aparece tu pendrive USB bajo 'Dispositivos', haz clic en el nombre de tu USB y asegúrate de que en la pestaña 'My Settings' esté marcada la casilla para aplicar esta configuración al exportar."
+      ]
+    },
+    {
+      "id": "como-cargar-my-settings-en-el-cdj-del-club",
+      "heading": "4. Cómo cargar tus preferencias al llegar al CDJ del club",
+      "level": 2,
+      "paragraphs": [
+        "Cuando insertes tu pendrive en un reproductor libre del club, verás en la pantalla principal (o en el menú desplegable lateral) un aviso directo llamado 'Load My Settings' acompañado de la tecla física 'Menu / Utility' parpadeando o accesible con un toque.",
+        "Pulsa 'Load My Settings' (o entra en Menu > Load My Settings) y confirma con el dial giratorio. En menos de un segundo, tanto ese reproductor como los demás equipos enlazados por Pro DJ Link adoptarán tu configuración personal. Recuerda que si el DJ anterior sigue pinchando en el reproductor 2, es mejor cargar primero tus ajustes solo en el reproductor 1 que vas a usar para no cambiarle la pantalla mientras mezcla."
+      ],
+      "callout": {
+        "label": "No olvides la regla del formato FAT32",
+        "text": "Muchos CDJ de club (incluidos los CDJ-2000NXS2 y sistemas XDJ) no reconocen pendrives formateados en exFAT o NTFS. Formatea siempre tu USB en FAT32 (o HFS+ si usas Mac) antes de exportar tu música y tu archivo My Settings."
+      }
+    },
+    {
+      "id": "ajuste-de-tiempo-needle-lock-y-on-air",
+      "heading": "5. Tres ajustes avanzados que marcan la diferencia en directo",
+      "level": 2,
+      "paragraphs": [
+        "Además de los básicos, activa siempre 'Lock' en Needle Lock (o Needle Search Lock) dentro de My Settings: esto impide que un roce accidental de tu manga sobre la barra táctil superior haga saltar la canción a mitad de reproducción mientras está sonando al aire.",
+        "También es muy recomendable configurar 'Time Mode' en 'Remain' (tiempo restante) para ver de un vistazo cuántos segundos faltan para que termine el tema actual, y activar 'Auto Cue Level' en '-60 dB' o 'Memory' para que el reproductor arranque exactamente en el primer transiente del bombo o en tu Cue guardado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si cargo 'My Settings' en el CDJ 1 se cambia también la mesa de mezclas DJM?",
+      "answer": "Sí, siempre que la mesa de mezclas (como una DJM-900NXS2 o DJM-A9) esté conectada a la misma red Pro DJ Link por cable Ethernet que los reproductores. En ese caso se aplicarán también tus preferencias de curva de fader, crossfader y brillo de los LEDs."
+    },
+    {
+      "question": "¿Se borran las preferencias del club o del DJ anterior para siempre?",
+      "answer": "No. Los ajustes cargados desde tu USB se mantienen en la memoria temporal del reproductor hasta que otro DJ inserte su pendrive y cargue su propio 'My Settings', o hasta que el equipo se apague y reinicie."
+    },
+    {
+      "question": "¿Funciona 'My Settings' en sistemas todo en uno como la Pioneer XDJ-RX3 o XDJ-XZ?",
+      "answer": "Sí. Tanto la XDJ-RX3 como la XDJ-XZ y la Opus-Quad leen el archivo My Settings exportado en tu pendrive USB y te permiten aplicarlo desde el menú de utilidades o al insertar la memoria."
+    }
+  ]
+}

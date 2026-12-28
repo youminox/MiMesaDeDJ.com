@@ -1,0 +1,197 @@
+{
+  "id": 248,
+  "slug": "como-ajustar-altura-brazo-vta-giradiscos-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Qué Es el Ajuste VTA (Altura del Brazo) y Cómo Calibrarlo en tu Plato",
+  "metaDescription": "Mantén el brazo paralelo al disco al cambiar entre cápsulas altas y bajas o añadir slipmats gruesos para mejorar el tracking.",
+  "primaryKeyword": "ajustar altura brazo vta giradiscos",
+  "secondaryKeywords": [
+    "ajustar altura brazo vta giradiscos guia",
+    "ajustar altura brazo vta giradiscos paso a paso",
+    "ajustar altura brazo vta giradiscos dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ajustar altura brazo vta giradiscos en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ PLX-1000",
+    "Reloop RP-7000 MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Calibración de Giradiscos DJ",
+    "connectivity": "Anillo de ajuste helicoidal en base del brazo (0 a 6 mm)",
+    "softwareOrFormat": "Vinilo tradicional, DVS Timecode (Serato, Rekordbox, Traktor) y Scratch",
+    "idealVenue": "Cabina de vinilo doméstica, clubes con platos Technics/PLX y sesiones DVS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1498,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ],
+  "directAnswer": "El ajuste VTA (Vertical Tracking Angle o ángulo de seguimiento vertical) regula la altura de la base del brazo de tu giradiscos para compensar diferencias de grosor entre slipmats, vinilos de 180 gramos y distintas alturas de cápsula. La regla fundamental es lograr que el tubo del brazo quede completamente paralelo a la superficie del disco cuando la aguja está apoyada sobre el surco, evitando saltos de aguja en scratch, desgaste desigual del vinilo y pérdida de respuesta en agudos o graves.",
+  "products": [
+    {
+      "name": "Pioneer DJ PLX-1000",
+      "badge": "Calibración Precisa de Cabina",
+      "bestFor": "DJs de vinilo y DVS que buscan ajuste VTA suave con anillo metálico sin holguras",
+      "priceRange": "690 - 749 € / $699 - $749",
+      "keySpecs": [
+        "Anillo de ajuste de altura del brazo (VTA) de 0 a 6 mm con palanca de bloqueo rápido",
+        "Motor de tracción directa de alto par (4,5 kg/cm) con estabilidad de rotación profesional",
+        "Brazo en forma de S con aislamiento interno de goma para reducir resonancias en club",
+        "Salida RCA desmontable y cable de toma de tierra chapado en oro"
+      ],
+      "pros": [
+        "El anillo de altura gira sin atascarse ni tener juego lateral incluso tras años de uso",
+        "Aislamiento excelente frente a subgraves en cabinas con monitores potentes"
+      ],
+      "cons": [
+        "No incluye cápsula ni aguja de serie; debes comprarlas aparte"
+      ],
+      "analysis": "En platos de gama media o económica, el anillo de ajuste VTA suele ser rígido o inexistente. El Pioneer DJ PLX-1000 replica con precisión el mecanismo helicoidal clásico de 0 a 6 milímetros con bloqueo lateral, permitiéndote recalibrar el paralelismo del brazo en segundos cuando cambias de un portacápsulas estándar a una Ortofon Concorde.",
+      "queryES": "Pioneer DJ PLX-1000",
+      "queryUS": "Pioneer DJ PLX-1000"
+    },
+    {
+      "name": "Reloop RP-7000 MK2",
+      "badge": "Alternativa Profesional OEM",
+      "bestFor": "DJs de scratch y club que buscan ajuste VTA de alta precisión y doble botón Start/Stop",
+      "priceRange": "499 - 549 € / $549 - $599",
+      "keySpecs": [
+        "Base de brazo ajustable en altura (VTA) con bloqueo metálico de seguridad",
+        "Par de arranque regulable entre 2,8 y 4,5 kg/cm y freno electrónico ajustable",
+        "Chasis reforzado en aluminio y metal pesado de 11,7 kg",
+        "Salida Phono/Line conmutable por si conectas a una mesa sin previo Phono"
+      ],
+      "pros": [
+        "Cuesta unos 200 euros menos que el PLX-1000 ofreciendo el mismo bloque motor de alto par",
+        "Doble botón Start/Stop ideal para colocar el plato en posición batalla (vertical)"
+      ],
+      "cons": [
+        "Tapa guardapolvo se vende por separado"
+      ],
+      "analysis": "El Reloop RP-7000 MK2 es la referencia en relación prestaciones-precio para vinilo y DVS. Su base de brazo con regulación VTA te permite adaptar la altura exacta tanto si usas slipmats gruesos de fieltro como alfombrillas finas de goma bajo el slipmat de scratch.",
+      "queryES": "Reloop RP-7000 MK2",
+      "queryUS": "Reloop RP-7000 MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-vta-y-como-afecta-al-sonido",
+      "heading": "1. Qué es el VTA y qué ocurre cuando el brazo no está paralelo",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo de seguimiento vertical (VTA) es el ángulo con el que la aguja y el cantiléver atacan el surco del disco de vinilo. En fábrica, los fabricantes de cápsulas calibran el diamante para que trabaje correctamente cuando el tubo del brazo está completamente horizontal respecto al plano del disco (aproximadamente 20 grados de ángulo interno en el cantiléver).",
+        "Si cambias una cápsula baja tipo Shure M44-7 o Audio-Technica por una cápsula más alta, o si colocas un slipmat grueso de fieltro encima de otro de plástico antideslizante, la parte delantera del brazo sube y la parte trasera queda más baja (cola caída). Eso altera el VTA: si el brazo apunta hacia arriba, los graves se vuelven más pesados pero pierdes definición en agudos; si la parte trasera está demasiado alta y el brazo cae hacia adelante, el sonido se vuelve estridente, metálico y la aguja tiende a saltar con más facilidad en los retrocesos."
+      ]
+    },
+    {
+      "id": "tabla-alturas-vta-segun-capsula",
+      "heading": "2. Tabla orientativa de ajuste VTA según tu cápsula y slipmat",
+      "level": 2,
+      "paragraphs": [
+        "La escala numérica de 0 a 6 mm que rodea la base del brazo en platos tipo Technics SL-1200, Pioneer PLX-1000 o Reloop RP-7000 MK2 está pensada para usarse junto a la tabla de alturas de cada fabricante. Esta tabla sirve como punto de partida fiable antes de hacer la comprobación visual."
+      ],
+      "table": {
+        "caption": "Valores orientativos de anillo VTA (mm) con slipmat estándar de 2–3 mm",
+        "headers": [
+          "Tipo de cápsula / montaje",
+          "Altura aproximada de cápsula",
+          "Ajuste VTA sugerido en anillo",
+          "Observaciones en cabina"
+        ],
+        "rows": [
+          [
+            "Ortofon Concorde MKII (cualquier modelo)",
+            "18 mm (aprox.)",
+            "1,5 – 2,5 mm",
+            "Más bajas que muchas cápsulas en headshell; evita subir el anillo al máximo"
+          ],
+          [
+            "Ortofon OM / Q.Bert en headshell estándar",
+            "19 – 20 mm",
+            "2,5 – 3,5 mm",
+            "Comprobar si añadiste peso adicional en el portacápsulas"
+          ],
+          [
+            "Audio-Technica AT-XP5 / AT-XP7 en headshell",
+            "17 – 18 mm",
+            "1,0 – 2,0 mm",
+            "Perfil bajo; requiere bajar el anillo si vienes de cápsulas altas"
+          ],
+          [
+            "Doble slipmat (plástico + fieltro grueso 4 mm)",
+            "Suma +3 mm al plato",
+            "+2,5 a +3,5 mm extra",
+            "Imprescindible subir el VTA para que el brazo no quede con la cola baja"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-para-calibrar-el-vta",
+      "heading": "3. Cómo calibrar el VTA paso a paso en menos de dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la altura del brazo, asegúrate de haber calibrado primero la fuerza de apoyo (contrapeso) y el anti-skating según el fabricante de tu aguja. Un brazo con el contrapeso mal ajustado nunca apoyará de forma estable aunque el VTA sea perfecto.",
+        "Una vez ajustado el peso, sigue este procedimiento práctico con el plato apagado (sin que gire el motor):"
+      ],
+      "bullets": [
+        "1. Coloca tu slipmat habitual y un disco de vinilo estándar sobre el plato.",
+        "2. Libera la pequeña palanca de bloqueo ('Height Lock') situada en la parte trasera derecha de la base del brazo.",
+        "3. Lleva el brazo sobre el disco y baja la palanca de elevación (Cue Lever) para que la aguja descanse suavemente sobre un surco.",
+        "4. Agáchate hasta poner tus ojos exactamente al nivel del disco, mirando el brazo de perfil desde el lateral del giradiscos.",
+        "5. Gira el anillo numerado de la base en sentido horario o antihorario hasta que el tubo metálico del brazo quede perfectamente paralelo a la superficie del vinilo.",
+        "6. Levanta el brazo, devuélvelo a su soporte y vuelve a cerrar la palanca de bloqueo 'Height Lock' sin forzarla."
+      ]
+    },
+    {
+      "id": "truco-tarjeta-cuadriculada-y-scratch",
+      "heading": "4. El truco de la tarjeta rayada y cuándo subir el brazo en scratch",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, determinar si un brazo en forma de S está totalmente horizontal puede engañar por las sombras de la cabina. Un truco de técnico infalible es colocar una tarjeta de visita blanca con líneas horizontales dibujadas o un bloque acrílico de medición VTA justo detrás del tubo del brazo mientras la aguja reposa en el disco: cualquier inclinación de apenas un milímetro entre la punta y la base se vuelve evidente al instante comparándola con las líneas rectas.",
+        "¿Existe alguna excepción a la regla del paralelismo? En turntablism y scratch extremo, algunos DJs suben intencionadamente el anillo VTA 1 o 2 milímetros por encima del punto paralelo. Al inclinar ligeramente la cola del brazo hacia arriba, se aumenta mínimamente la presión vertical efectiva en los movimientos bruscos de retroceso (back-cueing), reduciendo saltos de aguja a costa de un desgaste algo mayor del surco en vinilos reales."
+      ],
+      "callout": {
+        "label": "Precaución antes de girar el anillo de altura",
+        "text": "Si compras un plato de segunda mano y el anillo de VTA está completamente duro o atascado, nunca uses alicates ni fuerza bruta porque partirás las guías plásticas internas. La grasa de fábrica de los Technics antiguos suele resecarse tras 15 años; requiere desmontaje y limpieza con lubricante de silicona."
+      }
+    },
+    {
+      "id": "impacto-en-dvs-timecode",
+      "heading": "5. ¿Importa el VTA si solo pinchas con vinilos Timecode (DVS)?",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que al usar Serato, Rekordbox DVS o Traktor Scratch el ajuste VTA da igual porque el sonido final sale de archivos digitales en el ordenador. Es un error técnico importante: aunque no escuches directamente la música grabada en el vinilo, la aguja sigue leyendo una onda senoidal continua de 1 kHz o 2 kHz grabada en el surco.",
+        "Si el brazo está mal nivelado, la aguja pierde contacto con una de las paredes del surco estéreo, provocando que el círculo de calibración en pantalla (el Scope de Serato o Traktor) pierda redondez o muestre pérdida de señal en uno de los canales. Un VTA bien ajustado garantiza una lectura limpia de la señal timecode y reduce al mínimo la latencia y las fluctuaciones de BPM en pantalla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todos los giradiscos DJ tienen ajuste de altura VTA?",
+      "answer": "No. Los modelos de iniciación o gama básica (como el Audio-Technica AT-LP120XUSB o platos económicos de menos de 250 €) suelen traer la base del brazo fija de fábrica. El anillo VTA regulable suele encontrarse a partir de modelos profesionales como el Reloop RP-7000 MK2, Pioneer PLX-1000, Audio-Technica AT-LP140XP o Technics SL-1200MK7."
+    },
+    {
+      "question": "¿Debo reajustar el VTA cada vez que pongo un vinilo de 180 gramos?",
+      "answer": "No hace falta cambiarlo entre disco y disco durante una sesión; la diferencia entre un vinilo fino de 120 g y uno grueso de 180 g es de menos de 0,6 mm. Ajusta el VTA tomando como referencia un disco de grosor estándar o tu vinilo Timecode habitual."
+    },
+    {
+      "question": "¿En qué orden se calibran el peso, el anti-skating y el VTA?",
+      "answer": "Primero nivela el giradiscos con un nivel de burbuja sobre el plato; segundo, equilibra el brazo y ajusta la fuerza de apoyo (contrapeso); tercero, regula el VTA hasta dejar el brazo paralelo al disco; y cuarto, ajusta el dial de anti-skating."
+    }
+  ]
+}

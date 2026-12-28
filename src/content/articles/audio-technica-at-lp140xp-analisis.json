@@ -1,0 +1,223 @@
+{
+  "id": 10,
+  "slug": "audio-technica-at-lp140xp-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Audio-Technica AT-LP140XP: Análisis del Giradiscos DJ Calidad-Precio",
+  "metaDescription": "Análisis técnico del Audio-Technica AT-LP140XP: tracción directa de alto par, rango pitch ±8/16/24%, brazo en S con altura ajustable y cápsula AT-XP3 incluida.",
+  "primaryKeyword": "audio technica at lp140xp analisis",
+  "secondaryKeywords": [
+    "audio technica at lp140xp analisis opiniones",
+    "audio technica at lp140xp analisis amazon",
+    "audio technica at lp140xp analisis precio",
+    "comprar audio technica at lp140xp analisis"
+  ],
+  "searchIntentSummary": "Intención comercial directa para audio technica at lp140xp analisis con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Audio-Technica AT-LP140XP",
+    "Pioneer DJ PLX-500",
+    "Reloop RP-4000 MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Giradiscos DJ Calidad-Precio",
+    "connectivity": "Salida Phono RCA + cable de tierra GND (sin previo Line ni USB)",
+    "softwareOrFormat": "Vinilo 33/45/78 RPM y sistemas DVS (Serato, Rekordbox, Traktor)",
+    "idealVenue": "Cabina doméstica, estudio personal, bares pequeños y sesiones DVS"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1712,
+  "requiresImage": true,
+  "image": "/images/articles/audio-technica-at-lp140xp-analisis.webp",
+  "imageAlt": "Primer plano del brazo en S, contrapeso y cápsula del giradiscos de tracción directa Audio-Technica AT-LP140XP",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Audio-Technica AT-LP140XP es el mejor giradiscos DJ en relación calidad-precio por debajo de los 450 euros. Su motor de tracción directa de 2,2 kgf·cm supera en fuerza al Pioneer PLX-500 y al Reloop RP-4000 MK2, incluye un brazo en S con ajuste de altura (VTA), tres rangos de pitch hasta ±24% y una cápsula AT-XP3 premontada lista para pinchar desde el primer día.",
+  "comparisonTable": {
+    "caption": "Audio-Technica AT-LP140XP frente a sus rivales directos de gama media-baja",
+    "headers": [
+      "Modelo",
+      "Par de arranque",
+      "Rango de Pitch",
+      "Ajuste altura brazo (VTA)",
+      "Salidas y extras"
+    ],
+    "rows": [
+      [
+        "Audio-Technica AT-LP140XP",
+        "2,2 kgf·cm",
+        "±8%, ±16%, ±24%",
+        "Sí (con bloqueo)",
+        "Phono puro + cápsula AT-XP3"
+      ],
+      [
+        "Pioneer DJ PLX-500",
+        "1,6 kgf·cm",
+        "±8%",
+        "No",
+        "Phono/Line conmutable + USB + cápsula"
+      ],
+      [
+        "Reloop RP-4000 MK2",
+        "1,8 kgf·cm",
+        "±8%, ±16%",
+        "No",
+        "Phono puro + cápsula Ortofon OM Black"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica AT-LP140XP",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "DJs que montan su primera cabina de vinilo o DVS seria sin llegar al precio de un PLX-1000",
+      "priceRange": "395 - 445 € / $429 - $449",
+      "keySpecs": [
+        "Motor de tracción directa de alto par (2,2 kgf·cm) con arranque en menos de 0,7 segundos",
+        "Brazo en forma de S con ajuste vertical de altura (VTA), contrapeso y antiskating",
+        "Rango de pitch seleccionable de ±8%, ±16% y ±24% con botón Quartz Lock",
+        "Velocidades 33 1/3, 45 y 78 RPM más selector de giro inverso (Reverse)",
+        "Cápsula DJ AT-XP3 premontada en portacápsulas AT-HS6 y plato de aluminio fundido"
+      ],
+      "pros": [
+        "Mayor par de arranque y rango de pitch más amplio que el PLX-500 y el RP-4000 MK2",
+        "Incluye ajuste de altura del brazo VTA, una prestación rara por debajo de 500 euros",
+        "Cápsula AT-XP3 robusta de serie con seguimiento estable para cueing y DVS"
+      ],
+      "cons": [
+        "Solo entrega señal Phono (requiere mesa de mezclas DJ o previo Phono externo)",
+        "Cable RCA y toma de tierra fijos en la parte trasera en lugar de desmontables"
+      ],
+      "analysis": "El Audio-Technica AT-LP140XP nació para ocupar el espacio real que dejó la antigua gama doméstica AT-LP120, eliminando el previo USB innecesario para centrar todo el presupuesto en lo que importa a un DJ: motor más potente, plato pesado y brazo regulable. Sus 2,2 kgf·cm de par de arranque marcan una diferencia tangible cuando lanzas un disco a mano o aplicas un ligero toque en el borde del plato para corregir el tempo; responde con agilidad y sin caídas lentas de velocidad. Además, es el único en su franja de precio que mantiene un anillo de ajuste de altura del brazo (VTA), lo que te permite nivelar perfectamente cualquier cápsula Ortofon Concorde o similar si decides actualizar la AT-XP3 en el futuro. Su único compromiso es que emite únicamente señal Phono pura, por lo que siempre debe conectarse a una mesa DJ o preamplificador.",
+      "queryES": "Audio-Technica AT-LP140XP",
+      "queryUS": "Audio-Technica AT-LP140XP"
+    },
+    {
+      "name": "Pioneer DJ PLX-500",
+      "badge": "Alternativa con USB y Salida Line",
+      "bestFor": "Quienes necesitan conectar el plato directo a altavoces activos o digitalizar vinilos",
+      "priceRange": "345 - 385 € / $369 - $389",
+      "keySpecs": [
+        "Tracción directa con par motor de 1,6 kgf·cm y pitch fijo de ±8%",
+        "Preamplificador Phono/Line conmutable y puerto USB-B para grabación",
+        "Incluye cápsula básica, alfombrilla y tapa antipolvo con soporte para portada"
+      ],
+      "pros": [
+        "Se conecta directamente a cualquier altavoz activo o tarjeta de sonido en modo Line",
+        "Puerto USB integrado muy práctico para digitalizar discos antiguos en Rekordbox"
+      ],
+      "cons": [
+        "Menor par motor (1,6 kgf·cm) y sin rangos de pitch ampliados de ±16% o ±24%",
+        "Brazo sin ajuste vertical de altura (VTA)"
+      ],
+      "analysis": "El Pioneer DJ PLX-500 es la alternativa natural si tu uso mezcla la escucha doméstica con la digitalización de discos o no dispones de una mesa con entrada Phono. Gracias a su previo interno y su puerto USB resuelve la conexión en segundos, pero en técnica pura de cabina queda por detrás del AT-LP140XP tanto en fuerza de motor como en flexibilidad del brazo y rango de pitch.",
+      "queryES": "Pioneer DJ PLX-500",
+      "queryUS": "Pioneer DJ PLX-500"
+    },
+    {
+      "name": "Reloop RP-4000 MK2",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos muy ajustados que buscan cápsula Ortofon y ±16% de pitch",
+      "priceRange": "315 - 355 € / $329 - $349",
+      "keySpecs": [
+        "Motor de tracción directa con par de 1,8 kgf·cm y pitch de ±8% / ±16%",
+        "Cápsula Ortofon OM Black premontada de serie",
+        "Chasis metálico de 9,8 kg con botón Reverse y freno electrónico"
+      ],
+      "pros": [
+        "Ahorro aproximado de 70-90 euros por plato frente al AT-LP140XP",
+        "Incluye cápsula Ortofon OM Black equilibrada para empezar"
+      ],
+      "cons": [
+        "Sin ajuste de altura del brazo ni pitch de ±24%",
+        "Ligero descenso de par motor respecto al Audio-Technica"
+      ],
+      "analysis": "Si necesitas comprar dos platos de golpe y cada euro cuenta, el Reloop RP-4000 MK2 ofrece un chasis sólido, un rango de pitch hasta ±16% y una cápsula Ortofon OM Black incluida por algo menos dinero. No llega al par de 2,2 kgf·cm ni al ajuste VTA del AT-LP140XP, pero cumple con solvencia para dar los primeros pasos en vinilo.",
+      "queryES": "Reloop RP-4000 MK2",
+      "queryUS": "Reloop RP-4000 MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "motor-y-pitch-en-practica",
+      "heading": "Motor de 2,2 kgf·cm y pitch hasta ±24%: sensaciones reales al mezclar",
+      "level": 2,
+      "paragraphs": [
+        "En la práctica diaria, el motor de 2,2 kgf·cm del Audio-Technica AT-LP140XP ofrece una respuesta muy equilibrada. Al colocar la yema del dedo sobre la etiqueta del disco para sujetar el primer bombo y soltarlo al ritmo de la pista entrante, el plato alcanza su velocidad de crucero con rapidez y sin ese efecto elástico que sufren los giradiscos económicos de 1,5 kgf·cm.",
+        "El fader de pitch tiene un recorrido suave de 100 mm sin muesca mecánica central, lo que facilita enormemente los ajustes milimétricos cerca del 0% sin que el deslizador caiga en un bloqueo molesto. Mediante los botones adyacentes puedes conmutar entre ±8% para mezcla clásica de house/techno, ±16% para transiciones entre géneros dispares y ±24% para cambios extremos de tempo."
+      ],
+      "bullets": [
+        "Botón Quartz Lock independiente para clavar el tempo exacto al 0,0% al instante.",
+        "Función Reverse útil para efectos creativos puntuales y rutinas sencillas.",
+        "Plato de aluminio fundido a presión con puntos estroboscópicos bien definidos."
+      ]
+    },
+    {
+      "id": "brazo-vta-y-capsula-atxp3",
+      "heading": "Brazo en S con ajuste VTA y rendimiento de la cápsula AT-XP3",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos más infravalorados al elegir un plato DJ es la geometría del brazo. El AT-LP140XP integra un brazo en S metálico con anillo de ajuste de altura (VTA) bloqueable, una característica que suele desaparecer en giradiscos por debajo de los 500 euros. Esto garantiza que, si mañana cambias el portacápsulas original por una cápsula integrada tipo Ortofon Concorde o una Audio-Technica AT-XP7 más alta, puedas mantener el brazo completamente paralelo al vinilo.",
+        "La cápsula AT-XP3 incluida viene premontada y alineada en el portacápsulas AT-HS6. Monta una aguja cónica de 0,6 milésimas diseñada específicamente para soportar una fuerza de apoyo de 3,0 gramos (rango 2,0 a 4,0 g), ofreciendo buena tracción en el surco durante el backcueing sin devorar tus discos."
+      ],
+      "callout": {
+        "label": "Calibración recomendada de fábrica",
+        "text": "Al montar la cápsula AT-XP3 incluida en el AT-LP140XP, equilibra el brazo en flotación horizontal, pon el anillo de escala a cero y gira el contrapeso hasta 3,0 gramos, ajustando igualmente el dial de antiskating a 3 para obtener la máxima estabilidad en cueing."
+      }
+    },
+    {
+      "id": "construccion-y-ausencia-de-usb",
+      "heading": "Construcción amortiguada y por qué no incluye USB ni previo Line",
+      "level": 2,
+      "paragraphs": [
+        "Con sus 10 kilogramos de peso, el chasis del AT-LP140XP combina una base amortiguada que reduce la transmisión de vibraciones de la mesa y cuatro patas de goma ajustables en altura para nivelar el plato con precisión. No alcanza los 14,6 kg del Pioneer PLX-1000 ni está pensado para vibraciones extremas de grandes escenarios, pero en estudios domésticos, bares y eventos pequeños responde con total estabilidad.",
+        "Audio-Technica decidió prescindir en este modelo del preamplificador Phono integrado y del puerto USB que sí incluían sus modelos Hi-Fi. Aunque esto te obliga a conectarlo siempre a una entrada Phono real, también evita que la señal analógica pura pase por circuitos baratos adicionales, logrando un sonido más limpio cuando lo emparejas con una buena mesa DJ."
+      ]
+    },
+    {
+      "id": "dvs-y-scratch-alcance-real",
+      "heading": "Comportamiento con DVS y hasta dónde llega en scratch",
+      "level": 2,
+      "paragraphs": [
+        "Emparejado con vinilos de código de tiempo en Serato DJ Pro, Rekordbox DVS o Traktor Pro, el AT-LP140XP lee la señal con estabilidad constante y sin deriva de BPM. La luz LED de aguja desmontable (con conector tipo RCA superior) ilumina bien el surco en habitaciones con poca luz, aunque su haz es más cálido y algo menos intenso que el de los LED blancos de gama alta.",
+        "En cuanto al scratch, permite practicar todos los cortes fundamentales (baby, chirp, flare, transform) sin problemas en casa. Únicamente si ya tienes nivel avanzado de turntablism y realizas rutinas de beat juggling muy agresivas notarás la diferencia frente a los 4,5 kgf·cm de un Reloop RP-7000 MK2."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar el Audio-Technica AT-LP140XP y qué necesitas aparte",
+    "paragraphs": [
+      "El Audio-Technica AT-LP140XP es la compra más inteligente si quieres aprender a pinchar con vinilo o montar un sistema DVS fiable en casa sin pagar los 1.400 euros que cuesta una pareja de PLX-1000. Ofrece el mejor equilibrio entre fuerza de motor (2,2 kgf·cm), rango de pitch ampliado hasta ±24% y un brazo completo con ajuste VTA que te acompañará durante años incluso si actualizas la cápsula.",
+      "Antes de añadirlo al carrito, comprueba que tu mesa de mezclas o interfaz de audio tenga entradas etiquetadas como PHONO y un tornillo de tierra (GND). Si pensabas enchufarlo directamente a unos monitores de estudio sin mesa intermedia, necesitarás añadir un preamplificador Phono externo o elegir el Pioneer PLX-500.",
+      "También ten en cuenta que la alfombrilla incluida en la caja es de fieltro estándar; si buscas un deslizamiento más rápido para scratch, invertir 15 euros en un par de slipmats finos con lámina antifricción mejorará al instante la sensación bajo los dedos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Audio-Technica AT-LP140XP incluye cápsula, aguja y tapa?",
+      "answer": "Sí. Viene en la caja con la cápsula DJ AT-XP3 premontada en su portacápsulas AT-HS6, contrapeso, alfombrilla de fieltro, adaptador para discos de 45 RPM, luz de aguja desmontable y tapa antipolvo transparente con bisagras."
+    },
+    {
+      "question": "¿Puedo conectar el AT-LP140XP directamente a altavoces autoamplificados?",
+      "answer": "No directamente. El AT-LP140XP no tiene preamplificador Phono integrado, por lo que su señal es muy baja y sin ecualización RIAA. Debes conectarlo siempre a la entrada Phono de una mesa de mezclas DJ, un amplificador con entrada Phono o un previo Phono externo."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el AT-LP120XUSB y el AT-LP140XP?",
+      "answer": "El AT-LP120XUSB está pensado para escucha Hi-Fi doméstica con previo Line/USB integrado y menor par motor (1,0 kgf·cm). El AT-LP140XP está diseñado para DJ: duplica el par motor hasta 2,2 kgf·cm, añade brazo con ajuste de altura VTA, rango de pitch hasta ±24% y cápsula DJ AT-XP3."
+    },
+    {
+      "question": "¿Sirve el Audio-Technica AT-LP140XP para usar con Rekordbox DVS o Serato?",
+      "answer": "Sí, es totalmente compatible con cualquier sistema DVS siempre que lo conectes a una mesa de mezclas o tarjeta de sonido certificada con entradas Phono y utilices los vinilos de código de tiempo del software correspondiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "como-calibrar-brazo-giradiscos-dj-contrapeso-antiskating",
+    "traccion-directa-vs-correa-giradiscos-dj",
+    "que-es-sistema-dvs-digital-vinyl-system-como-funciona"
+  ]
+}

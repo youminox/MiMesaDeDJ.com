@@ -1,0 +1,190 @@
+{
+  "id": 230,
+  "slug": "como-grabar-tu-sesion-dj-en-rekordbox-serato-sin-saturar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Grabar tu Sesión DJ Internamente en Rekordbox, Serato y VirtualDJ",
+  "metaDescription": "Ajuste del headroom de grabación (-6 dB), por qué el streaming bloquea la grabación interna y cómo usar una grabadora externa como alternativa.",
+  "primaryKeyword": "grabar sesion dj rekordbox serato",
+  "secondaryKeywords": [
+    "grabar sesion dj rekordbox serato guia",
+    "grabar sesion dj rekordbox serato paso a paso",
+    "grabar sesion dj rekordbox serato dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver grabar sesion dj rekordbox serato en cabina DJ.",
+  "amazonBrandsModels": [
+    "Tascam DR-05X",
+    "Zoom H1essential"
+  ],
+  "gearSpecBadge": {
+    "category": "Grabación de Sesiones DJ (Interna y Externa)",
+    "connectivity": "Grabación interna USB o línea estéreo RCA/TRS externa",
+    "softwareOrFormat": "WAV 24-bit/44.1 kHz, FLAC o MP3 320 kbps (-6 dB headroom)",
+    "idealVenue": "Sesiones en casa, podcasts, promos para clubes y directos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar tu sesión DJ internamente en Rekordbox, Serato o VirtualDJ sin distorsión, ajusta la ganancia de grabación digital de modo que los picos máximos se sitúen entre -6 dB y -3 dB (dejando headroom para transiciones con dos temas sonando) y exporta en formato WAV o FLAC. Si utilizas música en streaming (TIDAL, Beatport, SoundCloud), el botón REC interno se bloqueará por derechos de autor y necesitarás una grabadora externa conectada a la salida Booth o REC Out.",
+  "products": [
+    {
+      "name": "Tascam DR-05X Grabadora de Audio Portátil e Interfaz",
+      "badge": "Grabadora Externa Clásica",
+      "bestFor": "Grabar sesiones desde mesas analógicas, CDJs o cuando pinchas con streaming",
+      "priceRange": "95 - 119 € / $99 - $119",
+      "keySpecs": [
+        "Entrada de línea estéreo minijack 3,5 mm con atenuación de nivel",
+        "Grabación en tarjeta microSD hasta WAV 24-bit / 96 kHz",
+        "Funciona también como interfaz de audio USB para ordenador",
+        "Autonomía superior a 17 horas con dos pilas AA o alimentación USB"
+      ],
+      "pros": [
+        "Totalmente independiente del ordenador: cero consumo de CPU durante el set",
+        "Permite grabar sets con música de TIDAL, Beatport o vinilos reales"
+      ],
+      "cons": [
+        "Exige vigilar el nivel de entrada manual para no saturar si la salida es muy alta"
+      ],
+      "analysis": "La Tascam DR-05X lleva años siendo la compañera fija en la mochila de muchos DJs de club. Conectando la salida REC Out de una mesa Pioneer DJM o Allen & Heath a su entrada de línea mediante un cable dual RCA a minijack, grabas el set íntegro en WAV con calidad de estudio sin depender de si el ordenador va cargado o si las pistas vienen de streaming.",
+      "queryES": "Tascam DR-05X grabadora audio",
+      "queryUS": "Tascam DR-05X audio recorder"
+    },
+    {
+      "name": "Zoom H1essential Grabadora Portátil 32-bit Float",
+      "badge": "Cero Saturación (32-bit Float)",
+      "bestFor": "Grabar en clubes o eventos donde el volumen sube sin avisar y no quieres riesgo de clipping",
+      "priceRange": "99 - 115 € / $99 - $110",
+      "keySpecs": [
+        "Conversores duales con grabación en coma flotante de 32 bits (32-bit float)",
+        "Entrada de línea / micro estéreo de 3,5 mm y puerto USB-C",
+        "Pantalla OLED de alto contraste para monitorizar en cabinas oscuras"
+      ],
+      "pros": [
+        "Su rango dinámico de 32 bits evita el recorte digital aunque el pico supere los 0 dB",
+        "Muy compacta y ligera para apoyar en cualquier esquina de la mesa"
+      ],
+      "cons": [
+        "No incluye cable RCA-minijack ni tarjeta microSD en el paquete básico"
+      ],
+      "analysis": "La gran ventaja de la Zoom H1essential frente a grabadoras de 24 bits es la tecnología 32-bit float. Si durante un festival o una sesión animada alguien sube la ganancia del canal por encima del rojo, la grabación conserva la onda intacta y puedes normalizarla después en Audacity o Ableton sin oír distorsión cuadrada.",
+      "queryES": "Zoom H1essential grabadora 32 bit",
+      "queryUS": "Zoom H1essential 32 bit float recorder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ajuste-headroom-menos-6-db",
+      "heading": "1. El secreto de los -6 dB: cómo evitar que tu sesión sature al mezclar",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al grabar un mix en casa es ajustar el volumen de grabación para que llegue casi al límite de 0 dB mientras suena una sola canción. Todo parece correcto hasta que inicias la mezcla: al sumar dos temas completos al mismo tiempo —especialmente si ambos tienen bombos y bajos abiertos— la suma acústica sube entre 3 y 6 dB, golpeando el techo digital y generando un chasquido metálico irreversible llamado clipping.",
+        "La regla de oro en grabación digital es trabajar con margen dinámico o headroom. Ajusta las ganancias (Trim) de cada canal para que los vúmetros de tu software marquen verde/amarillo, y regula el deslizador de nivel REC en pantalla para que los picos máximos durante una mezcla intensa ronden entre -6 dB y -3 dB. Un archivo WAV grabado a -6 dB sonará más bajo al principio, pero conserva toda la pegada intacta y podrás subirlo a -0,5 dB en postproducción en diez segundos."
+      ],
+      "bullets": [
+        "Graba siempre en formato sin compresión (WAV 44.1 kHz / 16 o 24 bits) antes de comprimir a MP3 para subir a SoundCloud o Mixcloud.",
+        "Nunca actives el limitador agresivo del software mientras grabas si buscas una dinámica natural."
+      ]
+    },
+    {
+      "id": "como-grabar-en-rekordbox-serato-virtualdj",
+      "heading": "2. Configuración rápida en Rekordbox, Serato DJ Pro y VirtualDJ",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada programa sitúa el módulo de grabación en una pestaña distinta, el flujo de señal es muy similar. En Rekordbox (modo Performance), pulsa el icono REC en la esquina superior izquierda para desplegar el panel inferior, elige la fuente de entrada (normalmente Master Out) y ajusta la ruleta virtual de ganancia hasta que el medidor esté en la zona óptima. En Serato DJ Pro, abre la pestaña REC superior, selecciona 'Mix' en el desplegable de fuente, escribe el nombre de la sesión y vigila el medidor horizontal antes de pulsar Record.",
+        "VirtualDJ ofrece además opciones automáticas muy cómodas: en su pestaña Record puedes elegir formato WAV, MP3 o incluso dividir pistas automáticamente con un archivo CUE para sesiones largas. Eso sí, en los tres programas asegúrate de tener suficiente espacio libre en el disco duro, ya que una sesión de una hora en WAV ocupa alrededor de 630 MB."
+      ]
+    },
+    {
+      "id": "por-que-bloquean-grabacion-con-streaming",
+      "heading": "3. Por qué se bloquea el botón REC cuando usas música en streaming",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs se llevan una sorpresa desagradable al pulsar el botón de grabar y descubrir que está desactivado en gris o muestra un mensaje de error. Esto ocurre siempre que tienes cargada al menos una pista procedente de servicios de streaming como TIDAL, Beatport Streaming, Beatsource, Apple Music o SoundCloud Go+.",
+        "Por acuerdos de licencias y protección anticopia (DRM) con las discográficas, tanto Rekordbox como Serato y VirtualDJ tienen prohibido por contrato generar archivos de audio descargables en tu disco duro a partir de pistas en streaming. Incluso si mezclas cinco temas MP3 propios y metes una sola canción de TIDAL en el minuto cuarenta, la grabación interna se detendrá o bloqueará automáticamente."
+      ],
+      "callout": {
+        "label": "Cómo grabar sets que combinan MP3 y streaming",
+        "text": "Si tu biblioteca mezcla archivos propios y pistas de TIDAL o Beatport, la única solución fiable y con buena calidad es usar una grabadora externa conectada a la salida física Master 2, Booth o REC Out de tu controladora o mesa de mezclas."
+      }
+    },
+    {
+      "id": "tabla-comparativa-metodos-grabacion",
+      "heading": "4. Grabación interna vs. grabadora externa vs. interfaz de audio",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el método adecuado depende de si pinchas con archivos locales en ordenador, con pendrives USB en reproductores autónomos o con servicios de streaming."
+      ],
+      "table": {
+        "caption": "Opciones para grabar una sesión DJ según tu equipo",
+        "headers": [
+          "Método",
+          "Funciona con Streaming",
+          "Funciona en Club (CDJ/USB)",
+          "Calidad de audio",
+          "Riesgo de fallo"
+        ],
+        "rows": [
+          [
+            "REC interno (Software)",
+            "No (bloqueado por DRM)",
+            "No (salvo modo HID con PC)",
+            "Excelente (directo digital)",
+            "Bajo si el PC tiene buen buffer"
+          ],
+          [
+            "Grabadora externa (Tascam/Zoom)",
+            "Sí (graba la salida analógica)",
+            "Sí (desde REC Out de mesa)",
+            "Muy alta (WAV 24/32 bits)",
+            "Mínimo (independiente del PC)"
+          ],
+          [
+            "Interfaz USB + Audacity",
+            "Sí (bucle físico de línea)",
+            "Sí (requiere portátil aparte)",
+            "Muy alta",
+            "Medio (más cables en cabina)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "postproduccion-rapida-para-subir-tu-mix",
+      "heading": "5. El toque final antes de subir tu sesión a Mixcloud o YouTube",
+      "level": 2,
+      "paragraphs": [
+        "Una vez terminada la sesión en WAV a -6 dB, ábrela en un editor gratuito como Audacity. Recorta los silencios iniciales y finales con un fundido limpio de un par de segundos y aplica el efecto 'Normalizar' ajustando el pico máximo a -1,0 dB (o -0,5 dB). Con este simple paso tu set sonará con un volumen comercial competitivo al lado de cualquier podcast profesional, pero sin haber perdido dinámica ni aplastado los bombos.",
+        "Si vas a grabar vídeo para YouTube o redes sociales, evita usar el micrófono del móvil captando el aire de la habitación. Graba el audio limpio con los métodos anteriores y sincronízalo después con el vídeo en tu editor usando un golpe de palma o el primer bombo como referencia visual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi grabación suena mucho más baja que las canciones sueltas en Spotify?",
+      "answer": "Es completamente normal: tu sesión se grabó dejando headroom (-6 dB) para no distorsionar, mientras que los temas comerciales están limitados al límite de 0 dB. Normaliza el archivo WAV a -1 dB antes de exportarlo a MP3."
+    },
+    {
+      "question": "¿En qué salida de la mesa debo conectar una grabadora externa?",
+      "answer": "Usa siempre la salida REC Out (nivel fijo independiente del Master) si tu mesa la tiene. Si pinchas con una controladora que solo tiene Master RCA y Booth TRS, usa una de ellas dejando el potenciómetro en un punto fijo durante todo el set."
+    },
+    {
+      "question": "¿Puedo grabar el micrófono en la grabación interna de Rekordbox?",
+      "answer": "Depende de la controladora. Muchas controladoras de gama básica envían el micrófono directamente por hardware a la salida Master sin pasarlo por la tarjeta de sonido de vuelta al software, por lo que no queda registrado en el REC interno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

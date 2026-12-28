@@ -1,0 +1,190 @@
+{
+  "id": 142,
+  "slug": "como-hacer-bass-swap-intercambio-graves-limpio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Hacer el Intercambio de Graves (Bass Swap) sin Embarrar la Mezcla",
+  "metaDescription": "La técnica esencial de ecualización de 3 bandas para evitar cancelaciones de fase y choques de subgraves al solapar dos bombos.",
+  "primaryKeyword": "bass swap intercambio graves dj",
+  "secondaryKeywords": [
+    "bass swap intercambio graves dj guia",
+    "bass swap intercambio graves dj paso a paso",
+    "bass swap intercambio graves dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver bass swap intercambio graves dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Allen & Heath Xone:23C"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Mezcla y Ecualización DJ",
+    "connectivity": "Ecualizador de 3 o 4 bandas (Isolator o EQ estándar)",
+    "softwareOrFormat": "Rekordbox, Serato, Traktor, Vinilo y CDJ",
+    "idealVenue": "Sesiones de house, techno, reggaetón, EDM y transiciones largas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ],
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El intercambio de graves o Bass Swap consiste en bajar el potenciómetro Low (graves) de la pista entrante antes de subir su fader, dejar que los medios y agudos entren progresivamente y, justo en el inicio de una frase musical (cada 8 o 16 compases), intercambiar simultáneamente ambos potenciómetros Low: subes los graves del tema nuevo al centro (12 en punto) mientras cortas los graves del tema saliente para evitar que dos bombos choquen o saturen el sistema.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Ideal para Practicar EQ",
+      "bestFor": "DJs principiantes e intermedios que quieren dominar el Bass Swap con ecualizador de 3 bandas tipo club",
+      "priceRange": "299 - 329 € / $299 - $319",
+      "keySpecs": [
+        "Ecualizador de 3 bandas por canal (Hi, Mid, Low) con corte limpio y tacto idéntico al estándar Pioneer",
+        "Filtro Sound Color (CFX) independiente debajo de cada EQ para suavizar entradas",
+        "Medidores de nivel LED por canal para vigilar la ganancia antes de cruzar graves"
+      ],
+      "pros": [
+        "Perillas bien espaciadas para girar dos potenciómetros Low a la vez con comodidad",
+        "Permite elegir en Rekordbox entre modo EQ estándar (-26 dB) o Isolator (corte total -∞ dB)"
+      ],
+      "cons": [
+        "Recorrido de faders de volumen corto frente a mesas profesionales de 60 mm"
+      ],
+      "analysis": "Practicar el intercambio de graves requiere que las perillas tengan buen espaciado y resistencia predecible. La Pioneer DJ DDJ-FLX4 replica la ergonomía exacta de las mesas DJM de club y permite conmutar en Rekordbox entre ecualización clásica y modo Isolator, ayudándote a entrenar el oído para detectar cuándo dos líneas de bajo suman demasiada energía.",
+      "queryES": "Pioneer DJ DDJ FLX4",
+      "queryUS": "Pioneer DJ DDJ FLX4"
+    },
+    {
+      "name": "Allen & Heath Xone:23C",
+      "badge": "Corte Total Analógico",
+      "bestFor": "DJs de vinilo, house o techno que buscan una mesa analógica de 2+2 canales con Total Kill en graves",
+      "priceRange": "390 - 440 € / $419 - $459",
+      "keySpecs": [
+        "Ecualizador analógico de 3 bandas con corte Total Kill (-∞ dB) real en frecuencias bajas, medias y altas",
+        "Filtro VCF analógico asignable con control de resonancia y frecuencia",
+        "Tarjeta de sonido USB interna de 4 canales estéreo a 96 kHz / 24 bits"
+      ],
+      "pros": [
+        "El corte Total Kill elimina por completo el subgrave saliente sin dejar residuos",
+        "Calidad sonora analógica cálida con gran margen dinámico en mezclas largas"
+      ],
+      "cons": [
+        "No incluye efectos digitales internos como Echo o Reverb"
+      ],
+      "analysis": "Si quieres notar cómo suena un Bass Swap limpio en circuito analógico, la Allen & Heath Xone:23C es una escuela excelente. Su ecualizador de 3 bandas corta por completo la banda de graves cuando giras la perilla totalmente a la izquierda, garantizando que el bombo de la pista anterior desaparezca sin dejar cola.",
+      "queryES": "Allen Heath Xone 23C",
+      "queryUS": "Allen Heath Xone 23C"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-chocan-dos-graves-a-la-vez",
+      "heading": "1. Qué ocurre acústicamente cuando dejas dos bombos sonando juntos",
+      "level": 2,
+      "paragraphs": [
+        "Las frecuencias graves (entre 35 Hz y 150 Hz) tienen longitudes de onda muy largas y transportan la mayor parte de la energía acústica de una canción. Cuando dos pistas reproducen sus bombos y líneas de bajo simultáneamente al mismo volumen, sus ondas se suman o se restan de forma impredecible.",
+        "Si las ondas coinciden en fase, la suma de energía dispara el nivel maestro entre +3 y +6 dB de golpe, activando los limitadores del equipo PA y haciendo que la pista suene saturada y embarrada. Si coinciden en contrafase, los graves se cancelan parcialmente entre sí y el sonido pierde fuerza de repente, dejando la mezcla vacía."
+      ],
+      "bullets": [
+        "Saturación en el Master: el limitador comprime toda la mezcla y apaga el brillo de los platos y voces.",
+        "Cancelación de fase: el bombo pierde pegada física aunque los dos faders estén arriba.",
+        "Confusión rítmica: si dos bajos con distinto patrón de notas se solapan, la línea melódica suena sucia."
+      ]
+    },
+    {
+      "id": "paso-a-paso-del-bass-swap-clasico",
+      "heading": "2. Cómo ejecutar un Bass Swap limpio en 4 pasos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de subir el fader del canal entrante (Canal B), gira su potenciómetro de graves (Low) hacia la izquierda (alrededor de las 7 u 8 en punto en modo EQ, o totalmente cerrado en modo Isolator). Ajusta también ligeramente los medios (Mid) a las 10 u 11 en punto para que no compita con la voz principal del Canal A.",
+        "Sube el fader del Canal B hasta arriba en el inicio de una frase musical. Escucharás los hi-hats, palmas y texturas del tema nuevo encima de la base del tema viejo. Espera al siguiente cambio de frase (habitualmente tras 8 o 16 compases, justo en el primer golpe tras un redoble o pausa) y realiza el intercambio: gira el Low del Canal B hacia las 12 en punto al mismo ritmo que bajas el Low del Canal A hacia la izquierda."
+      ]
+    },
+    {
+      "id": "modos-eq-vs-isolator-y-frecuencias",
+      "heading": "3. Diferencias entre EQ estándar, Isolator y Filtro Paso Alto (HPF)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las mesas ni todos los softwares reaccionan igual al girar la perilla Low. Entender qué curva de corte estás usando evita sorpresas al cambiar de cabina."
+      ],
+      "table": {
+        "caption": "Comparativa de herramientas para controlar graves durante una transición",
+        "headers": [
+          "Herramienta",
+          "Atenuación máxima",
+          "Rango típico de corte",
+          "Velocidad recomendada",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "EQ Estándar (Pioneer DJM)",
+            "-26 dB",
+            "Por debajo de 70 - 150 Hz",
+            "Rápida (1 golpe) o media (2-4 compases)",
+            "Transiciones fluidas de house y comercial"
+          ],
+          [
+            "Isolator / Total Kill (Allen & Heath)",
+            "-∞ dB (silencio total)",
+            "Por debajo de 120 - 250 Hz",
+            "Precisa en el primer tiempo del compás",
+            "Techno, minimal y mezcla larga a 3-4 decks"
+          ],
+          [
+            "Filtro Paso Alto (HPF / Color FX)",
+            "Corte progresivo",
+            "Barrido desde 20 Hz hasta 1 kHz+",
+            "Progresiva durante 8 o 16 compases",
+            "Entradas suaves y salidas limpias tras el swap"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "variantes-progresivas-y-uso-del-filtro",
+      "heading": "4. Bass Swap instantáneo vs intercambio progresivo",
+      "level": 2,
+      "paragraphs": [
+        "El intercambio instantáneo en un solo tiempo funciona de maravilla cuando el tema entrante tiene un drop claro o una línea de bajo con mucha pegada que debe tomar el protagonismo de golpe. Para que suene natural, tus dos manos deben moverse a la misma velocidad en direcciones opuestas.",
+        "En estilos más hipnóticos como el deep house o el techno melódico, el intercambio progresivo suele quedar más elegante: en lugar de cruzar las perillas de golpe, ve subiendo los graves del Canal B de las 8 a las 10 durante cuatro compases mientras bajas el Canal A de las 12 a las 10, terminando el cruce en el siguiente bloque musical. Así la energía en pista nunca da un salto brusco."
+      ],
+      "callout": {
+        "label": "Truco de cabina: revisa el Trim antes del intercambio",
+        "text": "Un fallo muy habitual es hacer un Bass Swap perfecto a nivel rítmico y notar que la pista cae de volumen. Eso ocurre porque la pista entrante tiene menos ganancia (Trim) o una producción más antigua. Iguala siempre los medidores LED individuales con el Low abierto en preescucha antes de bajar el canal anterior."
+      }
+    },
+    {
+      "id": "errores-comunes-al-ecualizar-graves",
+      "heading": "5. Tres errores frecuentes que arruinan el intercambio de graves",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar el potenciómetro Low del tema saliente abierto a la mitad mientras empiezas a bajar su fader de volumen. Incluso al 50 %, el subgrave sigue sumando energía innecesaria. Una vez que el tema nuevo asume el liderazgo rítmico, el grave del tema viejo debe quedar cortado casi por completo.",
+        "El segundo error es hacer el cambio fuera de frase (por ejemplo, en el compás 5 de una estructura de 8), lo que descoloca al público que espera el cambio de energía en el tiempo fuerte. El tercero consiste en girar el potenciómetro más allá de las 12 en punto para compensar falta de volumen: dar ganancia positiva (+6 dB) en graves distorsiona la señal mucho antes de que suene más fuerte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar el modo EQ (-26 dB) o Isolator (-∞ dB) para hacer Bass Swap?",
+      "answer": "Depende de tu estilo. El modo Isolator corta por completo los graves y ofrece transiciones quirúrgicas ideales para techno o mezclas largas, pero exige mucha precisión rítmica porque cualquier error se nota más. El modo EQ estándar (-26 dB) deja un ligero rastro de cuerpo que perdona pequeños desajustes."
+    },
+    {
+      "question": "¿Puedo hacer Bass Swap usando el filtro paso alto (HPF) en lugar de la perilla Low?",
+      "answer": "Sí, aunque el resultado es distinto. El filtro HPF recorta tanto los graves como los medios-graves a medida que lo subes, lo que adelgaza más el sonido del tema. Muchos DJs entran con la perilla Low cerrada, hacen el Bass Swap con los potenciómetros de EQ y luego usan suavemente el filtro HPF para retirar el tema saliente."
+    },
+    {
+      "question": "¿Qué hago si los dos temas tienen distinta tonalidad en la línea de bajo?",
+      "answer": "Si las líneas de bajo chocan armónicamente (suenan desafinadas juntas), evita el intercambio progresivo. Espera a una parte de percusión sin bajo melódico o realiza un Bass Swap instantáneo justo en el golpe 1 de una nueva frase para que ambas notas nunca convivan a la vez."
+    }
+  ]
+}

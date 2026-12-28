@@ -1,0 +1,179 @@
+{
+  "id": 92,
+  "slug": "como-conectar-microfono-controladora-dj-sin-acoples",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Conectar un Micrófono a tu Cabina DJ y Usar Talkover sin Acoples",
+  "metaDescription": "Micrófono dinámico cardioide vs condensador, ubicación detrás de los altavoces, corte de graves y ajuste de atenuación Talkover para animar fiestas.",
+  "primaryKeyword": "conectar microfono controladora dj sin acoples",
+  "secondaryKeywords": [
+    "conectar microfono controladora dj sin acoples guia",
+    "conectar microfono controladora dj sin acoples paso a paso",
+    "conectar microfono controladora dj sin acoples dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver conectar microfono controladora dj sin acoples en cabina DJ.",
+  "amazonBrandsModels": [
+    "Shure SM58 microfono dinamico"
+  ],
+  "gearSpecBadge": {
+    "category": "Microfonía y Control de Feedback en Cabina",
+    "connectivity": "XLR balanceado o Jack 6,35 mm TRS hacia entrada MIC",
+    "softwareOrFormat": "Micrófono Dinámico Cardioide / Función Talkover",
+    "idealVenue": "Bodas, eventos móviles, bares musicales y animación en salas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1468,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un micrófono a tu controladora DJ sin acoples (feedback), utiliza siempre un micrófono dinámico cardioide o supercardioide —nunca uno de condensador—, conéctalo mediante cable XLR o TRS balanceado, colócate físicamente detrás de los altavoces PA, recorta graves por debajo de 100 Hz y ajusta la ganancia sin pasar del punto donde empieza a brillar el ambiente.",
+  "products": [
+    {
+      "name": "Shure SM58-LC / SM58S Micrófono Dinámico Cardioide",
+      "badge": "Estándar Indestructible de Cabina",
+      "bestFor": "DJs de bodas, eventos y salas que buscan voz nítida, máximo rechazo a acoples y resistencia a caídas",
+      "priceRange": "99 - 115 € / $99 - $109",
+      "keySpecs": [
+        "Cápsula dinámica con patrón polar cardioide uniforme que rechaza el sonido lateral y trasero",
+        "Respuesta en frecuencia moldeada para voz (50 Hz - 15 kHz) con atenuación natural de graves",
+        "Filtro anti-viento esférico integrado y sistema neumático antigolpes para ruidos de manejo",
+        "Disponible sin interruptor (SM58-LC) o con interruptor de encendido/apagado (SM58S)"
+      ],
+      "pros": [
+        "Prácticamente inmune a los acoples frente a otros micrófonos económicos de gran apertura",
+        "Construcción metálica capaz de aguantar caídas al suelo en mitad de una boda"
+      ],
+      "cons": [
+        "No incluye cable XLR en la caja estándar (debes comprarlo aparte según la toma de tu controladora)"
+      ],
+      "analysis": "El Shure SM58 es el micrófono más utilizado en cabinas DJ de todo el mundo por una razón estrictamente acústica: su patrón cardioide y su realce natural en presencia (entre 2 kHz y 5 kHz) permiten que la voz corte por encima de la música sin necesidad de subir demasiado la ganancia. Al no requerir alimentación phantom ni captar reflejos lejanos de la sala, reduce drásticamente el riesgo de pitidos incluso en salones con mucha reverberación.",
+      "queryES": "Shure SM58 microfono dinamico",
+      "queryUS": "Shure SM58 dynamic microphone"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dinamico-cardioide-vs-condensador",
+      "heading": "1. Por qué debes usar un micrófono dinámico cardioide y evitar los de condensador",
+      "level": 2,
+      "paragraphs": [
+        "El primer motivo por el que un micrófono empieza a pitar nada más subir el potenciómetro en una fiesta es elegir el tipo de cápsula equivocado. Los micrófonos de condensador (muy populares en podcasts o estudios de grabación) tienen una membrana ultraligera pensada para captar detalles sutiles a distancia y suelen requerir alimentación Phantom de +48 V que la mayoría de controladoras DJ ni siquiera proporcionan.",
+        "En una cabina con altavoces sonando a 95 o 100 dB, necesitas un micrófono dinámico con patrón polar cardioide o supercardioide. Su cápsula es menos sensible al ruido lejano de la sala y capta principalmente la voz que llega de frente a menos de cinco centímetros de la rejilla, rechazando gran parte del sonido que entra por la parte trasera del cuerpo del micrófono."
+      ],
+      "bullets": [
+        "Dinámico cardioide (ej. Shure SM58, Sennheiser e835): ideal para cabinas DJ y directo.",
+        "Condensador de estudio o USB: prohibido junto a equipos PA por su altísima sensibilidad al acople."
+      ]
+    },
+    {
+      "id": "ubicacion-fisica-altavoces-monitores",
+      "heading": "2. Ubicación física en cabina: la regla de los altavoces y el monitor Booth",
+      "level": 2,
+      "paragraphs": [
+        "El acople acústico (feedback) se produce cuando el sonido que sale de los altavoces entra de nuevo por la cápsula del micrófono, se vuelve a amplificar en la controladora y crea un bucle infinito en una frecuencia concreta. Por muy buen micrófono que compres, si apuntas con la rejilla hacia un altavoz activo a dos metros, pitará de inmediato.",
+        "Coloca siempre los altavoces PA principales por delante de tu mesa de DJ, apuntando hacia el público y ligeramente alejados de los laterales de la cabina. Si utilizas un monitor de cabina (Booth) apuntando hacia tu cara, baja su volumen o apágalo temporalmente con el botón Booth Level cada vez que vayas a hablar por el micrófono, ya que el monitor suele apuntar justo hacia la zona trasera o lateral del micro."
+      ],
+      "callout": {
+        "label": "Nunca tapes la rejilla con la mano",
+        "text": "Agarrar el micrófono cubriendo la bola metálica superior con la palma de la mano ('cupping') destruye el patrón polar cardioide del fabricante, convierte el micrófono en omnidireccional y dispara los acoples en frecuencias medias-agudas en menos de un segundo."
+      }
+    },
+    {
+      "id": "ajustes-ecualizacion-ganancia-tabla",
+      "heading": "3. Ajuste correcto de cableado, ganancia y ecualización paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el canal de micro en un evento, verifica el tipo de conector de tu equipo. Las controladoras de iniciación suelen llevar una toma Jack de 6,35 mm no balanceada (TS) o balanceada (TRS), mientras que los modelos de gama media y alta incorporan conectores combo XLR/TRS. Utiliza un cable XLR a XLR o XLR a Jack TRS siempre que tu mesa lo permita.",
+        "Sigue esta tabla de ajuste rápido durante la prueba de sonido (antes de que entre el público) para dejar la ganancia y la ecualización calibradas sin sorpresas."
+      ],
+      "table": {
+        "caption": "Guía de calibración del canal MIC en controladoras y mesas DJ",
+        "headers": [
+          "Parámetro en cabina",
+          "Ajuste recomendado",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Nivel / Gain MIC",
+            "Sube hasta escuchar tu voz clara a 3 dedos de la boca y retrocede un 10 %",
+            "Deja margen de seguridad antes del umbral de pitido"
+          ],
+          [
+            "EQ Graves (Low / HPF)",
+            "Recorta entre -3 dB y -6 dB (o activa filtro 100 Hz)",
+            "Elimina golpes de aire ('p', 'b') y retumbes de subgraves"
+          ],
+          [
+            "EQ Agudos (High)",
+            "Plano (0 dB) o recorte suave (-2 dB) si hay siseo",
+            "Evita el clásico pitido agudo de 4 kHz - 8 kHz en salas con eco"
+          ],
+          [
+            "Efectos / Echo en MIC",
+            "Desactivados al hablar; úsalos solo para cantar",
+            "La reverb y el delay prolongan la energía y facilitan el feedback"
+          ],
+          [
+            "Volumen Booth",
+            "Atenuado o apagado al usar el micrófono",
+            "Impide que el monitor cercano retroalimente la cápsula"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-funcion-talkover",
+      "heading": "4. Cómo configurar y usar la función Talkover con naturalidad",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de mesas de mezclas y controladoras profesionales incorporan un selector de tres posiciones para el micrófono: Off, On y Talkover. Cuando activas el modo Talkover, el circuito interno detecta tu voz y atenúa automáticamente el volumen de la música que suena en el Master (normalmente entre -12 dB y -20 dB) para que tus palabras se entiendan sin tener que bajar los faders manualmente.",
+        "El secreto para que el Talkover suene elegante es no dejarlo activado todo el tiempo ni hablar demasiado lejos del micrófono. Si hablas lejos, el umbral de detección puede cortar y subir la música de golpe entre palabra y palabra (efecto bombeo). En mesas como las Pioneer DJM o controladoras avanzadas, puedes entrar en el menú Utility o en las preferencias del software para suavizar la atenuación a -12 dB o -15 dB en lugar de -24 dB, evitando que la pista se apague por completo."
+      ],
+      "bullets": [
+        "Usa Talkover para avisos claros en bodas o presentaciones, y el modo MIC On normal si solo vas a lanzar un saludo corto sobre un break instrumental.",
+        "Apaga el micrófono físicamente (botón Off) en cuanto termines de hablar para que no capte ruido ambiente ni vibraciones de la mesa."
+      ]
+    },
+    {
+      "id": "microfonos-inalambricos-en-cabina",
+      "heading": "5. Precauciones extra si conectas micrófonos inalámbricos para invitados",
+      "level": 2,
+      "paragraphs": [
+        "En bodas y eventos corporativos es habitual conectar un receptor inalámbrico UHF (como un Shure BLX o Sennheiser XSW) a la entrada de micrófono de la controladora para los discursos o para animar desde la pista. En este escenario el riesgo de acople se multiplica porque el invitado suele caminar justo por delante de los altavoces PA sosteniendo el micrófono a la altura del pecho.",
+        "Para sobrevivir a discursos sin pitidos, ajusta la ganancia del receptor inalámbrico a nivel de micrófono (no de línea si entras a una toma MIC) y pide a quien vaya a hablar que se sitúe al centro de la pista, nunca pegado a uno de los altavoces. Si tu controladora tiene un segundo canal libre o usas una pequeña mesa de sonido externa antes de los altavoces, pasar el inalámbrico por un canal con compresor y filtro paso alto te dará un control muy superior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi micrófono suena muy bajo aunque suba el volumen de la controladora?",
+      "answer": "Suele ocurrir por usar un micrófono con impedancia inadecuada, un cable defectuoso (por ejemplo, un cable estéreo TRS mal adaptado a una entrada mono) o hablar demasiado lejos de la cápsula. En un micrófono dinámico debes mantener la boca a 2 o 4 centímetros de la rejilla."
+    },
+    {
+      "question": "¿Puedo conectar un micrófono directamente por Jack si mi controladora no tiene XLR?",
+      "answer": "Sí. Solo necesitas un cable de XLR hembra (lado del micrófono) a Jack de 6,35 mm (lado de la controladora). Verifica en el manual de tu controladora si la toma acepta Jack TRS balanceado o TS mono para elegir el cable correcto."
+    },
+    {
+      "question": "¿Se graba mi voz si grabo la sesión desde Rekordbox o Serato?",
+      "answer": "Depende de la controladora. En modelos básicos como la DDJ-FLX4, la señal del micrófono se mezcla por hardware directamente hacia la salida Master sin pasar por la tarjeta USB, por lo que no queda grabada en el archivo interno del software salvo que grabes desde una salida externa."
+    },
+    {
+      "question": "¿Qué hago si empieza un pitido agudo de repente en mitad de la fiesta?",
+      "answer": "Baja inmediatamente la perilla de nivel de MIC (no el Master de la música) o apaga el interruptor del micrófono. Una vez cortado el bucle, recorta ligeramente los agudos o medios-agudos del canal MIC antes de volver a abrirlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

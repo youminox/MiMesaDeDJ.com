@@ -1,0 +1,195 @@
+{
+  "id": 237,
+  "slug": "como-usar-ecualizador-4-bandas-xone-en-techno-house",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Dominar el Ecualizador de 4 Bandas (High, Mid-Hi, Mid-Lo, Low)",
+  "metaDescription": "Separa las vocales y sintetizadores del cuerpo del bombo utilizando los dos potenciómetros de medios para mezclas quirúrgicas.",
+  "primaryKeyword": "ecualizador 4 bandas xone dj",
+  "secondaryKeywords": [
+    "ecualizador 4 bandas xone dj guia",
+    "ecualizador 4 bandas xone dj paso a paso",
+    "ecualizador 4 bandas xone dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ecualizador 4 bandas xone dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Allen & Heath Xone:96",
+    "Allen & Heath Xone:92"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Mezcla y Ecualización Analógica",
+    "connectivity": "Canales Phono/Line y Tarjeta USB Dual (Xone:96)",
+    "softwareOrFormat": "Mesas de 4 bandas tipo Allen & Heath Xone:92, Xone:96 y Playdifferently MODEL 1",
+    "idealVenue": "Clubs de techno, house, minimal, progressive y sesiones largas de 3 o 4 decks"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ],
+  "readTime": "7 min de lectura",
+  "wordCount": 1317,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecualizador de 4 bandas de las mesas Allen & Heath Xone divide la banda media tradicional en dos controles independientes: Mid-Lo (350 Hz) para el cuerpo del bombo, el bajo superior y los acordes graves, y Mid-Hi (1,2 kHz) para vocales, cajas y sintetizadores principales. En techno y house, esta separación permite introducir la pegada o el groove de un nuevo tema sin que choque con la melodía o la voz del tema saliente.",
+  "products": [
+    {
+      "name": "Allen & Heath Xone:96",
+      "badge": "Referencia Analógica de 4 Bandas",
+      "bestFor": "DJs de techno, house y sesiones híbridas que buscan el EQ de 4 bandas más limpio y doble tarjeta USB",
+      "priceRange": "1.990 - 2.190 € / $2,199 - $2,399",
+      "keySpecs": [
+        "Ecualizador analógico de 4 bandas por canal (Total Kill en High y Low, -26 dB en Mid-Hi y Mid-Lo)",
+        "Doble filtro VCF analógico asignable con resonancia y control de distorsión Crunch",
+        "Doble interfaz de audio USB de 24 bits / 96 kHz (12 entradas y 12 salidas por puerto)",
+        "Dos envíos y retornos independientes para pedales externos de delay o reverb"
+      ],
+      "pros": [
+        "Separación quirúrgica entre la zona grave-media (350 Hz) y la presencia vocal (1,2 kHz)",
+        "Faders lineales de 60 mm con curva suave pensada para mezclas largas de varios minutos"
+      ],
+      "cons": [
+        "Requiere un periodo de adaptación si vienes de un EQ estándar de 3 bandas Pioneer",
+        "No incluye efectos digitales Beat FX integrados"
+      ],
+      "analysis": "La Allen & Heath Xone:96 es el estándar indiscutible en cabinas de techno y house underground gracias a su arquitectura de 4 bandas. Frente a su predecesora Xone:92, mantiene el recorte asimétrico característico (+6 dB de realce máximo frente a -26 dB o corte total) y añade doble tarjeta de sonido USB para integrar Traktor, Rekordbox o cajas de ritmos sin cables extra.",
+      "queryES": "Allen Heath Xone 96",
+      "queryUS": "Allen Heath Xone 96"
+    },
+    {
+      "name": "Allen & Heath Xone:92 (Mk2 / Edición Clásica)",
+      "badge": "Leyenda Analógica Pura",
+      "bestFor": "DJs de vinilo y reproductores que no necesitan tarjeta USB integrada y priorizan el circuito analógico clásico",
+      "priceRange": "1.450 - 1.650 € / $1,599 - $1,799",
+      "keySpecs": [
+        "Mismo ecualizador de 4 bandas con corte total en agudos y graves",
+        "Doble filtro analógico VCF con LFO modulable",
+        "6 canales dobles (4 Phono/Line + 2 Mic/Return)"
+      ],
+      "pros": [
+        "Sonido cálido y pegada analógica legendaria en sistemas de club grandes",
+        "Más económica que la Xone:96 si pinchas con CDJs o platos analógicos"
+      ],
+      "cons": [
+        "Sin tarjeta de sonido USB integrada para conectar un portátil directamente"
+      ],
+      "analysis": "La Xone:92 sigue presente en cabinas de todo el mundo por su respuesta musical y su ecualizador de 4 bandas idéntico en filosofía al de la Xone:96. Para quienes pinchan con USB en reproductores o vinilo puro, ofrece exactamente las mismas herramientas de escultura sonora a un precio más contenido.",
+      "queryES": "Allen Heath Xone 92",
+      "queryUS": "Allen Heath Xone 92"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-4-bandas-frecuencias",
+      "heading": "1. Qué frecuencias controla exactamente cada potenciómetro en una Xone",
+      "level": 2,
+      "paragraphs": [
+        "En una mesa convencional de 3 bandas, el único potenciómetro central (Mid) abarca desde unos 250 Hz hasta casi 4 kHz. Si intentas recortar el cuerpo de un sintetizador que choca con la voz del otro tema, también apagas la pegada de la caja y la claridad del groove. El EQ de 4 bandas de Allen & Heath divide esa zona crítica en dos.",
+        "De arriba hacia abajo en cada canal encuentras High (agudos por encima de ~2,4 kHz con corte total), Mid-Hi (centrado en ~1,2 kHz), Mid-Lo (centrado en ~350 Hz) y Low (graves por debajo de ~120 Hz con corte total). Además, el recorrido es asimétrico: hacia la izquierda atenúa drásticamente (-26 dB o silencio absoluto), mientras hacia la derecha solo permite sumar +6 dB para evitar saturar el bus maestro."
+      ],
+      "bullets": [
+        "High (> 2,4 kHz): platillos, hi-hats abiertos, aire y brillo de las percusiones.",
+        "Mid-Hi (~1,2 kHz): vocales, leads principales, cajas (snares) y ataque de los sintetizadores.",
+        "Mid-Lo (~350 Hz): cuerpo del bombo (punch), líneas de bajo melódico y acordes graves.",
+        "Low (< 120 Hz): subgraves profundos y peso físico del kick en el subwoofer."
+      ]
+    },
+    {
+      "id": "tabla-frecuencias-xone-techno-house",
+      "heading": "2. Mapa de frecuencias y función en mezcla de club",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume el rango aproximado de cada banda en las mesas Xone:92/96 y qué elementos rítmicos o melódicos debes vigilar en cada potenciómetro."
+      ],
+      "table": {
+        "caption": "Guía de frecuencias del ecualizador de 4 bandas Allen & Heath Xone",
+        "headers": [
+          "Banda",
+          "Frecuencia clave",
+          "Atenuación máxima",
+          "Elementos que controla en Techno / House"
+        ],
+        "rows": [
+          [
+            "High",
+            "> 2,4 kHz (shelving)",
+            "Total Kill (-∞)",
+            "Hi-hats, rides, brillo vocal y ruido ambiente"
+          ],
+          [
+            "Mid-Hi",
+            "1,2 kHz (campana)",
+            "-26 dB",
+            "Voces, sintetizadores principales, palmas y ataque de caja"
+          ],
+          [
+            "Mid-Lo",
+            "350 Hz (campana)",
+            "-26 dB",
+            "Calidez del groove, parte media del bombo y bajos armónicos"
+          ],
+          [
+            "Low",
+            "< 120 Hz (shelving)",
+            "Total Kill (-∞)",
+            "Subgrave, golpe profundo del kick y línea de bajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-transicion-larga-techno-house",
+      "heading": "3. Técnica paso a paso para mezclas largas de 2 minutos sin embarrar",
+      "level": 2,
+      "paragraphs": [
+        "Para aprovechar las 4 bandas en una transición de techno o deep house, empieza preparando el canal entrante con el Low cortado al mínimo (Total Kill), el Mid-Lo a las 9 en punto (recortado) y el Mid-Hi ligeramente contenido a las 10 en punto. Sube el fader de volumen al 70–80 %: escucharás los hi-hats y la textura rítmica del nuevo tema flotando limpiamente sobre el tema actual.",
+        "Cuando llegue el fraseo de 16 o 32 compases, realiza el intercambio en dos pasos en lugar de girar un solo botón. Primero intercambia Mid-Lo entre ambos canales para ceder el cuerpo rítmico sin perder el subgrave principal, y en el siguiente golpe fuerte haz el cambio limpio de Low mientras compensas con Mid-Hi si entra una melodía nueva."
+      ],
+      "callout": {
+        "label": "Evita el hueco vacío en el cambio de Low",
+        "text": "Como las mesas Xone tienen corte Total Kill en Low pero no en Mid-Lo (-26 dB), si quitas el Low del tema saliente antes de subir el del entrante notarás un vacío abrupto en pista. Deja un instante el Mid-Lo del tema saliente a las 10 en punto durante el cruce para mantener el empuje continuo."
+      }
+    },
+    {
+      "id": "combinar-eq-4-bandas-con-filtros-vcf",
+      "heading": "4. Cómo combinar el EQ de 4 bandas con el doble filtro VCF",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que dominas los cuatro potenciómetros, el filtro analógico VCF de la Xone multiplica tus posibilidades sin necesidad de efectos digitales. Al asignar el canal saliente al filtro 1 en modo paso alto (HPF) con una resonancia moderada al 25 %, puedes ir barriendo los graves y medios-graves de forma continua mientras el canal entrante ocupa todo su espacio.",
+        "Por el contrario, en transiciones de house con vocales largas, puedes dejar el tema nuevo en modo paso bajo (LPF) abierto hasta los 800 Hz mientras recortas su Mid-Hi: así mantienes el bajo y la percusión grave latiendo debajo de la voz principal sin que las frecuencias agudas compitan."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-pasar-de-3-a-4-bandas",
+      "heading": "5. Tres errores habituales al pasar de 3 bandas a 4 bandas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común durante las primeras sesiones con una Xone es olvidar que hay dos potenciómetros de medios y girar por inercia el Mid-Lo creyendo que estás tocando el Low, o viceversa. Dedica tus primeras prácticas en casa a mirar la distancia entre botones: en la Xone:96 el Low está justo encima del fader, pero su separación es más compacta que en una DJM.",
+        "Otro error frecuente es sumar +6 dB en High o Mid-Hi para dar más brillo a un tema antiguo. En sistemas de club potentes, realzar por encima de las 12 en punto dispara la fatiga auditiva en la pista. La regla en mesas analógicas de 4 bandas es siempre restar frecuencias en el tema que sobra en lugar de empujar las del tema que entra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las mesas Xone tienen +6 dB hacia la derecha y -26 dB o infinito hacia la izquierda?",
+      "answer": "Es un diseño intencionado para mezcla sustractiva: limita el realce a +6 dB para evitar que el DJ sature los amplificadores del club, mientras ofrece una atenuación profunda (-26 dB en medios y corte total en graves/agudos) para aislar elementos con precisión."
+    },
+    {
+      "question": "¿Se nota mucha diferencia entre 3 y 4 bandas si pincho a 2 canales en casa?",
+      "answer": "Sí, especialmente en géneros electrónicos con capas largas como techno, minimal, progressive o melodic house. Poder bajar el Mid-Lo (350 Hz) sin apagar la voz o el sinte en Mid-Hi (1,2 kHz) hace que las mezclas largas suenen mucho más limpias y profesionales."
+    },
+    {
+      "question": "¿Qué otras mesas o controladoras ofrecen EQ de 4 bandas?",
+      "answer": "Además de las Allen & Heath Xone:92, Xone:96 y Xone:PX5 (esta última es de 3 bandas, ojo), la Playdifferently MODEL 1 utiliza un sistema híbrido de filtros y contorno de 4 potenciómetros, y software como Traktor Pro o VirtualDJ permiten mapear un EQ de 4 bandas tipo Xone en controladoras MIDI compatibles."
+    }
+  ]
+}

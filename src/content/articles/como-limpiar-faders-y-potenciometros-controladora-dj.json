@@ -1,0 +1,187 @@
+{
+  "id": 105,
+  "slug": "como-limpiar-faders-y-potenciometros-controladora-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Cómo Limpiar Faders, Crossfader y Perillas de tu Controladora DJ",
+  "metaDescription": "Mantenimiento seguro contra polvo y ruidos de rasgado (scratching noise) en faders sin dañar las pistas lubricadas internas.",
+  "primaryKeyword": "limpiar faders controladora dj",
+  "secondaryKeywords": [
+    "limpiar faders controladora dj guia",
+    "limpiar faders controladora dj paso a paso",
+    "limpiar faders controladora dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver limpiar faders controladora dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Decksaver cubierta policarbonato"
+  ],
+  "gearSpecBadge": {
+    "category": "Mantenimiento Preventivo y Correctivo de Cabina",
+    "connectivity": "Equipo desconectado de la red eléctrica y puertos USB antes de intervenir",
+    "softwareOrFormat": "Compatible con controladoras, mesas de mezclas analógicas y digitales",
+    "idealVenue": "Cabinas domésticas, clubes con máquinas de humo, locales con polvo o humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1299,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar un fader que rasca o falla en tu controladora DJ, desconecta el equipo, retira el capuchón plástico, aspira el polvo superficial y aplica una dosis mínima de limpiador específico lubricado para potenciómetros (como DeoxIT Fader F5), nunca alcohol ni WD-40 clásico. Los limpiadores secos disuelven la grasa de fábrica y dejan el fader áspero o dañado en semanas.",
+  "products": [
+    {
+      "name": "Decksaver cubierta policarbonato",
+      "badge": "Mejor prevención contra polvo",
+      "bestFor": "Evitar que el polvo y líquidos entren en las ranuras de los faders",
+      "priceRange": "45 € - 75 €",
+      "keySpecs": [
+        "Policarbonato ahumado moldeado a medida para cada modelo de controladora",
+        "Protege faders, jog wheels y potenciómetros de golpes y polvo en reposo",
+        "Perfil bajo que permite guardar la controladora dentro de maletas EVA",
+        "Fabricación rígida resistente a caídas accidentales de cables o bebidas"
+      ],
+      "pros": [
+        "Reduce un 90 % la acumulación de pelusa dentro de los canales deslizantes",
+        "Evita que se doblen los vástagos al transportar el equipo en mochila",
+        "No requiere adhesivos ni ocupa espacio extra en la mesa"
+      ],
+      "cons": [
+        "Debes comprar la referencia exacta para tu modelo de controladora",
+        "No protege mientras estás pinchando en directo"
+      ],
+      "analysis": "La forma más barata de no tener que desarmar una controladora para cambiar faders soldados es impedir que la suciedad caiga dentro de las ranuras cuando el equipo está apagado. Una cubierta rígida Decksaver sella la superficie superior frente a polvo ambiental, pelos de mascotas y salpicaduras accidentales, y además protege los vástagos de los potenciómetros frente a golpes durante el transporte.",
+      "queryES": "Decksaver cubierta policarbonato controladora DJ",
+      "queryUS": "Decksaver polycarbonate cover DJ controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-rascan-los-faders",
+      "heading": "Por qué empiezan a fallar y rascar los faders de una controladora",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de controladoras DJ utilizan potenciómetros deslizantes de pista de carbón con un patín metálico que hace contacto al mover la palanca. Con el tiempo, el polvo doméstico, las fibras de ropa y los residuos de líquido de máquinas de humo de discoteca se depositan sobre esa pista y se mezclan con la grasa conductora original.",
+        "Cuando esa suciedad se interpone entre el patín y la pista de carbón, el software recibe lecturas erráticas de voltaje: notas que el volumen salta de golpe, la barra en pantalla tiembla sin que toques el fader o aparece un chasquido eléctrico al subir el canal."
+      ],
+      "bullets": [
+        "Glicerina de máquinas de humo: crea una película pegajosa que atrapa polvo fino.",
+        "Presión lateral excesiva: doblar el vástago al empujar fuerte acelera el desgaste del patín.",
+        "Limpieza inadecuada previa: usar alcohol isopropílico o aire a muy alta presión sin lubricación posterior."
+      ]
+    },
+    {
+      "id": "que-productos-usar-y-cuales-prohibir",
+      "heading": "Productos seguros frente a químicos que destruyen las pistas",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo en el mantenimiento de mesas de mezclas es aplicar espray limpiacontactos de residuo cero (seco) o el clásico WD-40 multiusos dentro de un fader. Un limpiacontactos seco elimina la suciedad, pero también arrastra toda la grasa amortiguadora de fábrica, dejando el fader completamente seco, suelto y con fricción metal contra carbón.",
+        "Para faders y potenciómetros de carbón debes utilizar un limpiador formulado específicamente con lubricante para plásticos y pistas conductoras, o bien limpiar primero y aplicar grasa dieléctrica especial para faders."
+      ],
+      "table": {
+        "caption": "Guía rápida de productos químicos para mantenimiento de cabinas DJ",
+        "headers": [
+          "Producto",
+          "Uso recomendado",
+          "Efecto en faders",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "DeoxIT Fader F5 / F100",
+            "Faders de carbón y potenciómetros",
+            "Limpia óxido y deja película lubricante segura",
+            "Recomendado"
+          ],
+          [
+            "Kontakt PR (Pulverizador)",
+            "Potenciómetros rotativos y faders",
+            "Regenera pistas y lubrica sin atacar plásticos",
+            "Recomendado"
+          ],
+          [
+            "Limpiacontactos Seco (Residuo 0)",
+            "Conectores Jack/RCA y placas PCB",
+            "Elimina la grasa interna y deja el fader áspero",
+            "Prohibido en faders"
+          ],
+          [
+            "WD-40 Clásico Multiusos",
+            "Bisagras y tornillos oxidados",
+            "Crea pasta pegajosa que atrae polvo y daña plásticos",
+            "Prohibido en electrónica"
+          ],
+          [
+            "Alcohol Isopropílico 99%",
+            "Carcasa externa, botones y capuchones",
+            "Reseca la pista interna si cae dentro de la ranura",
+            "Solo uso externo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-limpieza-externa-y-faders",
+      "heading": "Paso a paso: limpieza segura sin abrir la controladora",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desmontar tornillos y perder la garantía, el 80 % de los problemas leves se resuelven desde la parte superior siguiendo un protocolo ordenado y sin prisas. Asegúrate primero de desenchufar el cable USB y la fuente de alimentación para evitar cortocircuitos.",
+        "Retira con cuidado los capuchones (knobs) de los faders y potenciómetros tirando recto hacia arriba sin hacer palanca lateral contra el panel metálico. Si alguno está muy duro, puedes ayudarte pasando un cordón de zapato o una tarjeta plástica fina por debajo."
+      ],
+      "bullets": [
+        "Paso 1: Pasa una brocha suave de cerdas antiestáticas y un aspirador de mano a baja potencia sobre las ranuras para extraer pelusas sin empujarlas hacia el fondo.",
+        "Paso 2: Si usas aire comprimido en bote, aplícalo en ráfagas cortas y en ángulo oblicuo (nunca vertical a bocajarro) para no incrustar arena en los contactos.",
+        "Paso 3: Aplica una micro-pulverización (medio segundo) de DeoxIT Fader F5 o Kontakt PR dentro de la ranura mientras inclinas ligeramente la unidad.",
+        "Paso 4: Desliza el fader de extremo a extremo entre 20 y 30 veces para distribuir el producto y disolver la suciedad de la pista.",
+        "Paso 5: Deja reposar la controladora 15 minutos antes de volver a conectarla y comprueba en el software que el recorrido del fader sea continuo sin saltos."
+      ],
+      "callout": {
+        "label": "Cuidado con el alcohol en serigrafías y gomas",
+        "text": "Nunca limpies los capuchones de goma blanda (soft-touch) ni la pintura serigrafiada de tu controladora con alcohol o acetona. Estos disolventes vuelven pegajosa la goma con los meses y pueden borrar los números alrededor de los ecualizadores. Usa únicamente un paño de microfibra ligeramente humedecido en agua."
+      }
+    },
+    {
+      "id": "limpieza-de-potenciometros-y-jogs",
+      "heading": "Limpieza de potenciómetros rotativos (EQ) y jog wheels",
+      "level": 2,
+      "paragraphs": [
+        "Los potenciómetros rotativos (ganancias, agudos, medios, graves y filtros) están más sellados que los faders rectos, pero también acumulan polvo en la base del eje. Cuando una perilla de EQ genera ruido o cambia el valor sola, retira el capuchón y aplica una gota mínima del limpiador lubricado justo en la base donde el eje metálico entra en la carcasa del componente, girando de tope a tope varias veces.",
+        "En los jog wheels capacitivos (sensibles al tacto), la grasa natural de los dedos forma una capa que reduce la sensibilidad táctil o provoca que el plato se quede 'enganchado' en modo scratch. Límpialos semanalmente con un paño de microfibra limpio y seco, o apenas humedecido con agua destilada."
+      ]
+    },
+    {
+      "id": "cuando-toca-reemplazar-el-componente",
+      "heading": "Cuándo la limpieza ya no basta y toca cambiar el fader",
+      "level": 2,
+      "paragraphs": [
+        "Ningún spray puede reconstruir una pista de carbón que ya está físicamente rayada o desgastada hasta el sustrato plástico. Si tras dos ciclos de limpieza con lubricante adecuado el fader sigue saltando de volumen en un punto fijo (por ejemplo, justo al 80 % del recorrido) o el vástago tiene holgura lateral evidente, el componente ha llegado al final de su vida útil.",
+        "En mesas profesionales y crossfaders magnéticos modulares (como Innofader o Magvel), basta con soltar dos tornillos y un conector plano para sustituir la pieza en cinco minutos. En controladoras económicas donde los faders van soldados directamente a la placa base, conviene acudir a un servicio técnico electrónico para desoldar el recambio original sin levantar las pistas de cobre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aire comprimido de gasolinera o compresor industrial?",
+      "answer": "No es recomendable. Los compresores industriales suelen expulsar humedad condensada y microgotas de aceite junto con aire a demasiada presión, lo que puede arrancar membranas de botones táctiles o meter suciedad más adentro de los faders."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene limpiar los faders de una controladora?",
+      "answer": "La limpieza superficial con brocha seca y microfibra debería hacerse cada 15 o 30 días si usas la cabina sin funda protectora. La aplicación de espray lubricante específico solo debe hacerse cuando notes síntomas reales (ruido o lecturas erráticas), nunca por rutina cada semana."
+    },
+    {
+      "question": "¿Qué hago si cayó bebida azucarada encima de los faders?",
+      "answer": "Desconecta el cable USB y la corriente de inmediato, pon la controladora boca abajo sobre una toalla para que escurra y no la vuelvas a encender. El azúcar cristalizado y los ácidos de refrescos corroen la placa base; en ese caso requiere apertura completa y limpieza técnica interna con baño ultrasónico o limpiador específico antes de dar corriente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ]
+}

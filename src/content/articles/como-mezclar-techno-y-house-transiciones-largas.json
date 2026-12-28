@@ -1,0 +1,177 @@
+{
+  "id": 166,
+  "slug": "como-mezclar-techno-y-house-transiciones-largas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Mezclar Techno y House con Transiciones Largas de 32 y 64 Tiempos",
+  "metaDescription": "Construye tensión progresiva jugando con filtros HPF, ecualización de medios, intercambio de bajos y tercer canal de loops hipnóticos.",
+  "primaryKeyword": "como mezclar techno house transiciones largas",
+  "secondaryKeywords": [
+    "como mezclar techno house transiciones largas guia",
+    "como mezclar techno house transiciones largas paso a paso",
+    "como mezclar techno house transiciones largas dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver como mezclar techno house transiciones largas en cabina DJ.",
+  "amazonBrandsModels": [
+    "Allen & Heath Xone:96"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Mezcla Techno y House",
+    "connectivity": "3 o 4 canales con EQ de 3/4 bandas y filtros",
+    "softwareOrFormat": "CDJ, Vinilo, Standalone o Controladora 4 decks",
+    "idealVenue": "Clubs, sesiones de warm-up, sets hipnóticos y streaming"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar transiciones largas de 32 y 64 tiempos en techno y house, cuadra los temas con precisión milimétrica, entra con el fader del canal entrante al 70–80 % manteniendo los graves completamente recortados (Low a las 7 en punto) y utiliza los medios y el filtro paso alto (HPF) para fusionar texturas. El cambio de protagonista llega al inicio de una nueva frase de 16 o 32 compases mediante un intercambio simultáneo de bajos (Bass Swap).",
+  "products": [
+    {
+      "name": "Allen & Heath Xone:96",
+      "badge": "Referencia de Mezcla Larga",
+      "bestFor": "DJs de techno, minimal y progressive house que viven de ecualizar cuatro capas simultáneas durante minutos",
+      "priceRange": "1.990 - 2.190 € / $2.199",
+      "keySpecs": [
+        "Ecualizador analógico de 4 bandas por canal (Low, Low-Mid, High-Mid, High) con corte total en extremos",
+        "Dobles filtros VCF analógicos con control de resonancia y asignación independiente por canal",
+        "4 canales principales más 2 canales de retorno estéreo y doble tarjeta de sonido USB",
+        "Faders lineales VCA de 60 mm con curva suave diseñada para mezclas progresivas"
+      ],
+      "pros": [
+        "La banda Low-Mid / High-Mid separa voces, sinte y pegada de caja con precisión quirúrgica",
+        "Filtros analógicos musicales que permiten dejar una pista respirando en segundo plano minutos enteros"
+      ],
+      "cons": [
+        "Tamaño y precio orientados a cabina profesional o estudio avanzado",
+        "No incluye efectos digitales integrados (requiere pedalera o módulo externo en Send/Return)"
+      ],
+      "analysis": "No es casualidad que la Allen & Heath Xone:96 domine las cabinas de techno y house de largo recorrido. Al dividir los medios en dos perillas independientes (graves-medios y medios-agudos), puedes dejar entrar la línea rítmica o el sinte ácido de un segundo tema sin que choque con la voz o el pad del tema principal. Sumado a sus dos filtros VCF analógicos, construir transiciones de 64 tiempos resulta natural y orgánico.",
+      "queryES": "Allen Heath Xone 96",
+      "queryUS": "Allen Heath Xone 96"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-fraseo-32-y-64-tiempos",
+      "heading": "1. Entender el fraseo de 32 y 64 tiempos antes de tocar el fader",
+      "level": 2,
+      "paragraphs": [
+        "En la música de baile 4/4 (house, tech house, deep y techno), cada bloque musical se agrupa en múltiplos de cuatro: 4 tiempos forman un compás, 8 compases equivalen a 32 tiempos (beats) y 16 compases suman 64 tiempos. Una transición larga consiste en superponer dos o incluso tres bloques completos sin que el oyente perciba dónde termina un disco y empieza el otro.",
+        "Para que no haya choques armónicos ni rítmicos, el primer tiempo (downbeat) de la pista entrante debe caer exactamente sobre el primer tiempo de una frase nueva de la pista saliente. Si entras 8 tiempos tarde, los subidones y los parones quedarán descuadrados y la energía de la pista de baile se diluirá."
+      ],
+      "bullets": [
+        "32 tiempos (aprox. 15 segundos a 128 BPM): ideal para house vocal, tech house y cambios dinámicos.",
+        "64 tiempos (aprox. 30 segundos a 128 BPM): estándar en techno hipnótico, deep house y progressive.",
+        "Usa la cuenta mental 1-2-3-4 / 2-2-3-4 hasta 8-2-3-4 para anticipar cuándo abrir el canal."
+      ]
+    },
+    {
+      "id": "gestion-de-graves-y-bass-swap",
+      "heading": "2. La regla de oro de los graves y el intercambio limpio (Bass Swap)",
+      "level": 2,
+      "paragraphs": [
+        "El error más destructivo al superponer dos temas durante medio minuto es dejar los dos potenciómetros de graves (Low) abiertos a la vez. Dos bombos sonando simultáneamente a pleno volumen multiplican la presión subgrave, saturan el limitador de la sala y generan un sonido turbio y sin pegada.",
+        "Antes de subir el fader del canal B, gira su perilla de Low completamente a la izquierda (o déjala al 10–15 % si tu mesa no es Full Kill). Sube el fader del canal B hasta el 75–80 % para que entren sus charles y percusiones altas. Cuando llegue el inicio de la siguiente frase de 32 tiempos, intercambia las perillas de graves en un solo movimiento fluido: baja los graves del canal A mientras subes los del canal B hasta las 12 en punto."
+      ]
+    },
+    {
+      "id": "ecualizacion-medios-y-filtro-hpf",
+      "heading": "3. Cómo moldear medios y filtros HPF para crear tensión sin saturar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez resueltos los graves, la batalla real de una mezcla larga se libra en las frecuencias medias (300 Hz a 3 kHz). Ahí conviven las líneas de bajo armónicas, los acordes de piano house, los stabs de techno y las voces. Si mantienes los medios de ambos canales al 100 % durante 64 tiempos, la mezcla sonará congestionada.",
+        "La técnica más limpia consiste en recortar ligeramente los medios del tema saliente (a las 10:30 o 11 en punto) conforme subes los medios del tema entrante desde las 9 hasta las 12. Paralelamente, puedes iniciar el tema entrante con el filtro paso alto (HPF) abierto alrededor de las 1 o las 2 en punto e ir cerrándolo despacio hacia el centro durante 16 tiempos; así limpias de golpe el peso inferior del disco nuevo y lo vas dejando aterrizar suavemente."
+      ],
+      "callout": {
+        "label": "Cuidado con la ganancia y los agudos dobles",
+        "text": "Cuando dos pistas comparten charles (hi-hats) abiertos durante 64 tiempos, la suma de altas frecuencias puede sonar estridente en los tweeters del club. Recorta un toque el potenciómetro High (a las 11 en punto) en el tema que va entrando hasta que empieces a retirar el anterior."
+      }
+    },
+    {
+      "id": "cronograma-transicion-64-tiempos",
+      "heading": "4. Mapa paso a paso de una transición de 64 tiempos",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume una secuencia fiable para ejecutar una mezcla progresiva de 64 tiempos en cualquier mezcladora estándar de 2 o 4 canales con ecualizador de 3 bandas y filtro."
+      ],
+      "table": {
+        "caption": "Guía cronológica por frases para transición larga de 64 tiempos (Canal A saliente / Canal B entrante)",
+        "headers": [
+          "Fase (Tiempos)",
+          "Fader Canal B",
+          "EQ Graves (Low)",
+          "EQ Medios y Filtro",
+          "Objetivo musical"
+        ],
+        "rows": [
+          [
+            "Tiempos 1 – 16",
+            "Sube de 0 % a 75 %",
+            "A: 12h / B: 7h (cerrado)",
+            "B: Medios 9h, HPF ligero",
+            "Introducir percusión alta sin peso"
+          ],
+          [
+            "Tiempos 17 – 32",
+            "Sube a 85–90 %",
+            "A: 12h / B: 7h (cerrado)",
+            "A: Medios 11h / B: Medios 11h",
+            "Fusionar texturas y grooves"
+          ],
+          [
+            "Tiempos 33 – 48",
+            "A: 90 % / B: 100 %",
+            "Bass Swap: A a 7h, B a 12h",
+            "A: Medios 9h / B: Medios 12h",
+            "Cambio de liderazgo en la pista"
+          ],
+          [
+            "Tiempos 49 – 64",
+            "Baja A de 90 % a 0 %",
+            "A: 7h / B: 12h",
+            "A: HPF progresivo o Delay",
+            "Salida elegante sin cortar el aire"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tercer-canal-loops-hipnoticos",
+      "heading": "5. El secreto del tercer canal: loops hipnóticos en cabina",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de un sistema de tres o cuatro canales, las transiciones largas dan un salto cualitativo enorme usando el Deck 3 (o Deck 4) como herramienta rítmica fija. Puedes aislar un loop limpio de 4 o 8 tiempos de un tema techno con un buen groove de percusión o un arpegio sutil, recortarle los graves y mantenerlo sonando suavemente por debajo mientras mezclas entre el Deck 1 y el Deck 2.",
+        "Este recurso actúa como un pegamento sonoro continuo: evita que el set pierda tracción durante los parones demasiado largos de algunos temas modernos y aporta una firma personal imposible de lograr simplemente pasando de un tema a otro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo usar siempre el mismo tempo (BPM) en transiciones de 64 tiempos?",
+      "answer": "Sí, antes de subir el fader el tempo de ambos temas debe estar completamente igualado (preferiblemente con diferencia menor a 0,05 BPM). En transiciones de 30 segundos cualquier mínima desviación acabará provocando un galope molesto entre bombos."
+    },
+    {
+      "question": "¿Funciona esta técnica si mi mezcladora tiene ecualizadores que no cortan del todo (no Full Kill)?",
+      "answer": "Sí, aunque deberás ser más sutil con el fader de volumen y apoyarte en el filtro paso alto (HPF) del canal entrante para eliminar por completo los subgraves antes de llegar al punto de intercambio de bajos."
+    },
+    {
+      "question": "¿Qué hago si los dos temas chocan armónicamente a mitad de la transición?",
+      "answer": "Si notas disonancia entre melodías o bajos, baja inmediatamente los medios del tema saliente y aplica un filtro HPF progresivo para sacar su armonía rápido, o bien quédate con un loop estrictamente rítmico sin notas melódicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 168,
+  "slug": "como-hacer-beatmatching-en-vinilo-sin-pantalla-bpm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Cómo Aprender Beatmatching en Vinilo de Oído Paso a Paso",
+  "metaDescription": "Método progresivo del 'pitch riding', cómo identificar qué disco va adelantado o atrasado y ejercicios diarios de 15 minutos con dos discos.",
+  "primaryKeyword": "beatmatching en vinilo sin pantalla",
+  "secondaryKeywords": [
+    "beatmatching en vinilo sin pantalla guia",
+    "beatmatching en vinilo sin pantalla paso a paso",
+    "beatmatching en vinilo sin pantalla dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver beatmatching en vinilo sin pantalla en cabina DJ.",
+  "amazonBrandsModels": [
+    "Audio-Technica AT-LP140XP"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Beatmatching en Vinilo",
+    "connectivity": "2 Giradiscos Tracción Directa + Mezcladora 2 canales",
+    "softwareOrFormat": "Vinilo físico 33/45 RPM (sin pantalla ni BPM)",
+    "idealVenue": "Cabina doméstica de práctica y clubs con platos Technics/Reloop"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer beatmatching en vinilo sin pantalla, lanza el disco entrante sobre el primer tiempo del disco principal, escucha durante 4 compases si sus bombos se adelantan o se atrasan respecto al tema principal y corrige la velocidad moviendo exclusivamente el fader de pitch (técnica de pitch riding) en lugar de frenar el plato constantemente. Con 15 minutos diarios usando dos discos parecidos desarrollarás memoria auditiva en pocas semanas.",
+  "products": [
+    {
+      "name": "Audio-Technica AT-LP140XP",
+      "badge": "Mejor Plato para Aprender",
+      "bestFor": "DJs que quieren aprender beatmatching en vinilo con tracción directa estable sin gastar 1.000 € por plato",
+      "priceRange": "399 - 449 € / $449",
+      "keySpecs": [
+        "Motor de tracción directa de alto par (2,2 kgf·cm) para arranque rápido tras soltar el disco",
+        "Fader de pitch de 100 mm con rangos seleccionables de ±8 %, ±16 % y ±24 % sin bloqueo de cuarzo molesto",
+        "Luz estroboscópica azul en el plato para comprobar la estabilidad de velocidad",
+        "Incluye cápsula y aguja AT-XP3 pensada para cueing y back-cueing"
+      ],
+      "pros": [
+        "Par motor suficiente para que el slipmat patine sin detener el plato al hacer cueing",
+        "Pitch lineal suave y preciso para practicar pitch riding"
+      ],
+      "cons": [
+        "No incluye tapa antipolvo con bisagras de serie en todas las versiones o es extraíble",
+        "Salida solo Phono: requiere mesa de mezclas con previos Phono"
+      ],
+      "analysis": "Aprender beatmatching de oído exige un giradiscos de tracción directa con buen par motor y un pitch fader sin saltos digitales bruscos. El Audio-Technica AT-LP140XP ofrece exactamente la estabilidad mecánica necesaria para que, al soltar el vinilo con la mano, el plato recupere las 33 RPM al instante y te permita centrarte en entrenar el oído.",
+      "queryES": "Audio Technica AT LP140XP",
+      "queryUS": "Audio Technica AT-LP140XP"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empezar-con-slipmat-y-cueing",
+      "heading": "1. Preparación física: el tacto del vinilo y la suelta en el primer tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar el fader de pitch, necesitas dominar la suelta limpia del disco. Coloca la punta de dos dedos suavemente sobre el borde exterior del vinilo o cerca de la etiqueta central (nunca presiones hacia abajo con fuerza, solo frena el disco dejando que el patinador o slipmat siga girando debajo).",
+        "Localiza el primer bombo (beat 1) del disco que quieres meter moviendo el vinilo adelante y atrás en un cuarto de vuelta. Cuenta los tiempos del disco que ya suena por los altavoces (1-2-3-4) y suelta el disco entrante con un ligero empujón neutro justo en el 1, sin frenarlo ni lanzarlo demasiado rápido."
+      ],
+      "bullets": [
+        "Usa un slipmat fino de fieltro o neofreno para que el disco deslice sin frenar el motor.",
+        "Suelta el disco en el '1' de una frase nueva; si fallas la entrada, no intentes corregirla a mitad: vuelve al principio y repite.",
+        "Mantén el volumen del auricular moderado usando Split Cue o mezcla Cue/Master al 50 %."
+      ]
+    },
+    {
+      "id": "como-saber-que-disco-va-mas-rapido",
+      "heading": "2. El mayor obstáculo: cómo saber qué disco va adelantado o atrasado",
+      "level": 2,
+      "paragraphs": [
+        "Al principio, cuando escuchas los dos bombos desenfocados ('ba-dum, ba-dum'), el cerebro no distingue cuál de los dos discos está corriendo más rápido. La solución más sencilla es el truco del empujón de prueba: toca ligeramente el borde metálico del plato entrante para frenarlo un milisegundo (o empuja el pivote central hacia adelante).",
+        "Si al frenar el disco nuevo los dos bombos se juntan y suenan como uno solo, significa que el disco nuevo iba demasiado rápido y debes bajar su fader de pitch (hacia el signo menos). Si al frenarlo los bombos se separan aún más y el caos empeora, iba demasiado lento y debes subir el pitch hacia el signo más."
+      ],
+      "callout": {
+        "label": "La técnica del Pitch Riding (sin tocar el plato)",
+        "text": "En lugar de corregir tocando el borde del plato cada dos segundos, empuja el propio fader de pitch un 2 % arriba o abajo durante un segundo para alinear los bombos y vuelve a dejarlo cerca del punto nuevo. Así corriges la fase y la velocidad en un único gesto, logrando mezclas mucho más limpias y estables."
+      }
+    },
+    {
+      "id": "guia-rapida-diagnostico-auditivo",
+      "heading": "3. Tabla de diagnóstico rápido al cuadrar de oído",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla como referencia mental durante tus primeras semanas frente a los giradiscos hasta que la reacción se vuelva automática."
+      ],
+      "table": {
+        "caption": "Diagnóstico de desfase y acción correcta sobre el fader de pitch en vinilo",
+        "headers": [
+          "Síntoma en auriculares",
+          "Prueba rápida",
+          "Diagnóstico",
+          "Acción en el Pitch Fader"
+        ],
+        "rows": [
+          [
+            "Los bombos se separan tras 4 tiempos",
+            "Frenas suavemente el borde y se juntan",
+            "Disco B más rápido que A",
+            "Mueve el pitch hacia '-' (arriba)"
+          ],
+          [
+            "Los bombos se separan tras 4 tiempos",
+            "Frenas el borde y se separan más",
+            "Disco B más lento que A",
+            "Mueve el pitch hacia '+' (abajo)"
+          ],
+          [
+            "Suena efecto 'flanger' o eco metálico",
+            "Están casi clavados en fase",
+            "Diferencia mínima (< 0,1 %)",
+            "Toque milimétrico en borde o pivote"
+          ],
+          [
+            "Se mantienen juntos 32+ tiempos",
+            "Sin correcciones necesarias",
+            "Beatmatch logrado",
+            "Sube el fader y ecualiza la mezcla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "rutina-15-minutos-diarios",
+      "heading": "4. Rutina diaria de 15 minutos con solo dos discos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes se frustran porque intentan aprender con diez discos de estilos distintos en la misma tarde. Elige únicamente dos maxis de house o techno con bombos claros y marcados (sin breaks largos al principio) y pon el pitch del disco A en 0 %.",
+        "Durante 15 minutos al día, descoloca a propósito el pitch del disco B hacia arriba o abajo sin mirar los números, lanza el disco en el primer tiempo y oblígate a cuadrarlo en menos de 30 segundos. Cuando lo logres tres veces seguidas, invierte los platos (pon el B como maestro y cuadra el A). En tres semanas tu oído reconocerá el desfase antes incluso de hacer la prueba de freno."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-empezar",
+      "heading": "5. Tres errores clásicos que retrasan tu progreso en vinilo",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar el fader del canal entrante subido mientras todavía estás buscando la velocidad; haz siempre todo el trabajo previo en auriculares con el fader cerrado. El segundo error es ajustar el pitch en saltos enormes del 3 % o 4 % cuando ya estás cerca: conforme los bombos tardan más tiempo en separarse, tus correcciones en el deslizador deben ser de apenas medio milímetro.",
+        "Por último, no te obsesiones con que dos vinilos permanezcan clavados durante cuatro minutos sin tocar nada. Incluso en platos Technics SL-1200 perfectamente calibrados existen mínimas fluctuaciones mecánicas (wow & flutter); un buen DJ de vinilo sigue escuchando en silencio y aplica microtoques casi imperceptibles en el pivote central durante toda la transición."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede aprender beatmatching en vinilo usando discos de 45 RPM junto a 33 RPM?",
+      "answer": "Sí, la velocidad de giro del plato (33 o 45 RPM) solo corresponde a cómo fue prensado el disco; el tempo musical (BPM) puede ser idéntico entre ambos. Solo recuerda ajustar el botón 33/45 correcto en cada plato."
+    },
+    {
+      "question": "¿Es mejor usar Split Cue o mezcla Cue/Master en los auriculares?",
+      "answer": "Ambas funcionan, pero la mezcla Cue/Master (girando la perilla al 50 %) suele resultar más natural al principio porque escuchas ambos temas por los dos oídos y notas más rápido el choque de bombos o efecto flanger."
+    },
+    {
+      "question": "¿Cuánto tiempo se tarda en dominar el beatmatching de oído en vinilo?",
+      "answer": "Con práctica constante de 15 a 20 minutos diarios, la mayoría de DJs consigue cuadrar dos discos sencillos en menos de 45 segundos tras 3 o 4 semanas de entrenamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

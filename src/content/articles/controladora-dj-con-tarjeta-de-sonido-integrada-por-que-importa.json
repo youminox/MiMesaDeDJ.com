@@ -1,0 +1,170 @@
+{
+  "id": 135,
+  "slug": "controladora-dj-con-tarjeta-de-sonido-integrada-por-que-importa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "controladoras-dj",
+  "title": "Por Qué Importa la Tarjeta de Sonido Integrada en una Controladora DJ",
+  "metaDescription": "Sin interfaz multicanal integrada no puedes hacer preescucha independiente en auriculares: aprende cómo trabajan los 4 canales DAC internos.",
+  "primaryKeyword": "tarjeta sonido integrada controladora dj",
+  "secondaryKeywords": [
+    "tarjeta sonido integrada controladora dj guia",
+    "tarjeta sonido integrada controladora dj paso a paso",
+    "tarjeta sonido integrada controladora dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver tarjeta sonido integrada controladora dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Hercules DJControl Inpulse 500"
+  ],
+  "gearSpecBadge": {
+    "category": "Audio Digital e Interfaces DAC",
+    "connectivity": "USB-B / USB-C hacia Master Out (L/R) y Headphone Cue (L/R)",
+    "softwareOrFormat": "Conversores DAC 24-bit / 44.1–96 kHz de 4 canales de salida",
+    "idealVenue": "Home studio, iniciación, streaming y cabinas portátiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-controladoras-dj-calidad-precio",
+    "mejores-controladoras-dj-principiantes",
+    "pioneer-ddj-flx4-analisis",
+    "pioneer-ddj-flx10-analisis"
+  ],
+  "directAnswer": "La tarjeta de sonido integrada en una controladora DJ es imprescindible porque contiene una interfaz de audio multicanal (mínimo 4 canales de salida: 2 para Master y 2 para auriculares). Sin ella, el portátil solo tiene una salida estéreo y no podrías hacer preescucha (Cue) de la siguiente canción en tus auriculares sin que el público la escuche por los altavoces.",
+  "products": [
+    {
+      "name": "Hercules DJControl Inpulse 500",
+      "badge": "Mejor Interfaz en Gama Iniciación",
+      "bestFor": "Principiantes que buscan tarjeta de sonido Velvet Sound AKM de 24 bits con salidas Jack TRS y entrada Aux",
+      "priceRange": "279 - 299 € / $299",
+      "keySpecs": [
+        "Interfaz de audio integrada con procesador Velvet Sound DSP (24-bit / 44,1 kHz)",
+        "4 canales de salida independientes: Master (2x Jack 6,35 mm + 2x RCA) y Auriculares (3,5 mm + 6,35 mm)",
+        "Entrada Aux hardware con filtro propio para conectar un móvil de emergencia",
+        "Compatible con Serato DJ Lite y DJUCED (y Serato DJ Pro bajo licencia aparte)"
+      ],
+      "pros": [
+        "Salidas Master en doble Jack de 6,35 mm además de RCA, muy raro en este precio",
+        "Patas retráctiles elevadoras para proteger los conectores frente a derrames"
+      ],
+      "cons": [
+        "No desbloquea Serato DJ Pro de forma gratuita"
+      ],
+      "analysis": "La Hercules DJControl Inpulse 500 demuestra hasta qué punto marca la diferencia una buena tarjeta de sonido integrada en la gama de entrada. Mientras otros modelos básicos se conforman con salidas RCA simples, la Inpulse 500 monta conversores Velvet Sound de AKM y añade salidas Master en Jack de 6,35 mm junto a doble toma de auriculares, entregando una señal limpia y con buena pegada para empezar en casa o en pequeñas fiestas.",
+      "queryES": "Hercules DJControl Inpulse 500",
+      "queryUS": "Hercules DJControl Inpulse 500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-problema-de-la-tarjeta-del-portatil",
+      "heading": "1. Por qué la salida de auriculares de tu portátil no basta para pinchar",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier ordenador portátil o tablet incorpora de serie una tarjeta de sonido estéreo convencional de dos canales: Izquierdo (L) y Derecho (R). Eso funciona perfectamente para escuchar música en Spotify o ver una película, porque todo el audio va al mismo destino.",
+        "Sin embargo, pinchar música exige obligatoriamente dos rutas de audio completamente separadas al mismo tiempo: por un lado, la señal Master (canales 1 y 2) que sale hacia los altavoces de la sala; y por otro lado, la señal de Preescucha o Cue (canales 3 y 4) que viaja únicamente hacia tus auriculares para que puedas cuadrar el ritmo y buscar el punto de entrada de la siguiente canción en privado. Si una controladora barata carece de interfaz interna (es decir, si es solo un controlador MIDI puro), no tiene cómo separar ambas señales por sí sola."
+      ],
+      "bullets": [
+        "Controladora con interfaz integrada: un único cable USB transporta datos MIDI y 4 canales de audio digital hacia los altavoces y auriculares conectados a la propia mesa.",
+        "Controladora sin tarjeta de sonido: solo envía órdenes MIDI al ordenador y te obliga a comprar un cable divisor mono (splitter) o una tarjeta USB externa."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-controladoras-con-y-sin-interfaz",
+      "heading": "2. Diferencias reales entre controladora con interfaz integrada, sin interfaz y cable splitter",
+      "level": 2,
+      "paragraphs": [
+        "Aunque existen trucos económicos como los cables divisores (DJ Splitter Cable) para salir del paso con controladoras ultraeconómicas, la pérdida de calidad y de sonido estéreo es notable. Esta tabla compara las tres opciones:"
+      ],
+      "table": {
+        "caption": "Comparativa de arquitectura de audio según el tipo de controladora DJ",
+        "headers": [
+          "Configuración",
+          "Canales DAC",
+          "Audio en sala",
+          "Latencia y calidad"
+        ],
+        "rows": [
+          [
+            "Controladora MIDI sin interfaz (puerto USB solo datos)",
+            "0 internos (usa los 2 del PC)",
+            "Estéreo (sin preescucha) o requiere tarjeta externa",
+            "Dependiente del chip básico del portátil"
+          ],
+          [
+            "Controladora básica + Cable Splitter Jack",
+            "2 canales divididos (1 L + 1 R)",
+            "Mono obligatorio (pierdes efecto estéreo)",
+            "Ruido de fondo alto y volumen bajo"
+          ],
+          [
+            "Controladora con tarjeta integrada (ej. Inpulse 500, FLX4)",
+            "4 canales (2 Master + 2 Cue)",
+            "Estéreo real (24-bit / 44,1–48 kHz)",
+            "Baja latencia con drivers ASIO / CoreAudio"
+          ],
+          [
+            "Controladora gama pro (ej. DDJ-FLX10, Rane Four)",
+            "4+ canales + entradas Phono/Line",
+            "Estéreo balanceado XLR (+4 dBu)",
+            "Conversores ESS/AKM de estudio y alto headroom"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hace-el-dac-y-por-que-cambia-el-sonido",
+      "heading": "3. Conversores DAC, bits y frecuencia de muestreo: qué mirar en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la tarjeta de sonido integrada viven los conversores DAC (Digital-to-Analog Converter), encargados de transformar los ceros y unos de tus archivos MP3, FLAC o WAV en corriente eléctrica analógica que mueva el cono del altavoz. No todos los DAC suenan igual: una controladora de 100 euros monta chips económicos con menor rango dinámico que una mesa de 1.500 euros.",
+        "En las especificaciones técnicas verás cifras como '24-bit / 44,1 kHz' o '32-bit / 96 kHz'. Hoy en día, el mínimo profesional saludable es 24 bits y 44,1 kHz (o 48 kHz), lo que garantiza una relación señal-ruido superior a 100 dB y un margen limpio suficiente para que los agudos no suenen estridentes al subir el volumen."
+      ]
+    },
+    {
+      "id": "latencia-asio-coreaudio-y-amplificador-auriculares",
+      "heading": "4. Baja latencia en los jog wheels y potencia en el amplificador de auriculares",
+      "level": 2,
+      "paragraphs": [
+        "La tarjeta de sonido integrada también gobierna la velocidad de respuesta entre tus dedos y el sonido (latencia). En Windows, las controladoras con buena interfaz ofrecen drivers ASIO dedicados del fabricante; en macOS utilizan CoreAudio de forma nativa. Gracias a ello puedes bajar el tamaño de búfer a 128 o 256 muestras (alrededor de 3 a 6 milisegundos) para hacer scratch o clavar el Cue sin notar retardo.",
+        "Igual de importante es el amplificador de auriculares integrado en la propia tarjeta. Si alguna vez intentas pinchar en una habitación ruidosa o en un bar con una interfaz muy barata alimentada solo por un puerto USB antiguo, notarás que el volumen máximo de los auriculares se queda corto frente a los altavoces de la sala."
+      ],
+      "callout": {
+        "label": "Cuidado al conectar controladoras alimentadas solo por USB",
+        "text": "Si tu controladora no lleva cargador externo de corriente y saca toda la energía del puerto USB del portátil, evita enchufarla a través de concentradores (hubs) USB sin alimentación propia. Una caída de voltaje reduce la potencia del amplificador de auriculares y puede provocar desconexiones de la tarjeta de sonido."
+      }
+    },
+    {
+      "id": "entradas-de-microfono-y-auxiliar-en-la-tarjeta",
+      "heading": "5. Entradas de micrófono, Auxiliar y grabación interna de la sesión",
+      "level": 2,
+      "paragraphs": [
+        "Además de las cuatro salidas básicas, la tarjeta de sonido integrada determina qué puedes conectar hacia dentro. Muchos modelos económicos enrutan el micrófono por hardware directo al Master sin pasar por el software, lo que significa que tu voz saldrá por los altavoces pero no quedará grabada si pulsas 'Record' dentro de Rekordbox o Serato.",
+        "En controladoras mejor equipadas, la tarjeta de sonido incluye canales de entrada digitales (ADC) dedicados para el micrófono, entradas auxiliares o incluso previos Phono para conectar giradiscos reales, permitiendo grabar toda la mezcla con total limpieza o transmitirla en directo por OBS Studio sin cables adicionales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las controladoras DJ actuales traen tarjeta de sonido integrada?",
+      "answer": "Casi todas las controladoras de marcas principales (Pioneer DJ, AlphaTheta, Hercules, Numark, Denon, Traktor) a partir de unos 120–150 euros ya incluyen tarjeta de sonido multicanal. Solo los modelos ultraeconómicos de bolsillo (como la Hercules Starlight en ciertos setups antiguos o controladores modulares tipo Allen & Heath Xone:K2 si no usas su interfaz) requieren atención."
+    },
+    {
+      "question": "¿Puedo usar una tarjeta de sonido externa (como una Focusrite Scarlett) con mi controladora?",
+      "answer": "Sí, en programas como VirtualDJ, Traktor o Rekordbox puedes seleccionar cualquier interfaz externa en las preferencias de audio, siempre que esa tarjeta tenga al menos 4 salidas (2 para Master y 2 para auriculares). Sin embargo, en Serato DJ Pro normalmente estás obligado a usar el audio de la controladora certificada."
+    },
+    {
+      "question": "¿Influye la tarjeta de sonido integrada si uso altavoces Bluetooth?",
+      "answer": "Sí, negativamente si envías el audio por Bluetooth desde el ordenador: al usar Bluetooth te saltas la tarjeta de sonido de la controladora e introduces entre 100 y 250 milisegundos de retardo, haciendo imposible mezclar a oído. Conecta siempre los altavoces por cable directamente a las salidas Master de la controladora."
+    }
+  ]
+}

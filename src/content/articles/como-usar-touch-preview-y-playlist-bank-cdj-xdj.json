@@ -1,0 +1,204 @@
+{
+  "id": 185,
+  "slug": "como-usar-touch-preview-y-playlist-bank-cdj-xdj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "sistemas-autonomos-reproductores",
+  "title": "Cómo Aprovechar Touch Preview y Playlist Bank en CDJ-3000 y XDJ-RX3",
+  "metaDescription": "Escucha cualquier canción desde el navegador de pantalla antes de cargarla en el deck y agiliza cambios de género en sesiones largas.",
+  "primaryKeyword": "touch preview playlist bank cdj xdj",
+  "secondaryKeywords": [
+    "touch preview playlist bank cdj xdj guia",
+    "touch preview playlist bank cdj xdj paso a paso",
+    "touch preview playlist bank cdj xdj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver touch preview playlist bank cdj xdj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ XDJ-RX3",
+    "Pioneer DJ CDJ-3000"
+  ],
+  "gearSpecBadge": {
+    "category": "Flujo de Navegación Avanzada en Reproductores Pioneer DJ",
+    "connectivity": "Pro DJ Link (Ethernet RJ45) + Salida Link Cue hacia DJM-900NXS2 / DJM-A9",
+    "softwareOrFormat": "Rekordbox Export (USB/SD) en CDJ-3000 y XDJ-RX3",
+    "idealVenue": "Clubs, festivales, sets B2B y eventos open format de larga duración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Touch Preview permite escuchar en tus auriculares cualquier punto de una canción tocando su mini forma de onda en la lista del navegador, sin tener que cargarla en el deck ni interrumpir la mezcla actual. Playlist Bank ofrece 4 botones táctiles de acceso rápido en la parte superior izquierda de la pantalla para saltar al instante entre tus carpetas clave durante sesiones largas.",
+  "products": [
+    {
+      "name": "Pioneer DJ XDJ-RX3",
+      "badge": "Todo en uno con Touch Preview integrado",
+      "bestFor": "DJs móviles y residentes que quieren las funciones clave del CDJ-3000 en un formato portátil",
+      "priceRange": "1.999–2.149 €",
+      "keySpecs": [
+        "Pantalla táctil de 10,1 pulgadas heredada directamente del CDJ-3000",
+        "Touch Preview nativo en auriculares sin necesidad de mesa externa",
+        "Playlist Bank con 4 accesos directos configurables en pantalla",
+        "2 canales autónomos con 14 Beat FX y 6 Sound Color FX"
+      ],
+      "pros": [
+        "Touch Preview funciona al instante porque reproductor y mixer comparten bus interno",
+        "Pantalla enorme que muestra hasta 12 pistas en lista con formas de onda claras",
+        "Compatible con Rekordbox Link Export y modo Performance por USB"
+      ],
+      "cons": [
+        "Limitado a 2 canales físicos en modo autónomo",
+        "Precio elevado frente a controladoras de gama alta si no prescindes del portátil"
+      ],
+      "analysis": "La XDJ-RX3 democratizó dos de las herramientas más útiles que estrenó el CDJ-3000: Touch Preview y Playlist Bank. Al integrar la sección de mezcla y los dos reproductores bajo un mismo chasis, no necesitas cables Ethernet ni mesas compatibles con Link Cue para preescuchar pistas desde el navegador; basta con tocar la forma de onda en pantalla y activar el Cue correspondiente o el canal Link Cue en el propio panel central.",
+      "queryES": "Pioneer DJ XDJ-RX3",
+      "queryUS": "Pioneer DJ XDJ-RX3"
+    },
+    {
+      "name": "Pioneer DJ CDJ-3000",
+      "badge": "Estándar de club con Pro DJ Link",
+      "bestFor": "Cabinas de club y festivales donde se mezclan 3 o 4 canales y sesiones B2B",
+      "priceRange": "2.499–2.599 € (unidad)",
+      "keySpecs": [
+        "Pantalla táctil HD de 9 pulgadas con procesador MPU dual",
+        "Touch Preview vía Pro DJ Link (requiere mixer compatible como DJM-900NXS2 o DJM-A9)",
+        "Playlist Bank de 4 ranuras + Tag List y búsqueda predictiva",
+        "Salida digital coaxial S/PDIF y Ethernet Gigabit Pro DJ Link"
+      ],
+      "pros": [
+        "Respuesta táctil instantánea al deslizar el dedo por la mini forma de onda",
+        "Permite preescuchar pistas alojadas en el USB del otro CDJ en red",
+        "Ahorra errores graves en sesiones B2B cuando dos DJs comparten un mismo tema"
+      ],
+      "cons": [
+        "Touch Preview no funciona con mesas analógicas sin Link Cue (como Xone:92/96 o DJM-750MK2)",
+        "Requiere conectar todos los equipos a un switch Ethernet Gigabit bien configurado"
+      ],
+      "analysis": "En una cabina con dos o cuatro CDJ-3000, Touch Preview cambia por completo la seguridad al elegir el siguiente tema. Si dudas entre dos remixes con el mismo título o quieres comprobar si una pista tiene una intro vocal antes de cargarla sobre un deck ocupado, tocas su barra de onda en la pantalla del reproductor y la escuchas al momento por el canal Link Cue de la DJM-A9 o DJM-900NXS2.",
+      "queryES": "Pioneer DJ CDJ-3000",
+      "queryUS": "Pioneer DJ CDJ-3000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-touch-preview-paso-a-paso",
+      "heading": "Cómo activar y usar Touch Preview sin cortar la sesión",
+      "level": 2,
+      "paragraphs": [
+        "En reproductores antiguos como el CDJ-2000NXS2, si querías recordar cómo sonaba el drop de una canción o comprobar si era la versión Extended o Radio Edit, tenías que cargar el archivo en un deck libre. Si estabas usando dos canales a la vez o en medio de una transición de 3 canales, no podías escuchar nada nuevo sin parar un reproductor.",
+        "Touch Preview resuelve esto mostrando una pequeña barra de forma de onda (Preview Wave) junto a cada pista en la vista Browse. Al mantener el dedo sobre esa mini onda —o deslizarlo hacia la derecha para saltar al estribillo— el reproductor envía el audio directamente a tus auriculares a través de la red Pro DJ Link."
+      ],
+      "bullets": [
+        "Paso 1: En el menú Browse del CDJ-3000 o XDJ-RX3, asegúrate de tener visible la columna de forma de onda previa.",
+        "Paso 2: En la mesa de mezclas (DJM-900NXS2, DJM-A9, DJM-V10 o sección central de XDJ-RX3), pulsa el botón LINK CUE.",
+        "Paso 3: Toca y mantén pulsada la barra de onda de cualquier tema en pantalla; oirás exactamente ese segundo de la canción en tus cascos."
+      ]
+    },
+    {
+      "id": "requisitos-de-hardware-para-touch-preview",
+      "heading": "Por qué a veces no suena Touch Preview en el club",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los sustos más frecuentes al llegar a una cabina con CDJ-3000 es tocar la mini forma de onda en pantalla, ver que el cursor azul avanza sobre ella, pero no escuchar absolutamente nada en los auriculares. Esto casi siempre se debe a que la cabina no cumple el requisito de red de Pro DJ Link.",
+        "Para que el audio viaje desde el CDJ-3000 hasta tus auriculares sin pasar por los faders de canal, la mesa de mezclas debe estar conectada al mismo switch Ethernet que los reproductores y contar con el botón físico Link Cue. Si la sala utiliza una Allen & Heath Xone:96, una Ecler o una Pioneer DJM-750MK2 (que carece de puerto Link Ethernet), el botón Link Cue no existe y Touch Preview permanecerá mudo."
+      ],
+      "callout": {
+        "label": "Comprobación rápida en cabina antes de empezar",
+        "text": "Mira la parte superior derecha de la DJM-900NXS2 o DJM-A9, justo encima del potenciómetro de mezcla Cue/Master: si el botón LINK CUE se ilumina en blanco/ámbar al tocar una onda en el CDJ-3000, la red funciona. Si no parpadea, revisa que el cable Ethernet de la mesa esté enchufado al switch."
+      }
+    },
+    {
+      "id": "que-es-playlist-bank-y-como-organizarlo",
+      "heading": "Playlist Bank: cuatro botones para volar entre carpetas",
+      "level": 2,
+      "paragraphs": [
+        "Mientras Touch Preview se encarga de tus oídos, Playlist Bank se encarga de tu velocidad de navegación. En sesiones de cuatro o cinco horas —especialmente en eventos open format, bodas o sets largos de club que evolucionan del warm-up al pico de noche— perder veinte segundos retrocediendo menús para cambiar de carpeta rompe la concentración.",
+        "Playlist Bank coloca cuatro pestañas fijas en la esquina superior de la pantalla táctil del CDJ-3000 y la XDJ-RX3. Puedes asignar a cada ranura una lista distinta (por ejemplo: '1. Warm-Up / Deep', '2. Peak Time Techno', '3. Clásicos / Acapellas', '4. Cierre') y saltar entre ellas con un solo toque."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-compatibilidad-funciones",
+      "heading": "Compatibilidad real de Touch Preview y Playlist Bank por equipo",
+      "level": 2,
+      "paragraphs": [
+        "No todos los reproductores Pioneer DJ actuales ni todas las mesas de mezclas soportan estas dos funciones. Conviene tener claro qué modelos las incluyen antes de basar tu flujo de trabajo en ellas."
+      ],
+      "table": {
+        "caption": "Soporte de Touch Preview y Playlist Bank en equipos Pioneer DJ / AlphaTheta",
+        "headers": [
+          "Equipo",
+          "Touch Preview",
+          "Playlist Bank (4 ranuras)",
+          "Requisito adicional"
+        ],
+        "rows": [
+          [
+            "Pioneer DJ CDJ-3000",
+            "Sí",
+            "Sí",
+            "Mixer con Pro DJ Link y Link Cue (DJM-900NXS2 / A9 / V10)"
+          ],
+          [
+            "Pioneer DJ XDJ-RX3",
+            "Sí",
+            "Sí",
+            "Ninguno (integrado en el propio equipo)"
+          ],
+          [
+            "AlphaTheta XDJ-AZ / OPUS-QUAD",
+            "Sí",
+            "Sí",
+            "Ninguno (integrado en el propio equipo)"
+          ],
+          [
+            "Pioneer DJ CDJ-2000NXS2",
+            "No",
+            "No (usa Tag List)",
+            "Solo lectura básica en red"
+          ],
+          [
+            "Pioneer DJ XDJ-XZ / XDJ-1000MK2",
+            "No",
+            "No",
+            "Navegación tradicional por carpetas y filtros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-para-guardar-y-combinar-con-tag-list",
+      "heading": "Cómo combinar Playlist Bank con Tag List y My Settings",
+      "level": 2,
+      "paragraphs": [
+        "Para sacar el máximo partido a Playlist Bank, recuerda que puedes rellenar los cuatro bancos directamente desde Rekordbox en tu ordenador antes de exportar el USB, o asignarlos sobre la marcha en el propio reproductor manteniendo pulsado el icono de banco mientras estás dentro de una carpeta.",
+        "Un flujo muy efectivo para sets largos es reservar los tres primeros botones del Playlist Bank para tus bloques principales de energía y dejar el cuarto botón libre para ir alternando subcarpetas temporales, mientras utilizas el botón físico Tag List para ir apilando las 5 o 6 canciones exactas que quieres lanzar en la siguiente media hora."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Touch Preview gasta uno de los canales de la mesa de mezclas?",
+      "answer": "No. El audio de Touch Preview viaja por el bus dedicado Link Cue de la red Ethernet y va directo al amplificador de auriculares de la mesa sin ocupar ninguno de los 4 canales físicos ni salir jamás por el Master."
+    },
+    {
+      "question": "¿Tengo que activar algo especial en Rekordbox al exportar el USB?",
+      "answer": "No hace falta ninguna casilla oculta. Al exportar tus listas de forma estándar desde Rekordbox en modo Export, el software ya guarda los datos de forma de onda necesarios para que el CDJ-3000 o la XDJ-RX3 muestren la barra de Touch Preview."
+    },
+    {
+      "question": "¿Qué ocurre con mis Playlist Bank si apago el reproductor o cambio de USB?",
+      "answer": "Las asignaciones de Playlist Bank se guardan dentro de tu propia memoria USB en la base de datos de Rekordbox. Si desenchufas tu pendrive y pinchas la semana siguiente en otro club con CDJ-3000, tus cuatro accesos directos aparecerán intactos al cargar tu perfil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-sistemas-dj-todo-en-uno-standalone",
+    "denon-dj-sc-live-4-analisis",
+    "pioneer-xdj-rx3-analisis",
+    "denon-dj-prime-4-plus-analisis"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 53,
+  "slug": "que-es-split-cue-en-mezcladoras-dj-cuando-usarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitoreo-dj",
+  "title": "Qué Es el Modo Split Cue y Cómo Te Salva en Cabinas sin Monitores",
+  "metaDescription": "Escucha el canal entrante en el oído izquierdo y el Master en el derecho para mezclar íntegramente con auriculares en casa o fiestas complicadas.",
+  "primaryKeyword": "que es split cue mezcladora dj",
+  "secondaryKeywords": [
+    "que es split cue mezcladora dj guia",
+    "que es split cue mezcladora dj paso a paso",
+    "que es split cue mezcladora dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver que es split cue mezcladora dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Sennheiser HD 25"
+  ],
+  "gearSpecBadge": {
+    "category": "Monitoreo y Preescucha en Auriculares",
+    "connectivity": "Selector Split / Stereo + Potenciómetro Cue/Master Mix",
+    "softwareOrFormat": "Señal Mono Dual (L: Cue / R: Master)",
+    "idealVenue": "Habitaciones de noche, cabinas sin monitor y eventos móviles"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo Split Cue divide la señal de tus auriculares en dos canales mono independientes: envía la preescucha del tema entrante (Cue) al oído izquierdo y la mezcla principal que suena en sala (Master) al oído derecho. Así puedes cuadrar bombos y controlar la transición completa dentro de los cascos sin depender de altavoces monitores externos ni quitarte un auricular.",
+  "products": [
+    {
+      "name": "Sennheiser HD 25",
+      "badge": "Estándar de Cabina para Split Cue",
+      "bestFor": "Aislar el ruido exterior y distinguir con precisión el canal Cue del Master en entornos ruidosos",
+      "priceRange": "135 - 165 € / $149 - $179",
+      "keySpecs": [
+        "Diseño supraaural cerrado con cápsula izquierda giratoria y diadema dividida",
+        "Nivel de presión sonora máximo de 120 dB e impedancia de 70 ohmios",
+        "Respuesta en frecuencia de 16 Hz a 22.000 Hz con transitorios rápidos en graves",
+        "Cable recto desmontable de 1,5 m con conector minijack 3,5 mm y adaptador 6,35 mm"
+      ],
+      "pros": [
+        "Aislamiento pasivo excelente para escuchar cada oído sin subir el volumen al límite",
+        "Pegada seca en medios-graves que facilita detectar desfases de beatmatching en mono",
+        "Todas sus piezas (almohadillas, cable, cápsulas) son reemplazables por separado"
+      ],
+      "cons": [
+        "La presión sobre las orejas puede fatigar tras sesiones de más de cuatro horas seguidas",
+        "Cable corto de 1,5 metros si te mueves lejos de una cabina amplia"
+      ],
+      "analysis": "Cuando activas el modo Split Cue en una mesa o controladora, toda la mezcla se comprime a mono en cada cápsula, lo que exige unos auriculares con buena separación de frecuencias medias y agudas para que el bombo del Master no enmascare al del canal Cue. Los Sennheiser HD 25 destacan precisamente por su ataque rápido y ausencia de resonancias artificiales en subgraves, permitiéndote distinguir con claridad milimétrica qué pista se adelanta en el oído izquierdo respecto al derecho.",
+      "queryES": "Sennheiser HD 25 auriculares DJ",
+      "queryUS": "Sennheiser HD 25 DJ headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-split-cue-internamente",
+      "heading": "1. Qué hace exactamente el interruptor Split Cue en tu mezcladora",
+      "level": 2,
+      "paragraphs": [
+        "En el modo normal (Stereo), tanto la señal Cue como la señal Master se escuchan en estéreo por ambos auriculares a la vez, regulando su proporción con la perilla Cue/Master Mix. El problema aparece cuando el volumen de la pista en ambos oídos se mezcla en un único plano sonoro y resulta difícil saber cuál de los dos bombos se está atrasando, sobre todo si trabajas sin altavoz monitor en cabina.",
+        "Al accionar el botón o interruptor Mono Split, el circuito interno de la mezcladora suma la señal del canal preescuchado a mono y la envía exclusivamente al auricular izquierdo, mientras suma la salida Master a mono y la dirige al auricular derecho. De este modo, tu cerebro recibe dos referencias separadas físicamente, imitando la sensación de tener un monitor de cabina en un oído y el auricular de preescucha en el otro."
+      ],
+      "table": {
+        "caption": "Comparativa entre modo Stereo tradicional y modo Split Cue",
+        "headers": [
+          "Parámetro",
+          "Modo Stereo (Normal)",
+          "Modo Split Cue (Mono Split)"
+        ],
+        "rows": [
+          [
+            "Oído izquierdo",
+            "Mezcla estéreo de Cue + Master",
+            "Solo señal Cue sumada a mono"
+          ],
+          [
+            "Oído derecho",
+            "Mezcla estéreo de Cue + Master",
+            "Solo señal Master sumada a mono"
+          ],
+          [
+            "Función del potenciómetro Mix",
+            "Balancea volumen entre Cue y Master",
+            "Equilibra volumen oído izquierdo vs derecho"
+          ],
+          [
+            "Dependencia de monitor externo",
+            "Alta si prefieres un oído libre",
+            "Nula; mezclas 100 % dentro de los cascos"
+          ],
+          [
+            "Percepción espacial estéreo",
+            "Completa (panning L/R intacto)",
+            "Anulada (ambas señales en mono)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-conviene-activar-split-cue",
+      "heading": "2. Cuándo te salva la sesión activar el Split Cue",
+      "level": 2,
+      "paragraphs": [
+        "Existen cuatro escenarios reales donde este selector marca la diferencia entre una mezcla limpia y un desastre rítmico. El más común ocurre en bares, terrazas o bodas pequeñas donde el altavoz PA está colocado varios metros por delante de la cabina y el sonido rebota en la pared trasera con un retardo acústico de 30 a 80 milisegundos. Si intentas cuadrar de oído escuchando el rebote de la sala, cada transición sonará descuadrada.",
+        "También es imprescindible cuando practicas en casa de madrugada con los altavoces apagados para no molestar a los vecinos, o cuando te enfrentas a cabinas de club cuyo monitor de DJ está averiado o distorsiona. Con los dos auriculares puestos y el Split Cue activado, te aíslas por completo de la acústica hostil del local y trabajas con latencia cero."
+      ],
+      "bullets": [
+        "Cabinas sin monitor propio o con monitores orientados hacia el público.",
+        "Salas con mucho eco donde el sonido principal llega tarde a tus oídos.",
+        "Sesiones nocturnas en casa o apartamentos usando únicamente auriculares.",
+        "Protección auditiva en festivales: mantienes ambos oídos cubiertos a un volumen controlado."
+      ]
+    },
+    {
+      "id": "como-configurar-cue-master-mix-correctamente",
+      "heading": "3. Cómo ajustar la perilla Cue/Master Mix en modo Split",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs activan el botón Split Cue por curiosidad, no escuchan nada en el oído derecho y piensan que el auricular está roto. Esto ocurre porque la perilla física Cue/Master sigue controlando el balance entre la señal izquierda y la derecha. Si tienes la perilla girada totalmente hacia Cue, solo sonará el auricular izquierdo; si la giras a Master, solo oirás el derecho.",
+        "Para trabajar con comodidad, sitúa el potenciómetro Mixing exactamente en las 12 en punto (centro) y pulsa el botón Cue del canal que vas a lanzar. A partir de ahí, ajusta ligeramente hacia Master si el tema nuevo tiene mucha pegada, o hacia Cue si la mezcla principal en sala contiene demasiada densidad de graves y tapa tu referencia."
+      ],
+      "callout": {
+        "label": "Truco rápido en Rekordbox y Serato",
+        "text": "Si tu controladora básica (como una DDJ-FLX2 o Hercules Inpulse 200) no trae interruptor físico Split Cue en el chasis, puedes activarlo por software en las preferencias de audio o buscando el pequeño icono de auriculares divididos en la esquina superior derecha de Rekordbox."
+      }
+    },
+    {
+      "id": "equipos-con-split-cue-integrado",
+      "heading": "4. Qué mesas y controladoras incluyen Split Cue físico",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente todas las mesas profesionales de club incorporan este conmutador en la sección izquierda de auriculares: las Pioneer DJM-900NXS2, DJM-A9, DJM-V10 y las Allen & Heath Xone:92 o Xone:96 disponen de un selector dedicado etiquetado como Mono Split o Split Cue. En controladoras standalone y gamas medias-altas como la Denon DJ Prime 4+, Pioneer DDJ-FLX10 o Traktor Kontrol S4 MK3 también viene integrado en hardware.",
+        "En cambio, en modelos de entrada como la Pioneer DDJ-FLX4 o la Numark Mixtrack Platinum FX, los fabricantes suelen omitir el interruptor físico para ahorrar costes de placa. En esos equipos, la solución pasa por activar el botón Split en el propio software DJ desde el ordenador antes de empezar la sesión."
+      ]
+    },
+    {
+      "id": "limitaciones-del-modo-split-cue",
+      "heading": "5. Desventajas de usar Split Cue y cuándo desactivarlo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque es una herramienta salvavidas para el beatmatching, mezclar toda la noche en Split Cue tiene dos inconvenientes claros. Al sumar tanto el Cue como el Master a mono, pierdes la imagen estéreo de tus pistas: no percibirás efectos ping-pong, paneos laterales ni la amplitud real de las reverberaciones, y en ocasiones dos elementos que chocan en el centro pueden sonar más apelotonados.",
+        "Además, si estás acostumbrado a usar la técnica clásica de un oído al aire y otro cubierto, el cambio cerebral de escuchar dos pistas independientes a la vez requiere unos días de adaptación. Lo más recomendable es activarlo para cuadrar el tempo y el compás con precisión quirúrgica, y volver al modo Stereo o quitarte un auricular justo antes de abrir el fader si quieres disfrutar de la espacialidad de la sala."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué solo escucho un lado de los auriculares cuando activo Split Cue?",
+      "answer": "Es completamente normal si no tienes ningún botón Cue de canal encendido o si la perilla Mixing está girada al extremo opuesto. Para oír ambos lados, activa el Cue del deck entrante y coloca el potenciómetro Cue/Master en el centro (50/50)."
+    },
+    {
+      "question": "¿El modo Split Cue afecta al sonido que escuchan los altavoces del público?",
+      "answer": "No. El selector Split Cue actúa únicamente sobre la etapa de salida de auriculares de la mezcladora o del software. La salida Master que va hacia los altavoces PA sigue saliendo en estéreo sin ninguna modificación."
+    },
+    {
+      "question": "¿Puedo usar Split Cue con cualquier auricular DJ o necesito uno especial?",
+      "answer": "Funciona con cualquier auricular estéreo convencional con conector TRS (dos anillos en el jack). No necesitas cascos especiales, aunque unos auriculares cerrados con buen aislamiento pasivo te ayudarán a distinguir mejor ambos canales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-dj-cerrados",
+    "sennheiser-hd-25-analisis",
+    "pioneer-hdj-cue1-analisis",
+    "audio-technica-ath-m50x-para-dj-analisis"
+  ]
+}

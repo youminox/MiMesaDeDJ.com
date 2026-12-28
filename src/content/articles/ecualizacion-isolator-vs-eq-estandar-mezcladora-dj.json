@@ -1,0 +1,193 @@
+{
+  "id": 130,
+  "slug": "ecualizacion-isolator-vs-eq-estandar-mezcladora-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "EQ Isolator (Corte Total) vs Ecualizador Estándar en Mesas DJ",
+  "metaDescription": "Diferencia práctica entre atenuar -26 dB y silenciar completamente (-∞ dB) una banda de frecuencia durante transiciones largas.",
+  "primaryKeyword": "ecualizacion isolator vs eq estandar dj",
+  "secondaryKeywords": [
+    "ecualizacion isolator vs eq estandar dj guia",
+    "ecualizacion isolator vs eq estandar dj paso a paso",
+    "ecualizacion isolator vs eq estandar dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ecualizacion isolator vs eq estandar dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Allen & Heath Xone:96",
+    "Pioneer DJ DJM-450"
+  ],
+  "gearSpecBadge": {
+    "category": "Ecualización y Técnica de Mezcla",
+    "connectivity": "Mesas analógicas y digitales con selector EQ / Isolator",
+    "softwareOrFormat": "Corte -26 dB (EQ estándar) vs -∞ dB (Isolator / Total Kill)",
+    "idealVenue": "Cabinas de club, sesiones de house/techno, mezclas largas y home studio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ],
+  "directAnswer": "Un ecualizador estándar atenúa cada banda hasta unos -24 dB o -26 dB, dejando pasar un ligero murmullo residual del bombo o los agudos incluso con el potenciómetro cerrado al mínimo. En cambio, un EQ Isolator (o Total Kill) corta hasta -∞ dB, silenciando por completo graves, medios o agudos. Esto permite mezclas largas limpias sin choque de bajos y cortes rítmicos creativos en directo.",
+  "products": [
+    {
+      "name": "Pioneer DJ DJM-450",
+      "badge": "Selector Físico EQ / Isolator",
+      "bestFor": "DJs en casa o cabinas pequeñas que quieren alternar entre curva estándar de -26 dB y corte total Isolator con un interruptor",
+      "priceRange": "699 - 749 € / $699 - $749",
+      "keySpecs": [
+        "Interruptor frontal dedicado para elegir entre modo EQ (-26 dB) e Isolator (-∞ dB)",
+        "2 canales con tarjeta USB integrada y desbloqueo de Rekordbox DVS",
+        "Procesador digital de 64 bits con Sound Color FX y Beat FX sincronizados",
+        "Salidas Master XLR balanceadas y entrada Aux/Return para efectos externos"
+      ],
+      "pros": [
+        "Permite comprobar al instante la diferencia sonora entre ambas curvas de ecualización",
+        "Faders Magvel muy suaves ideales para combinar con cortes de Isolator"
+      ],
+      "cons": [
+        "Solo dispone de 2 canales principales de mezcla"
+      ],
+      "analysis": "La Pioneer DJ DJM-450 hereda directamente la arquitectura de ecualización de las grandes mesas de club DJM-900NXS2 y DJM-A9. Su pequeño conmutador etiquetado como EQ / ISO en la parte superior te deja elegir si quieres una mezcla suave donde el grave nunca desaparece del todo (-26 dB) o un modo Isolator donde girar las tres bandas a la izquierda silencia el canal por completo.",
+      "queryES": "Pioneer DJ DJM-450 mesa mezclas",
+      "queryUS": "Pioneer DJ DJM-450 mixer"
+    },
+    {
+      "name": "Allen & Heath Xone:96",
+      "badge": "Referencia Analógica Total Kill",
+      "bestFor": "Mezclas largas de techno y house con ecualizador de 4 bandas y corte completo en graves y agudos",
+      "priceRange": "1.950 - 2.150 € / $2,199 - $2,399",
+      "keySpecs": [
+        "Ecualización analógica de 4 bandas (High, High-Mid, Low-Mid, Low)",
+        "Corte Total Kill (-∞ dB) en graves y agudos; atenuación profunda (-27 dB) en ambas bandas medias",
+        "Realce asimétrico (+6 dB máximo) para evitar saturación al subir perillas",
+        "Doble filtro VCF resonante con saturación armónica Crunch"
+      ],
+      "pros": [
+        "Divide los medios en dos bandas independientes para encajar vocales y sinte sin vaciar el tema",
+        "Margen dinámico analógico inmenso incluso con varias pistas sonando a la vez"
+      ],
+      "cons": [
+        "Precio elevado y tamaño pensado para cabinas dedicadas"
+      ],
+      "analysis": "Allen & Heath diseñó la ecualización de la Xone:96 pensando en el comportamiento acústico real de una pista de baile: ofrece corte total en graves y agudos para limpiar por completo bombos y charles, mientras que mantiene una atenuación musical de -27 dB en los dos potenciómetros centrales de medios para que la transición nunca suene hueca.",
+      "queryES": "Allen Heath Xone 96 mesa mezclas",
+      "queryUS": "Allen Heath Xone 96 mixer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tecnica-menos-26db-vs-infinito",
+      "heading": "1. Qué pasa realmente a -26 dB frente a -∞ dB (Total Kill)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando giras al máximo hacia la izquierda la perilla de graves (Low) en un ecualizador estándar de -26 dB, no estás apagando el subgrave; simplemente estás reduciendo su volumen veintiséis decibelios respecto al nivel nominal. En unos auriculares domésticos puede parecer casi inaudible, pero en un equipo de club con subwoofers de 18 pulgadas a alto volumen, esa energía residual sigue empujando aire y sumándose al bombo del otro canal.",
+        "Un circuito Isolator (o Total Kill) aplica filtros paso alto y paso bajo con pendientes mucho más pronunciadas que llevan la atenuación hasta menos infinito decibelios (-∞ dB). Si cierras las tres bandas (graves, medios y agudos) de un canal en modo Isolator con el fader arriba del todo, por los altavoces saldrá silencio absoluto."
+      ],
+      "bullets": [
+        "EQ Estándar (-24 a -26 dB): suaviza la transición y evita cortes bruscos si eres algo rápido con las manos.",
+        "EQ Isolator (-∞ dB): elimina por completo frecuencias conflictivas y te permite usar cada banda como un interruptor creativo."
+      ]
+    },
+    {
+      "id": "comparativa-curvas-ecualizacion-dj",
+      "heading": "2. Tabla comparativa: EQ Estándar vs EQ Isolator en cabina",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre una curva u otra depende directamente de la duración de tus mezclas y del género musical que pinches. Esta tabla resume cómo responde cada arquitectura en situaciones reales de cabina:"
+      ],
+      "table": {
+        "caption": "Comportamiento práctico entre ecualización estándar e Isolator",
+        "headers": [
+          "Parámetro",
+          "EQ Estándar (-24 / -26 dB)",
+          "EQ Isolator (Total Kill -∞ dB)"
+        ],
+        "rows": [
+          [
+            "Atenuación mínima",
+            "Entre -24 dB y -26 dB (residual audible)",
+            "-∞ dB (silencio total por banda)"
+          ],
+          [
+            "Realce máximo (Boost)",
+            "Generalmente +6 dB o +12 dB",
+            "Suele limitarse a +6 dB para proteger altavoces"
+          ],
+          [
+            "Mezclas largas (1–2 min)",
+            "Riesgo de suma de subgraves si no bajas el fader",
+            "Limpieza total: dos pistas conviven sin choque de bombos"
+          ],
+          [
+            "Cortes rítmicos (Chops)",
+            "Poco definidos; siempre queda fondo",
+            "Muy marcados, casi como mutear pistas en producción"
+          ],
+          [
+            "Tolerancia a errores",
+            "Alta: un giro brusco suena más orgánico",
+            "Baja: cerrar una banda de golpe se nota al instante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-usar-eq-estandar-en-mezcla",
+      "heading": "3. Cuándo conviene trabajar con EQ estándar (-26 dB)",
+      "level": 2,
+      "paragraphs": [
+        "El ecualizador tradicional de -26 dB sigue siendo el favorito de muchos DJs de formato abierto, pop, reguetón y hip-hop donde las transiciones duran entre 8 y 16 compases. Al no cortar la frecuencia al cien por cien, el oído percibe una continuidad natural incluso cuando entras con un tema que tiene una tonalidad o textura ligeramente distinta.",
+        "También resulta muy útil en cabinas donde pinchas con vinilos antiguos que tienen menor rango dinámico o grabaciones con graves algo débiles, ya que muchas mesas con EQ estándar ofrecen hasta +12 dB de realce para compensar discos grabados a bajo nivel."
+      ]
+    },
+    {
+      "id": "cuando-brilla-el-isolator-total-kill",
+      "heading": "4. Por qué el modo Isolator domina en techno, house y mezcla armónica",
+      "level": 2,
+      "paragraphs": [
+        "Si construyes sesiones de techno, deep house o progressive donde dos e incluso tres pistas suenan simultáneamente durante más de un minuto, el Isolator es tu mejor aliado. Puedes dejar el fader del canal entrante al 100 % con los graves en Total Kill, introducir primero el charles y la atmósfera, y en el golpe exacto de un cambio de frase hacer un intercambio limpio de graves sin que los subwoofers de la sala se emborronen.",
+        "Además, los DJs de house clásico (especialmente con mesas rotativas como Ecler Warm o MasterSounds) utilizan un Isolator Master de 3 bandas situado tras la mezcla principal para jugar con la pista entera: dejar solo la voz y las cuerdas en un subidón y devolver el bombo de golpe en el drop."
+      ],
+      "callout": {
+        "label": "Truco rápido para comprobar si tu mesa es Isolator real",
+        "text": "Pon una pista a sonar con el fader de volumen arriba del todo y gira las perillas High, Mid y Low completamente a la izquierda. Si sigues escuchando un sonido apagado y lejano, tu mesa está configurada en EQ estándar (-26 dB); si se hace el silencio absoluto, estás en modo Isolator."
+      }
+    },
+    {
+      "id": "como-configurar-eq-en-software-dj",
+      "heading": "5. Cómo cambiar entre EQ e Isolator en Rekordbox, Serato y Traktor",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas comprar una mesa nueva para probar ambas curvas si pinchas con controladora. En Rekordbox, abre Preferencias > Controlador > Mezclador y selecciona entre 'EQ' e 'Isolator'. En Traktor Pro, dentro de Preferences > Mixer > EQ Selection, puedes elegir emulaciones precisas como Classic (-24 dB), P600, Xone o Z ISO (Isolator completo).",
+        "En Serato DJ Pro el ajuste es igualmente rápido: ve a Configuración > Mezclador y ajusta el parámetro 'EQ Type' o activa el control de corte total según tu controladora. Dedica media hora en casa a grabar dos mezclas iguales usando primero el modo estándar y luego el Isolator; notarás enseguida cómo cambian tus movimientos de muñeca y la limpieza del rango grave."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El modo Isolator puede dañar los altavoces?",
+      "answer": "El corte hacia abajo (-∞ dB) no supone ningún riesgo. El único peligro está al girar las perillas hacia la derecha (boost), aunque la mayoría de modos Isolator modernos limitan la ganancia máxima a +6 dB precisamente para evitar distorsión y proteger los altavoces."
+    },
+    {
+      "question": "¿Por qué algunas mesas tienen +6 dB de máximo y otras +12 dB?",
+      "answer": "Las mesas orientadas a club (como Allen & Heath Xone o Pioneer en modo Isolator) limitan el realce a +6 dB porque en sistemas PA potentes añadir +12 dB de graves dispara los limitadores del equipo. El margen de +12 dB se reserva para ecualizadores estándar pensados para compensar fuentes de audio débiles."
+    },
+    {
+      "question": "¿Es mejor usar el filtro paso alto (HPF) o el knob de graves en Isolator?",
+      "answer": "Depende del resultado que busques. El Isolator corta exactamente la banda fija de graves (normalmente por debajo de 70–250 Hz) sin alterar el timbre de los medios, mientras que un filtro HPF barre progresivamente frecuencias y añade resonancia en el punto de corte."
+    }
+  ]
+}

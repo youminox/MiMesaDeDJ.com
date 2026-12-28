@@ -1,0 +1,192 @@
+{
+  "id": 54,
+  "slug": "por-que-no-se-escucha-preescucha-en-auriculares-rekordbox-serato",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "auriculares-monitoreo-dj",
+  "title": "No Se Escucha la Preescucha en Auriculares (Rekordbox / Serato): Solución",
+  "metaDescription": "Revisa el ruteo de salida Master vs Headphones en preferencias de audio, el botón CUE encendido y el potenciómetro Mix girado al centro.",
+  "primaryKeyword": "no se escucha preescucha auriculares rekordbox",
+  "secondaryKeywords": [
+    "no se escucha preescucha auriculares rekordbox guia",
+    "no se escucha preescucha auriculares rekordbox paso a paso",
+    "no se escucha preescucha auriculares rekordbox dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver no se escucha preescucha auriculares rekordbox en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4",
+    "Pioneer DJ HDJ-CUE1"
+  ],
+  "gearSpecBadge": {
+    "category": "Diagnóstico de Audio y Ruteo Software",
+    "connectivity": "USB Audio ASIO / CoreAudio + Salida Phones 3,5 mm / 6,35 mm",
+    "softwareOrFormat": "Rekordbox 6/7, Serato DJ Pro/Lite, Windows y macOS",
+    "idealVenue": "Cabinas con portátil y controladora USB"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1500,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si no escuchas la preescucha en auriculares en Rekordbox o Serato, el 90 % de las veces se debe a que los auriculares están conectados al ordenador en lugar de a la controladora, el botón CUE del canal está apagado, la perilla Cue/Master Mix está girada hacia Master o el ruteo de salida de audio en preferencias no apunta a los canales 3 y 4 (Phones) de tu tarjeta de sonido.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Controladora con Tarjeta Integrada",
+      "bestFor": "Evitar configuraciones complejas gracias a su ruteo automático Plug & Play en Rekordbox y Serato",
+      "priceRange": "295 - 329 € / $299 - $319",
+      "keySpecs": [
+        "Interfaz de audio USB de 24 bits / 44,1 kHz con 4 canales internos (Master 1-2 y Phones 3-4)",
+        "Botones físicos CUE por canal, botón Master CUE y perilla Mixing dedicada",
+        "Compatible de forma nativa con Rekordbox, Serato DJ Lite/Pro y djay",
+        "Toma frontal de auriculares minijack 3,5 mm estéreo"
+      ],
+      "pros": [
+        "Configura automáticamente el ruteo de preescucha al conectarla por USB-C",
+        "Disposición clara de la sección de auriculares para no confundir Level con Mixing",
+        "Funciona sin drivers adicionales en macOS y con instalación directa en Windows"
+      ],
+      "cons": [
+        "Solo incluye toma minijack de 3,5 mm en el frontal (sin Jack grande de 6,35 mm)",
+        "Si activas la salida por los altavoces del PC, necesitas configurar el audio desde preferencias"
+      ],
+      "analysis": "Gran parte de los fallos de preescucha ocurren cuando un DJ principiante intenta usar unos auriculares conectados al portátil mientras la controladora gestiona otro dispositivo de audio. Con una Pioneer DJ DDJ-FLX4, toda la gestión ocurre dentro de su propia tarjeta de sonido interna: los canales 1 y 2 alimentan los altavoces por RCA y los canales 3 y 4 alimentan directamente el conector frontal de auriculares sin latencia.",
+      "queryES": "Pioneer DJ DDJ-FLX4 controladora",
+      "queryUS": "Pioneer DJ DDJ-FLX4 controller"
+    },
+    {
+      "name": "Pioneer DJ HDJ-CUE1",
+      "badge": "Auriculares Económicos Fiables",
+      "bestFor": "Comprobar la preescucha con un cable desmontable robusto y conector estable",
+      "priceRange": "59 - 75 € / $69 - $79",
+      "keySpecs": [
+        "Drivers dinámicos de 40 mm con buena presencia en bombos y líneas de bajo",
+        "Cable en espiral desmontable con sistema de bloqueo tipo bayoneta en la cápsula",
+        "Copas giratorias de 90 grados y diadema plegable ligera (215 g)"
+      ],
+      "pros": [
+        "Cable con bloqueo que evita desconexiones accidentales que dejan mudo un oído",
+        "Incluye adaptador limpio compatible con tomas de 3,5 mm sin holguras"
+      ],
+      "cons": [
+        "No incluye adaptador de 6,35 mm en la caja básica (debe comprarse aparte si tu mesa usa Jack grande)"
+      ],
+      "analysis": "A veces el fallo de preescucha no está en el software, sino en un cable dañado o un conector de cuatro polos (TRRS con micrófono de móvil) que hace mal contacto dentro de una toma TRS estéreo. Los Pioneer DJ HDJ-CUE1 usan un conector TRS puro sin micrófono integrado y cable reemplazable con seguro, eliminando falsos contactos en la entrada de auriculares.",
+      "queryES": "Pioneer DJ HDJ-CUE1 auriculares",
+      "queryUS": "Pioneer DJ HDJ-CUE1 headphones"
+    }
+  ],
+  "sections": [
+    {
+      "id": "checklist-fisico-en-la-controladora",
+      "heading": "1. Comprobación física rápida en la controladora (antes de tocar el PC)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir menús de configuración, revisa los cuatro controles físicos que silencian la preescucha incluso cuando el software funciona perfectamente. En primer lugar, asegúrate de que los auriculares están enchufados en el puerto Phones de la controladora (normalmente en el borde frontal izquierdo) y nunca en la salida de auriculares del ordenador portátil.",
+        "En segundo lugar, verifica que el botón CUE del canal que quieres preescuchar esté iluminado. Si estás cargando una pista en el Deck 2 y solo está encendido el CUE del Deck 1, no oirás nada del tema nuevo. Revisa también la perilla Headphones Level (volumen de cascos) y gira la perilla Headphones Mixing al centro (las 12 en punto) para escuchar tanto el CUE como el Master."
+      ],
+      "bullets": [
+        "Conecta los cascos a la controladora, no al portátil.",
+        "Enciende el botón CUE del canal cargado (el LED debe brillar con claridad).",
+        "Coloca la perilla Mixing al 50 % (ni totalmente en CUE ni totalmente en Master).",
+        "Sube el potenciómetro Headphones Level poco a poco mientras suena una pista."
+      ]
+    },
+    {
+      "id": "ruteo-audio-rekordbox-preferencias",
+      "heading": "2. Cómo configurar la salida Master y Phones en Rekordbox",
+      "level": 2,
+      "paragraphs": [
+        "Si los controles físicos están bien y sigues sin audio en los cascos, abre Rekordbox en modo Performance, pulsa el icono de engranaje (Preferencias) arriba a la derecha y entra en la pestaña Audio. En el desplegable Audio, debe aparecer seleccionada tu controladora (por ejemplo, DDJ-FLX4 WASAPI o ASIO), nunca los altavoces internos de Windows o Mac.",
+        "Desplázate hasta la sección Output channels. Verás dos filas fundamentales: Master Output y Headphones Output. Para que la preescucha funcione de forma independiente, Master Output debe estar asignado a los canales 1-2 (Out 1 / Out 2) y Headphones Output a los canales 3-4 (Phones L / Phones R). Si ambos apuntan al mismo par de canales, escucharás exactamente lo mismo por los altavoces y por los auriculares."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de errores de preescucha según el síntoma",
+        "headers": [
+          "Síntoma exacto",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Silencio total en auriculares, pero suena en altavoces",
+            "Headphones Output sin asignar o volumen físico a cero",
+            "Asignar Out 3-4 a Headphones en Preferencias > Audio y subir Level"
+          ],
+          [
+            "Se oye en auriculares lo mismo que en altavoces",
+            "Perilla Mixing girada 100 % a Master o botón Master CUE activo",
+            "Girar Mixing hacia CUE y desactivar Master CUE si molesta"
+          ],
+          [
+            "Solo suena en un oído o suena muy lejano/hueco",
+            "Auriculares de móvil con micrófono (TRRS) haciendo mal contacto",
+            "Sacar 1 mm el conector para probar o usar auriculares TRS sin micro"
+          ],
+          [
+            "No aparece la controladora en Rekordbox Audio",
+            "Falta driver ASIO en Windows o cable USB solo de carga",
+            "Instalar driver oficial del fabricante y usar cable USB de datos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-en-serato-dj-y-uso-sin-altavoces",
+      "heading": "3. Solución en Serato DJ Pro/Lite y salida por altavoces del portátil",
+      "level": 2,
+      "paragraphs": [
+        "En Serato DJ el ruteo de hardware suele quedar bloqueado automáticamente al detectar la controladora, por lo que no tienes que mapear canales 1-2 y 3-4 manualmente. Si no escuchas la preescucha en Serato, abre Setup > Audio y comprueba si está marcada la casilla Use Laptop Speakers. Al activarla para practicar sin altavoces externos, algunos ordenadores desactivan la tarjeta interna si no seleccionas bien el dispositivo.",
+        "En Rekordbox también existe el icono del pequeño altavoz de PC en la barra superior (PC Master Out). Si lo activas para escuchar la música por los altavoces del portátil o una barra conectada al ordenador, Rekordbox enviará el Master al ordenador y mantendrá la preescucha en la toma de auriculares de tu controladora. Si enchufas los cascos al PC en ese modo, perderás la separación de preescucha."
+      ],
+      "callout": {
+        "label": "Cuidado con los auriculares con micrófono (TRRS)",
+        "text": "Si conectas unos auriculares de smartphone o gaming con 3 anillos negros en la clavija (TRRS) a un adaptador Jack de 6,35 mm estéreo, el pin de tierra y el de micrófono se cortocircuitan. El resultado es voz apagada, sin graves o silencio total en la preescucha."
+      }
+    },
+    {
+      "id": "conflictos-windows-macos-bluetooth",
+      "heading": "4. Conflictos con Windows, macOS y dispositivos Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "En Windows, si conectas la controladora después de abrir Rekordbox o tienes otro programa usando la tarjeta (como YouTube, Discord o Zoom), el sistema operativo puede bloquear el modo exclusivo de audio. Cierra el navegador, reinicia el software DJ con la controladora ya encendida y verifica en el panel de sonido de Windows que la controladora no esté establecida como dispositivo de comunicación predeterminado.",
+        "En macOS, asegúrate de que en Ajustes del Sistema > Privacidad y Seguridad > Micrófono esté concedido el permiso a Rekordbox o Serato (sin ese permiso, macOS bloquea la entrada y a veces desestabiliza interfaces USB). Además, desactiva el Bluetooth si intentas usar cascos inalámbricos: los programas DJ necesitan dos salidas físicas de baja latencia en una misma interfaz."
+      ]
+    },
+    {
+      "id": "como-usar-cable-splitter-sin-tarjeta-cuatro-canales",
+      "heading": "5. Qué hacer si solo tienes un portátil sin controladora (cable Splitter)",
+      "level": 2,
+      "paragraphs": [
+        "Si estás practicando únicamente con el teclado y el ratón del ordenador porque no tienes la controladora a mano, la tarjeta de sonido interna de tu portátil solo tiene dos canales (estéreo L/R), no cuatro. Por eso no puedes separar de forma nativa el Master de los auriculares.",
+        "La solución económica es utilizar un cable DJ Splitter (como el Traktor DJ Cable) que divide la salida minijack estéreo del portátil en dos salidas mono: el canal izquierdo envía el Master hacia tus altavoces y el canal derecho envía la preescucha hacia tus auriculares. Solo tendrás que activar la opción Mono Split dentro de las preferencias de audio de tu software."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me deja escuchar la preescucha en auriculares Bluetooth?",
+      "answer": "El Bluetooth introduce un retardo de entre 80 y 200 ms que impide cuadrar mezclas a tiempo real, y además Windows/Mac no permiten enviar Master por cable y Cue por Bluetooth de forma sincronizada dentro de Rekordbox o Serato sin sufrir cortes."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el botón CUE del canal y el botón CUE del Master?",
+      "answer": "El botón CUE de cada canal te deja oír esa pista antes de subir su fader. El botón Master CUE envía la mezcla general que ya está sonando al público hacia tus auriculares, útil si estás mezclando únicamente con los cascos puestos."
+    },
+    {
+      "question": "¿Necesito instalar drivers en Mac para que funcione la preescucha?",
+      "answer": "La mayoría de controladoras modernas (DDJ-FLX4, FLX10, Inpulse 500) son Class Compliant en macOS y funcionan sin drivers. En cambio, algunas mesas de club y equipos antiguos de Pioneer o Denon sí requieren descargar el driver específico en su web."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-auriculares-dj-cerrados",
+    "sennheiser-hd-25-analisis",
+    "pioneer-hdj-cue1-analisis",
+    "audio-technica-ath-m50x-para-dj-analisis"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 214,
+  "slug": "checklist-tecnica-primer-evento-boda-dj-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Checklist Técnica Completa para tu Primer Evento o Boda como DJ Móvil",
+  "metaDescription": "Lista verificable de cables de respaldo, adaptadores, 3 USBs, micrófono de reserva, regletas y plan B ante fallo del portátil.",
+  "primaryKeyword": "checklist primer evento boda dj movil",
+  "secondaryKeywords": [
+    "checklist primer evento boda dj movil guia",
+    "checklist primer evento boda dj movil paso a paso",
+    "checklist primer evento boda dj movil dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver checklist primer evento boda dj movil en cabina DJ.",
+  "amazonBrandsModels": [
+    "Vonyx DB3 Pro",
+    "UDG Creator Hardcase"
+  ],
+  "gearSpecBadge": {
+    "category": "Logística y Respaldo en Eventos",
+    "connectivity": "XLR, Jack TRS, RCA, Regletas Schuko/IEC, USB-A/C",
+    "softwareOrFormat": "Redundancia de audio, 3 USBs y Plan B analógico",
+    "idealVenue": "Bodas, eventos corporativos y fiestas móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ],
+  "directAnswer": "En una boda o evento móvil profesional nunca existe una segunda oportunidad: si falla un cable, un portátil o un micrófono durante la entrada de los novios, el silencio arruina el momento. Tu checklist técnica debe garantizar redundancia total: al menos dos cables de cada tipo, tres copias de tu música (portátil + 2 USBs + móvil offline), un micrófono con cable de reserva y un cable directo para conectar el teléfono al altavoz PA como Plan B.",
+  "products": [
+    {
+      "name": "Vonyx DB3 Pro",
+      "badge": "Cabina Plegable de Montaje Rápido",
+      "bestFor": "Ocultar regletas, maletines de cables y fuentes de alimentación en bodas y eventos",
+      "priceRange": "155 - 189 € / $169 - $199",
+      "keySpecs": [
+        "Bandeja perforada de 102 x 52 cm para controladoras medianas y grandes",
+        "Incluye fundas de lycra blanca y negra lavables más bolsa de transporte",
+        "Montaje en 2 minutos sin herramientas y peso total de 15,6 kg"
+      ],
+      "pros": [
+        "Proyecta una imagen profesional limpia y esconde todo el cableado bajo la mesa",
+        "La tela blanca permite retroiluminación LED elegante para la barra libre"
+      ],
+      "cons": [
+        "Con dos platos giradiscos + mixer necesitarías el modelo superior DB4 Pro"
+      ],
+      "analysis": "En tu primer evento como DJ móvil, la primera impresión del cliente y los invitados llega antes de que suene la primera canción. La cabina plegable Vonyx DB3 Pro evita que tengas que pedir una mesa de cátering al restaurante y esconde debajo las regletas, bolsas y cables de reserva. Se despliega en dos minutos y te da una altura de trabajo cómoda de 94 cm.",
+      "queryES": "Vonyx DB3 Pro cabina DJ",
+      "queryUS": "Vonyx DB3 Pro DJ booth"
+    },
+    {
+      "name": "UDG Creator Hardcase",
+      "badge": "Protección de Transporte para Controladora",
+      "bestFor": "Proteger jog wheels, faders y potenciómetros en el maletero del coche durante traslados",
+      "priceRange": "75 - 125 € / $85 - $135",
+      "keySpecs": [
+        "Carcasa rígida moldeada en espuma EVA Durashock ligera e impermeable",
+        "Interior acolchado tipo huevera de alta densidad para absorber golpes",
+        "Asa de transporte reforzada y correa acolchada para el hombro"
+      ],
+      "pros": [
+        "Pesa una fracción de un flight case de madera pero protege los faders frente a roces y lluvia",
+        "Ajuste específico según modelo de controladora (DDJ-FLX4, FLX10, Prime 4+, etc.)"
+      ],
+      "cons": [
+        "No permite pinchar con la controladora dentro de la funda como un flight case profesional"
+      ],
+      "analysis": "El 80 % de las averías de potenciómetros rotos y faders doblados ocurren cargando y descargando el coche de madrugada. Una funda rígida UDG Creator Hardcase absorbe los impactos contra los trípodes o altavoces PA en el maletero y protege el equipo si llueve ligeramente al montar en una finca exterior.",
+      "queryES": "UDG Creator Hardcase funda controladora DJ",
+      "queryUS": "UDG Creator Hardcase DJ controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-redundancia-cabina",
+      "heading": "1. La regla de la redundancia: qué duplicar siempre en tu maleta",
+      "level": 2,
+      "paragraphs": [
+        "En un dormitorio, si un cable USB falla o un adaptador de auriculares se pierde, paras la música y buscas otro. En una boda o evento corporativo, cualquier corte superior a cinco segundos genera tensión inmediata en toda la sala. Por eso, la mentalidad de un DJ móvil consiste en asumir que cualquier componente barato puede fallar en el peor momento.",
+        "Prepara una bolsa rígida o maletín exclusivo de 'rescate técnico' que viaje siempre contigo y que nunca se quede en casa. Todo lo que lleves en esa bolsa debe estar probado la tarde anterior al evento, nunca estrenado sin testear en la misma finca."
+      ],
+      "bullets": [
+        "Lleva al menos 2 cables USB de datos para la controladora (uno principal y otro de repuesto exacto).",
+        "Lleva siempre un par de cables XLR de sobra y 2 cables de corriente IEC (los de ordenador/altavoz PA) extra."
+      ]
+    },
+    {
+      "id": "checklist-completa-por-bloques",
+      "heading": "2. Checklist técnica verificable antes de salir de casa",
+      "level": 2,
+      "paragraphs": [
+        "Repasa esta tabla bloque por bloque la noche anterior mientras cargas el equipo. Tenerla impresa o en las notas del móvil evita olvidos clásicos como dejarse el adaptador de corriente del portátil o las pilas del micrófono inalámbrico."
+      ],
+      "table": {
+        "caption": "Lista de verificación técnica para DJ móvil y bodas",
+        "headers": [
+          "Bloque",
+          "Elementos obligatorios",
+          "Repuesto / Redundancia mínima"
+        ],
+        "rows": [
+          [
+            "Cabina y Ordenador",
+            "Controladora/Standalone, soporte elevador portátil, cargador original",
+            "2 cables USB de datos + cargador secundario si es USB-C"
+          ],
+          [
+            "Almacenamiento y Música",
+            "Biblioteca descargada offline en disco interno (cero dependencia Wi-Fi)",
+            "3 pendrives USB (FAT32/exFAT) con playlists clave de ceremonia y baile"
+          ],
+          [
+            "Audio y Cableado PA",
+            "2x Altavoces PA + trípodes, 2x cables XLR largos (10–15 m)",
+            "1x cable XLR largo extra + 2x cables corriente IEC + adaptadores RCA/TRS"
+          ],
+          [
+            "Micrófonos",
+            "Sistema inalámbrico receptor/emisor + pilas alcalinas nuevas",
+            "1x micrófono dinámico con cable XLR de 5 metros listo para enchufar"
+          ],
+          [
+            "Electricidad y Montaje",
+            "Alargador bobina 25 m (desenrollar entero), 2 regletas con interruptor",
+            "Cinta americana negra (gaffer), bridas de velcro, linterna frontal/móvil"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plan-b-ante-fallo-portatil",
+      "heading": "3. Tu Plan B en 10 segundos si el portátil se bloquea o reinicia",
+      "level": 2,
+      "paragraphs": [
+        "Incluso los ordenadores más fiables pueden sufrir un cuelgue del software DJ, un pico de tensión en una finca rural o una actualización inesperada. Tu protocolo de emergencia debe permitir que la música vuelva a sonar en menos de diez segundos mientras reinicias el ordenador con calma.",
+        "La solución más sencilla y económica consiste en tener cargado un teléfono móvil o tablet vieja en modo avión con una playlist de emergencia descargada (música ambiental para cóctel o un par de temas bailables). Conecta ese dispositivo mediante un cable minijack 3,5 mm a doble Jack 6,35 mm (o RCA) directamente al canal 2 libre de tu altavoz PA activo o a la entrada auxiliar de tu mesa."
+      ],
+      "callout": {
+        "label": "Prueba el Plan B en las pruebas de sonido",
+        "text": "Antes de que lleguen los invitados, deja el cable del móvil de respaldo ya enchufado a la entrada secundaria de uno de los altavoces PA con la ganancia ajustada. Si tu ordenador cae, solo tendrás que darle al Play en el teléfono y subir el potenciómetro."
+      }
+    },
+    {
+      "id": "gestion-electrica-y-cinta-gaffer",
+      "heading": "4. Seguridad eléctrica en fincas, jardines y carpas",
+      "level": 2,
+      "paragraphs": [
+        "En bodas al aire libre, los enchufes suelen estar lejos de la zona de baile y compartidos con cámaras frigoríficas de cátering o iluminación de carpa. Si utilizas un carrete alargador de 25 metros, desenróllalo por completo aunque solo necesites diez metros; un cable enrollado bajo carga alta actúa como una bobina inductiva, se calienta y puede derretir el aislante o disparar el diferencial.",
+        "Fija todos los cables que crucen zonas de paso con cinta americana mate (gaffer tape) o pasacables de goma para evitar tropiezos de invitados con tacones o camareros cargados con bandejas. Además, sujeta con una vuelta de seguridad los cables XLR y de corriente a las patas de los trípodes con bridas de velcro."
+      ]
+    },
+    {
+      "id": "orden-de-llegada-y-prueba-de-sonido",
+      "heading": "5. Cronograma técnico de montaje y prueba de sonido",
+      "level": 2,
+      "paragraphs": [
+        "Llega al lugar del evento con al menos 90 a 120 minutos de margen antes de la hora de inicio. Descarga primero los altavoces y la cabina, pasa la electricidad, verifica el orden de encendido (primero fuentes y mesa, al final los altavoces PA) y comprueba los micrófonos caminando por la zona donde hablarán los novios o ponentes.",
+        "Durante la prueba de voz, ajusta la ganancia hasta que el micrófono suene claro sin acoplar (feedback) y memoriza dónde queda el límite de volumen de tu mesa para no forzar los limitadores de los altavoces cuando la pista esté llena."
+      ],
+      "bullets": [
+        "Desactiva el Wi-Fi, el Bluetooth y las notificaciones del ordenador durante todo el evento.",
+        "Lleva siempre un pequeño botiquín técnico: adaptador de auriculares 3,5 a 6,35 mm extra, pilas AA de repuesto y un paño oscuro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué necesito llevar 3 pendrives USB si pincho con ordenador portátil?",
+      "answer": "El primer USB es tu copia de seguridad directa por si el disco del portátil falla o tienes que pedir otro ordenador prestado. El segundo USB (formateado en FAT32 con exportación Rekordbox) te sirve si en la finca ya hay unos CDJ o un sistema standalone instalado. El tercero queda en tu mochila como respaldo por si pierdes o se corrompe alguno durante el montaje."
+    },
+    {
+      "question": "¿Qué hago si en una finca me conectan a un generador eléctrico?",
+      "answer": "Los generadores diésel económicos sufren variaciones de voltaje que pueden reiniciar controladoras y portátiles. Lleva siempre una regleta con protección contra sobretensiones y, si puedes permitirte invertir en eventos rurales, un pequeño SAI (UPS) de onda sinusoidal pura protege tu ordenador y mesa frente a microcortes."
+    },
+    {
+      "question": "¿Sirve cinta aislante normal en lugar de cinta gaffer para pegar cables al suelo?",
+      "answer": "No es recomendable. La cinta aislante o cinta de embalaje deja un residuo pegajoso muy difícil de limpiar en suelos de madera o piedra de fincas y hoteles, y se despega rápido con el calor. La cinta gaffer de tela mate sujeta con firmeza, no brilla en las fotos y se retira sin dejar marca."
+    }
+  ],
+  "wordCount": 1366
+}

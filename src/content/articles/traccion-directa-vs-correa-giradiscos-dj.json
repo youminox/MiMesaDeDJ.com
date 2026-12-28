@@ -1,0 +1,198 @@
+{
+  "id": 43,
+  "slug": "traccion-directa-vs-correa-giradiscos-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Tracción Directa vs Tracción por Correa: Por Qué Importa el Par Motor en DJ",
+  "metaDescription": "Descubre por qué un plato de correa patina al soltar un cue y cuál es el torque mínimo (kgf·cm) necesario para mezclar house, techno o hacer scratch.",
+  "primaryKeyword": "traccion directa vs correa dj",
+  "secondaryKeywords": [
+    "traccion directa vs correa dj guia",
+    "traccion directa vs correa dj paso a paso",
+    "traccion directa vs correa dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver traccion directa vs correa dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ PLX-1000",
+    "Audio-Technica AT-LP140XP"
+  ],
+  "gearSpecBadge": {
+    "category": "Mecánica de Giradiscos DJ",
+    "connectivity": "Phono RCA, Toma de tierra, Fader de Pitch ±8/16/50%",
+    "softwareOrFormat": "Vinilo analógico 33/45 RPM y DVS",
+    "idealVenue": "Cabinas de club, estudios de scratch y salas de vinilo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pinchar como DJ necesitas obligatoriamente un giradiscos de tracción directa (Direct Drive). Un plato por correa transmite el giro mediante una banda de goma elástica que patina o se detiene al sujetar el vinilo para buscar un cue, tarda más en recuperar la velocidad nominal y sufre fluctuaciones de tempo imposibles de cuadrar con precisión.",
+  "products": [
+    {
+      "name": "Pioneer DJ PLX-1000",
+      "badge": "Par Motor Alto para Club",
+      "bestFor": "DJs de club y scratch que buscan par motor de 4,5 kgf·cm y aislamiento pesado",
+      "priceRange": "699 - 749 € / $699 - $749",
+      "keySpecs": [
+        "Motor de tracción directa controlado por cuarzo con 4,5 kgf·cm de par inicial",
+        "Arranque a velocidad nominal de 33⅓ RPM en apenas 0,3 segundos",
+        "Chasis pesado de zinc fundido de 14,6 kg con amortiguación de goma",
+        "Cables de alimentación y RCA desmontables con conectores bañados en oro"
+      ],
+      "pros": [
+        "Respuesta instantánea al soltar el disco desde parado",
+        "Excelente aislamiento frente a vibraciones de subgraves en cabina",
+        "Fader de pitch preciso sin clic central con rangos ±8 %, ±16 % y ±50 %"
+      ],
+      "cons": [
+        "No incluye cápsula ni aguja de serie",
+        "Peso elevado si lo transportas sin flightcase con ruedas"
+      ],
+      "analysis": "El Pioneer DJ PLX-1000 ejemplifica por qué la tracción directa de alto par domina las cabinas profesionales. Con 4,5 kgf·cm de torque y un arranque de 0,3 segundos, puedes frenar el plato con los dedos o hacer backspin repetidos y el motor recupera la velocidad exacta casi al instante, manteniendo el beatmatching clavado.",
+      "queryES": "Pioneer DJ PLX-1000 giradiscos",
+      "queryUS": "Pioneer DJ PLX-1000 turntable"
+    },
+    {
+      "name": "Audio-Technica AT-LP140XP",
+      "badge": "Tracción Directa Accesible",
+      "bestFor": "Cabinas domésticas de vinilo y aprendizaje sólido sin gastar más de 500 €",
+      "priceRange": "449 - 499 € / $449 - $499",
+      "keySpecs": [
+        "Motor de tracción directa de alto par con 2,2 kgf·cm",
+        "Plato de aluminio fundido con slipmat DJ incluido",
+        "Botón de inversión de giro (Reverse) y bloqueo de cuarzo",
+        "Peso total de 10 kg con buena estabilidad sobre mesa"
+      ],
+      "pros": [
+        "Par motor superior al de un Technics SL-1200MK2 clásico (2,2 vs 1,5 kgf·cm)",
+        "Incluye cápsula AT-XP3 montada en portacápsulas de serie",
+        "Precio equilibrado para montar una pareja de platos desde cero"
+      ],
+      "cons": [
+        "Aislamiento de chasis más ligero que el del PLX-1000 en salas con mucho grave",
+        "Acabado de botones con tacto plástico"
+      ],
+      "analysis": "El Audio-Technica AT-LP140XP ofrece todo lo que exige la mezcla real en vinilo a un coste contenido. Sus 2,2 kgf·cm de par motor permiten buscar puntos de cue con soltura sobre el slipmat y encadenar sesiones largas de house o techno con total estabilidad de pitch.",
+      "queryES": "Audio-Technica AT-LP140XP",
+      "queryUS": "Audio-Technica AT-LP140XP"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cada-sistema-mecanico",
+      "heading": "Cómo funciona cada sistema mecánico bajo el plato",
+      "level": 2,
+      "paragraphs": [
+        "En un giradiscos de tracción por correa (Belt Drive), el motor eléctrico está apartado a un lado del chasis y transmite su movimiento al plato mediante una cinta elástica de goma. Ese diseño tiene sentido en equipos Hi-Fi domésticos pensados solo para escuchar discos de principio a fin, porque la goma absorbe las vibraciones del motor y reduce el ruido mecánico de fondo.",
+        "En un giradiscos de tracción directa (Direct Drive), el rotor magnético forma parte de la base del propio plato y gira directamente sobre las bobinas del estator sin correas ni engranajes intermedios. Al no existir ningún elemento elástico entre el motor y el vinilo, la transferencia de fuerza es inmediata y controlada electrónicamente mediante un oscilador de cuarzo."
+      ]
+    },
+    {
+      "id": "que-ocurre-cuando-pinchas-con-un-plato-de-correa",
+      "heading": "Por qué un plato de correa fracasa al mezclar o hacer cueing",
+      "level": 2,
+      "paragraphs": [
+        "La técnica básica de un DJ en vinilo consiste en frenar el disco con la mano mientras el plato metálico sigue girando debajo del slipmat de fieltro, buscar el primer bombo adelante y atrás, y soltar el vinilo justo en el tiempo fuerte. Si intentas hacer esto en un giradiscos de correa, la fricción del disco detiene el motor entero o hace patinar la goma sobre la polea.",
+        "Al soltar la mano, el plato tarda entre uno y tres segundos en acelerar otra vez hasta las 33⅓ RPM reales, provocando un efecto de arrastrado ('wow') imposible de cuadrar con el tema que ya está sonando. Además, corregir suavemente el tempo tocando el borde del plato o el eje central desestabiliza la tensión de la correa durante varios compases."
+      ],
+      "callout": {
+        "label": "Cuidado con los platos de escucha disfrazados de DJ",
+        "text": "Algunos modelos económicos como el Audio-Technica AT-LP60X o giradiscos de maleta llevan estética moderna pero son de tracción por correa y carecen de fader de pitch. Sirven para escuchar discos en el salón, pero no para aprender a mezclar."
+      }
+    },
+    {
+      "id": "el-par-motor-torque-explicado-en-kgf-cm",
+      "heading": "Qué es el par motor (kgf·cm) y cuánto necesitas según tu estilo",
+      "level": 2,
+      "paragraphs": [
+        "El par motor o torque mide la fuerza de giro que ejerce el motor sobre el plato y se expresa en kilogramos-fuerza por centímetro (kgf·cm). Cuanto más alto es ese número, mayor resistencia opone el plato cuando apoyas la mano sobre el vinilo y más rápido recupera su velocidad de crucero al soltarlo.",
+        "El legendario Technics SL-1200MK2 fijó el estándar de la industria con 1,5 kgf·cm, una cifra que sigue siendo perfecta para mezclar house, techno, disco o funk con suavidad. Los motores modernos tipo Super OEM y modelos recientes como el PLX-1000 o el Reloop RP-7000 MK2 suben hasta 4,5 kgf·cm, lo que aporta un extra de agarre muy agradecido en scratch y turntablism."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre sistemas de tracción y niveles de par motor",
+        "headers": [
+          "Sistema / Nivel",
+          "Par motor (Torque)",
+          "Tiempo de arranque (33 RPM)",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Tracción por correa (Belt Drive)",
+            "< 0,5 kgf·cm",
+            "1,5 a 3,0 segundos",
+            "Solo escucha Hi-Fi doméstica"
+          ],
+          [
+            "Tracción directa básica (entrada)",
+            "1,0 – 1,5 kgf·cm",
+            "0,7 a 1,0 segundos",
+            "Mezcla suave de club y aprendizaje"
+          ],
+          [
+            "Tracción directa estándar (AT-LP140XP / SL-1200MK7)",
+            "1,8 – 2,2 kgf·cm",
+            "0,5 a 0,7 segundos",
+            "Mezcla profesional de todo tipo de géneros y DVS"
+          ],
+          [
+            "Tracción directa Super OEM (PLX-1000 / RP-7000 MK2)",
+            "4,5 kgf·cm",
+            "0,3 segundos",
+            "Club exigente, backspin rápido y scratch"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wow-and-flutter-y-control-de-cuarzo",
+      "heading": "Wow & Flutter y estabilidad de cuarzo en sesiones largas",
+      "level": 2,
+      "paragraphs": [
+        "Otro parámetro clave que separa a un buen tracción directa de un plato doméstico es el 'Wow and Flutter' (fluctuación y trémolo), que mide las microvariaciones de velocidad en cada rotación. En un giradiscos DJ profesional con bloqueo de cuarzo este valor se sitúa por debajo del 0,1 % o incluso del 0,01 %, garantizando que dos bombos sincronizados se mantengan juntos durante varios minutos.",
+        "En un plato de correa barato, la goma se estira con el calor y el paso de los meses, elevando el Wow & Flutter por encima del 0,25 %. Incluso aunque consiguieras cuadrar dos canciones en el primer compás, a los veinte segundos los bombos empezarían a descuadrarse solos por pura imprecisión mecánica."
+      ],
+      "bullets": [
+        "Busca siempre un Wow & Flutter inferior al 0,15 % WRMS.",
+        "Verifica que el fader de pitch sea lineal y permita al menos ±8 % o ±16 % de rango."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-exceso-de-fuerza-y-eleccion-final",
+      "heading": "Equilibrio ideal: ni correa blanda ni exceso innecesario si solo mezclas",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de comprar, no hace falta obsesionarse con alcanzar los 4,5 kgf·cm si tu estilo es mezcla larga de house, disco o techno y nunca haces scratch agresivo. Muchos DJs veteranos prefieren un tacto intermedio entre 1,6 y 2,2 kgf·cm porque resulta más dócil al frenar ligeramente el borde del plato con la yema del dedo.",
+        "Lo único innegociable es descartar por completo la tracción por correa si tu objetivo es pinchar. Invertir desde el principio en una pareja de platos de tracción directa con al menos 1,6 kgf·cm de par motor te evita comprar dos veces y te permite desarrollar memoria muscular real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer DVS (pinchar MP3 con vinilo de código de tiempo) en un plato de correa?",
+      "answer": "No es recomendable en absoluto. El software DVS interpreta la velocidad y posición exactas de la onda sinusoidal grabada en el vinilo; si la correa patina o oscila al soltar el disco, el puntero del programa dará saltos y el audio sonará con artefactos de pitch."
+    },
+    {
+      "question": "¿Un giradiscos de tracción directa tiene peor sonido que uno de correa en casa?",
+      "answer": "En la gama actual de calidad (como SL-1200MK7, PLX-1000 o AT-LP140XP), los motores sin escobillas modernos son prácticamente silenciosos y ofrecen una relación señal/ruido excelente. Para escuchar discos en casa con una buena cápsula elíptica son perfectamente válidos."
+    },
+    {
+      "question": "¿Qué ocurre si un plato de tracción directa tiene demasiado torque?",
+      "answer": "En modelos de 4,5 kgf·cm, como el PLX-1000 o el RP-7000 MK2 (muchos permiten ajustar el par entre bajo y alto), el plato ofrece más resistencia cuando intentas frenarlo con el dedo desde el borde. Es cuestión de acostumbrarse unos días, y en scratch supone una gran ventaja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

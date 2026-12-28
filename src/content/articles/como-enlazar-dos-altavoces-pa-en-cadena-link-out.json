@@ -1,0 +1,186 @@
+{
+  "id": 236,
+  "slug": "como-enlazar-dos-altavoces-pa-en-cadena-link-out",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "altavoces-monitores-pa",
+  "title": "Cómo Enlazar Altavoces PA en Cadena (Link Out / Thru) Correctamente",
+  "metaDescription": "Cuándo usar salida estéreo L/R directa desde la cabina y cuándo encadenar un tercer altavoz de refuerzo por Thru XLR.",
+  "primaryKeyword": "enlazar altavoces pa link out xlr",
+  "secondaryKeywords": [
+    "enlazar altavoces pa link out xlr guia",
+    "enlazar altavoces pa link out xlr paso a paso",
+    "enlazar altavoces pa link out xlr dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver enlazar altavoces pa link out xlr en cabina DJ.",
+  "amazonBrandsModels": [
+    "Cordial cables XLR",
+    "Alto Professional TS412"
+  ],
+  "gearSpecBadge": {
+    "category": "Conexión y Enlace de Sonido PA",
+    "connectivity": "XLR Macho/Hembra balanceado (Thru / Mix Out / Link Out)",
+    "softwareOrFormat": "Señal de línea balanceada (+4 dBu) para cajas autoamplificadas",
+    "idealVenue": "Salones en L, eventos móviles, bodas y refuerzo de sonido en terrazas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "relatedSlugs": [
+    "mejores-monitores-activos-dj-casa",
+    "mejores-altavoces-pa-activos-dj-eventos",
+    "pioneer-dm-50d-analisis",
+    "pioneer-dm-40d-analisis"
+  ],
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para enlazar altavoces PA en cadena mediante la salida Link Out (o Thru) XLR, conecta primero la salida de tu mesa o controladora a la entrada Input 1 del primer altavoz, y tira un segundo cable XLR desde su conector Link Out / Thru hasta la entrada del siguiente altavoz. Usa este encadenamiento cuando necesites llevar el mismo canal a un altavoz de refuerzo adicional; para una pareja principal izquierda y derecha, conecta siempre cables independientes L y R desde la mesa para mantener la imagen estéreo.",
+  "products": [
+    {
+      "name": "Alto Professional TS412",
+      "badge": "PA Activo con Mix Out Balanceado",
+      "bestFor": "DJs móviles que necesitan cajas de 12 pulgadas potentes con salida Mix Out para encadenar refuerzos",
+      "priceRange": "360 - 420 € / $379 - $429",
+      "keySpecs": [
+        "Amplificación de 2500 W pico (1250 W RMS) con woofer de 12 pulgadas",
+        "Dos entradas combo XLR/TRS con control de ganancia independiente",
+        "Salida XLR Mix Out dedicada para enviar la señal en cadena a otro altavoz o subwoofer",
+        "DSP integrado con presets para uso en trípode, monitor o refuerzo"
+      ],
+      "pros": [
+        "Salida Mix Out limpia que permite enlazar múltiples cajas sin pérdida de nivel",
+        "Gran relación entre presión sonora (132 dB SPL máx.) y precio"
+      ],
+      "cons": [
+        "El DSP y los controles traseros requieren comprobar que ambos canales estén al mismo nivel al encadenar"
+      ],
+      "analysis": "El Alto Professional TS412 ejemplifica perfectamente cómo gestionar un sistema modular de eventos. Al contar con un conector Mix Out XLR dedicado en el panel trasero, puedes alimentar un altavoz de refuerzo en una terraza anexa o enviar la suma de sus entradas hacia otra zona sin necesidad de divisores externos ni mesas adicionales.",
+      "queryES": "Alto Professional TS412",
+      "queryUS": "Alto Professional TS412"
+    },
+    {
+      "name": "Cordial Cables XLR Macho-Hembra (Serie Peak/Fair)",
+      "badge": "Cableado Profesional sin Zumbidos",
+      "bestFor": "Tiradas largas entre altavoces PA en cadena con conectores Neutrik o Rean fiables",
+      "priceRange": "15 - 32 € / $18 - $35",
+      "keySpecs": [
+        "Conductores de cobre libre de oxígeno (OFC) con apantallamiento en espiral",
+        "Señal balanceada de baja impedancia inmune a interferencias eléctricas",
+        "Conectores metálicos con pestillo de seguridad para evitar desconexiones accidentales"
+      ],
+      "pros": [
+        "Soporta tiradas de 10 a 25 metros entre altavoces sin pérdida de agudos",
+        "Cubierta flexible fácil de recoger tras el evento"
+      ],
+      "cons": [
+        "Precio ligeramente superior a los cables genéricos sin marca, pero evita fallos en directo"
+      ],
+      "analysis": "Al encadenar altavoces a lo largo de un salón o jardín, un cable defectuoso en el primer tramo corta la señal de toda la fila siguiente. Los cables Cordial con apantallamiento trenzado evitan los típicos zumbidos de masa y aseguran que los conectores no cojan holgura en las tomas XLR del altavoz.",
+      "queryES": "Cordial cable XLR microfono 10m",
+      "queryUS": "Cordial XLR cable 30ft"
+    }
+  ],
+  "sections": [
+    {
+      "id": "link-out-vs-mix-out-diferencias",
+      "heading": "1. Diferencia entre Link Out (Thru) y Mix Out en el panel trasero",
+      "level": 2,
+      "paragraphs": [
+        "No todas las salidas XLR traseras de un altavoz activo hacen exactamente lo mismo. Un conector etiquetado como Link Out o Thru es una copia eléctrica directa (en paralelo) de la señal que entra por ese canal concreto: no pasa por el control de volumen ni por el ecualizador del altavoz, y sigue funcionando incluso si el primer altavoz está apagado.",
+        "Por el contrario, una salida etiquetada como Mix Out recoge la suma de todos los canales mezclados en el panel trasero de ese altavoz (por ejemplo, tu música de la entrada 1 más un micrófono inalámbrico conectado a la entrada 2) y la envía al siguiente altavoz. Conocer esta diferencia evita sorpresas cuando conectas un micro en un solo altavoz y esperas que suene también en el resto de la sala."
+      ],
+      "bullets": [
+        "Link Out / Thru: copia directa pre-fader de una entrada; ideal para duplicar exactamente la señal de la mesa.",
+        "Mix Out: envía la mezcla combinada de todas las entradas del primer altavoz; requiere que el primer altavoz esté encendido."
+      ]
+    },
+    {
+      "id": "estereo-directo-vs-cadena-para-tercer-altavoz",
+      "heading": "2. Cuándo usar salidas L/R directas y cuándo encadenar por Thru",
+      "level": 2,
+      "paragraphs": [
+        "Si montas un sistema estándar de dos altavoces (uno a la izquierda y otro a la derecha de la cabina), no los enlaces en cadena entre sí. Lleva un cable XLR desde la salida Master Left de tu mesa al altavoz izquierdo y otro cable independiente desde Master Right al altavoz derecho. De lo contrario, ambos altavoces reproducirán exactamente el mismo canal mono y perderás la separación estéreo de tus temas.",
+        "El enlace en cadena brilla cuando necesitas un tercer o cuarto altavoz de refuerzo (delay o fill) para cubrir un pasillo, una terraza exterior o un salón en forma de L. En ese caso, sacas un cable desde el Link Out del altavoz derecho hasta ese tercer altavoz adicional."
+      ],
+      "callout": {
+        "label": "Cuidado con el orden de encendido en cadena",
+        "text": "Si utilizas salidas Mix Out activas, recuerda encender primero la cabina, luego el primer altavoz de la cadena y por último el segundo altavoz. Al apagar al final de la noche, hazlo exactamente al revés para evitar chasquidos fuertes en el último altavoz."
+      }
+    },
+    {
+      "id": "tabla-escenarios-conexion-pa",
+      "heading": "3. Guía rápida de conexión según el número de altavoces",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta tabla para elegir el tipo de cableado correcto en función de cuántos altavoces vas a desplegar en el evento."
+      ],
+      "table": {
+        "caption": "Esquema de conexión recomendado según configuración de altavoces PA",
+        "headers": [
+          "Número de altavoces",
+          "Conexión desde mesa DJ",
+          "Uso de Link Out / Thru",
+          "Resultado acústico"
+        ],
+        "rows": [
+          [
+            "2 altavoces principales",
+            "Master L → Caja 1 / Master R → Caja 2",
+            "No necesario",
+            "Estéreo real L/R en pista"
+          ],
+          [
+            "3 altavoces (pista + barra/terraza)",
+            "Master L → Caja 1 / Master R → Caja 2",
+            "Thru de Caja 2 → Caja 3 (o vía Booth)",
+            "Estéreo en pista + refuerzo en barra"
+          ],
+          [
+            "4 altavoces (dos por lado)",
+            "Master L → Caja 1 / Master R → Caja 3",
+            "Thru Caja 1 → Caja 2 / Thru Caja 3 → Caja 4",
+            "Doble cobertura estéreo simétrica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-ganancia-y-selector-line-mic",
+      "heading": "4. El error clásico: el selector Mic/Line en el segundo altavoz",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de distorsión brutal o acoples al encadenar dos altavoces PA es dejar pulsado el botón de sensibilidad en modo Mic en la entrada del segundo altavoz. La salida Link Out entrega señal de nivel de línea (+4 dBu), muchísimo más potente que la de un micrófono.",
+        "Asegúrate siempre de que la entrada del altavoz receptor esté configurada en posición Line y con su potenciómetro de ganancia a la misma altura (normalmente a las 12 en punto o 0 dB) que el primer altavoz."
+      ]
+    },
+    {
+      "id": "limites-de-cadena-y-distancia",
+      "heading": "5. Cuántos altavoces puedes encadenar sin perder señal",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a que los altavoces autoamplificados tienen entradas de alta impedancia y salidas balanceadas de baja impedancia, puedes encadenar sin problemas entre 3 y 4 cajas pasivas a nivel de señal (usando Thru pasivo) o incluso más si usas salidas Mix Out tamponadas.",
+        "En tiradas totales superiores a 40 o 50 metros, o si quieres controlar el volumen de la segunda zona de forma independiente sin caminar hasta el otro extremo de la sala, es mucho más práctico alimentar esa zona desde la salida Booth de tu mesa DJ o mediante un pequeño distribuidor de señal activo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pierde potencia o volumen en el primer altavoz al conectar otro en Link Out?",
+      "answer": "No. La salida Link Out toma una muestra de la señal de entrada a nivel de línea con una caída de voltaje despreciable. Ambos altavoces sonarán exactamente con la misma potencia."
+    },
+    {
+      "question": "¿Puedo enlazar un altavoz de 12 pulgadas con uno de 15 pulgadas en cadena?",
+      "answer": "Sí, eléctricamente son totalmente compatibles por XLR. Solo procura no colocarlos pegados uno al lado del otro reproduciendo lo mismo para evitar cancelaciones de fase; úsalos preferiblemente para cubrir zonas distintas."
+    },
+    {
+      "question": "¿Qué cable necesito para enlazar dos altavoces PA?",
+      "answer": "Un cable XLR balanceado estándar (macho en un extremo y hembra en el otro). El extremo hembra se conecta al Link Out/Mix Out del primer altavoz y el macho entra en el Input del segundo."
+    }
+  ]
+}

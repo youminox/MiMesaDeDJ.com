@@ -1,0 +1,196 @@
+{
+  "id": 198,
+  "slug": "altura-ergonomica-ideal-mesa-cabina-dj-sin-dolor-espalda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Altura Ideal de una Mesa de DJ Según tu Estatura (Adiós al Dolor Lumbar)",
+  "metaDescription": "Regla ergonómica exacta (88 a 98 cm según estatura), profundidad mínima para platos o controladora y cómo elevar una mesa normal de escritorio.",
+  "primaryKeyword": "altura ideal mesa cabina dj",
+  "secondaryKeywords": [
+    "altura ideal mesa cabina dj guia",
+    "altura ideal mesa cabina dj paso a paso",
+    "altura ideal mesa cabina dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver altura ideal mesa cabina dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Vonyx DB3 Pro",
+    "Gravity FT 01"
+  ],
+  "gearSpecBadge": {
+    "category": "Ergonomía y Mobiliario de Cabina DJ",
+    "connectivity": "Estructuras metálicas plegables y mesas regulables en altura",
+    "softwareOrFormat": "Rango ergonómico estándar: 88 cm a 98 cm sobre el suelo",
+    "idealVenue": "Home studio, cabinas portátiles, eventos móviles y streaming"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1429,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura ideal de una mesa de cabina DJ se sitúa entre 88 y 98 cm, calculada para que tus antebrazos queden paralelos al suelo (ángulo de 90 grados en el codo) al apoyar las manos sobre los jog wheels o el crossfader. Un escritorio estándar de 72–75 cm te obliga a encorvar las cervicales y sobrecarga la zona lumbar tras apenas treinta minutos de sesión.",
+  "products": [
+    {
+      "name": "Vonyx DB3 Pro Cabina DJ Plegable",
+      "badge": "Cabina Móvil Completa",
+      "bestFor": "DJs de eventos y bodas que buscan superficie a altura ergonómica con telas blancas y negras incluidas",
+      "priceRange": "145 - 185 € / $160 - $200",
+      "keySpecs": [
+        "Altura de superficie de trabajo a 91 cm del suelo (estándar ergonómico para 1,70–1,80 m)",
+        "Superficie útil de 146 x 73 cm, apta para controladoras grandes o dos platos y mezcladora",
+        "Estructura metálica ligera plegable con bolsa de transporte y fundas de licra blanca/negra",
+        "Carga máxima recomendada de 50 kg repartidos uniformemente"
+      ],
+      "pros": [
+        "Altura real de cabina de club sin necesidad de añadir bloques ni flightcases debajo",
+        "Oculta todo el cableado de alimentación y audio tras los paneles frontales"
+      ],
+      "cons": [
+        "La altura fija de 91 cm puede quedar algo baja si mides más de 1,90 m"
+      ],
+      "analysis": "La Vonyx DB3 Pro resuelve de un plumazo el problema clásico de llegar a un salón de banquetes y encontrarse con una mesa de cátering de 74 cm que destroza la espalda. Sus 91 cm de altura de trabajo colocan los faders exactamente a la altura natural de las manos para la mayoría de DJs, mientras su fondo de 73 cm permite acomodar equipos profundos con espacio trasero para conectores XLR sin doblar los cables.",
+      "queryES": "Vonyx DB3 Pro cabina DJ",
+      "queryUS": "Vonyx DB3 Pro DJ booth"
+    },
+    {
+      "name": "Gravity FT 01 Mesa Plegable para DJ",
+      "badge": "Ajuste Milimétrico en Altura",
+      "bestFor": "DJs altos o bajos que necesitan regular la altura exacta entre 68 y 109 cm",
+      "priceRange": "135 - 165 € / $150 - $185",
+      "keySpecs": [
+        "Patas telescópicas regulables en altura de 68 cm a 109 cm con pasadores de seguridad",
+        "Tablero de 100 x 50 cm compacto y estable en acero con recubrimiento en polvo",
+        "Patas niveladoras ajustables para compensar suelos irregulares en terrazas o jardines"
+      ],
+      "pros": [
+        "Permite clavar la altura ergonómica exacta tanto si mides 1,60 m como 1,95 m",
+        "Construcción muy rígida que no baila al hacer scratch o pulsar cues con fuerza"
+      ],
+      "cons": [
+        "Su fondo de 50 cm va justo para giradiscos en posición vertical con tapa o cables traseros"
+      ],
+      "analysis": "La Gravity FT 01 es una de las pocas mesas portátiles pensadas con criterio ergonómico real gracias a su amplio margen de regulación vertical. A diferencia de los soportes en tijera tipo teclado que oscilan lateralmente cuando mezclas con energía, su bastidor rectangular ofrece una base firme para controladoras de cuatro canales, monitores en soporte lateral y ordenadores portátiles.",
+      "queryES": "Gravity FT 01 mesa DJ",
+      "queryUS": "Gravity FT 01 DJ table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-escritorio-75-cm-lesiona-espalda",
+      "heading": "1. Por qué un escritorio normal de 75 cm destroza tus lumbares",
+      "level": 2,
+      "paragraphs": [
+        "Las mesas de oficina y escritorios domésticos están diseñados para trabajar sentado en una silla, por lo que su tablero se sitúa entre 72 y 75 centímetros del suelo. Cuando te pones de pie frente a una controladora apoyada a esa altura, te ves obligado a flexionar la columna dorsal hacia delante entre 15 y 25 grados para alcanzar los potenciómetros de ecualización y los jog wheels.",
+        "Sostener esa inclinación durante una sesión de dos o tres horas multiplica la presión sobre los discos intervertebrales L4-L5 y tensiona los trapecios al bajar la mirada hacia la pantalla del portátil. El dolor suele aparecer primero como una quemazón entre los omóplatos y acaba derivando en lumbalgia aguda al terminar de recoger el equipo."
+      ],
+      "bullets": [
+        "La flexión prolongada del cuello hacia abajo añade hasta 18 kg de carga extra sobre las vértebras cervicales.",
+        "Al mezclar de pie con los brazos estirados hacia abajo, pierdes precisión en el control fino del pitch y el crossfader."
+      ]
+    },
+    {
+      "id": "regla-del-codo-90-grados-calculo-exacto",
+      "heading": "2. La regla del codo a 90 grados para calcular tu altura exacta",
+      "level": 2,
+      "paragraphs": [
+        "La referencia anatómica más fiable no depende de una cifra universal, sino de la altura de tus codos respecto al suelo. Ponte de pie descalzo o con el calzado habitual con el que pinchas, relaja los hombros y dobla los codos exactamente a 90 grados manteniendo las palmas mirando hacia abajo.",
+        "Mide la distancia desde el suelo hasta la parte inferior de tus muñecas: esa cifra es la altura ideal de los controles superiores de tu equipo (no del tablero). Si tu controladora o giradiscos tiene un grosor de 7 a 9 cm, debes restar esos centímetros a tu medida para obtener la altura exacta de la mesa. Por ejemplo, si tus manos quedan a 100 cm y tu mezcladora mide 8 cm de alto, tu tablero ideal estará a 92 cm."
+      ],
+      "callout": {
+        "label": "Truco rápido con flightcase",
+        "text": "Si ya tienes un flightcase rígido para tu controladora o sistema todo-en-uno, mide su base junto con la tapa invertida debajo. Un flightcase bien apoyado eleva el equipo entre 10 y 14 cm, lo que convierte una mesa de salón estándar de 75 cm en una cabina aceptable de 87–89 cm sin gastar dinero extra."
+      }
+    },
+    {
+      "id": "tabla-alturas-segun-estatura",
+      "heading": "3. Tabla de altura recomendada según tu estatura y tipo de equipo",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla orientativa toma como referencia equipos con un perfil medio de 6 a 9 cm de altura (como una Pioneer DDJ-FLX10, una XDJ-RX3 o dos platos con mesa) usando calzado plano de calle."
+      ],
+      "table": {
+        "caption": "Altura recomendada del tablero de cabina según estatura del DJ",
+        "headers": [
+          "Estatura del DJ",
+          "Altura del tablero (controladora fina)",
+          "Altura del tablero (platos / mixer / flightcase)",
+          "Altura resultante de los controles"
+        ],
+        "rows": [
+          [
+            "1,55 m – 1,65 m",
+            "86 – 89 cm",
+            "82 – 85 cm",
+            "92 – 95 cm"
+          ],
+          [
+            "1,66 m – 1,75 m",
+            "90 – 93 cm",
+            "86 – 89 cm",
+            "96 – 99 cm"
+          ],
+          [
+            "1,76 m – 1,85 m",
+            "94 – 97 cm",
+            "90 – 93 cm",
+            "100 – 103 cm"
+          ],
+          [
+            "Más de 1,86 m",
+            "98 – 103 cm",
+            "94 – 98 cm",
+            "104 – 109 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "profundidad-y-espacio-para-cables",
+      "heading": "4. Profundidad mínima para giradiscos, CDJs y controladoras grandes",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve acertar con la altura si la mesa es demasiado estrecha de fondo y te obliga a dejar las patas del equipo al borde del abismo. Para una controladora compacta de 2 canales bastan 45 cm de profundidad, pero en cuanto pasas a sistemas standalone como un XDJ-XZ, Denon Prime 4+ o dos reproductores CDJ con mesa de 4 canales, necesitas al menos 55 a 65 cm libres.",
+        "Si utilizas giradiscos en posición battle (vertical) para scratch, la profundidad de un Technics SL-1200 o Pioneer PLX-1000 supera los 45 cm de ancho convertidos en fondo, más otros 6 cm traseros para que los conectores RCA y el cable de corriente no sufran dobleces forzados contra la pared."
+      ],
+      "bullets": [
+        "Reserva siempre 6 a 8 cm detrás del equipo para conectores XLR y enchufes rectos.",
+        "Si colocas el portátil detrás de la controladora, añade un soporte elevado (laptop stand) para que la pantalla quede cerca de la línea horizontal de tus ojos."
+      ]
+    },
+    {
+      "id": "como-elevar-una-mesa-normal-sin-gastar",
+      "heading": "5. Cómo elevar un escritorio doméstico o mesa de eventos de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Si practicas en casa sobre un escritorio de 74 cm de Ikea o similar y no puedes cambiar el mueble, la solución más limpia y estable es sustituir sus patas originales por patas telescópicas metálicas (como las series regulables hasta 90 cm) o atornillar un bastidor elevador bajo el tablero.",
+        "En eventos móviles donde el hotel o restaurante solo te facilita una mesa plegable de cátering de 74 cm, evita apilar libros o cajas de cartón inestables. Utiliza elevadores de PVC macizo para patas de mesa (bed risers de 15 cm con base ancha antideslizante) o apoya el equipo sobre su propio flightcase rígido colocando una alfombrilla de goma debajo para que no resbale al mover los faders."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura estándar de las cabinas en discotecas y clubes?",
+      "answer": "La mayoría de cabinas profesionales instaladas en clubes tienen una altura de tablero entre 90 y 95 cm. Con la altura propia de los CDJ y la mesa de mezclas (unos 10 cm), la superficie de mezcla queda en torno a 100–105 cm, pensada para una estatura media de 1,75 m."
+    },
+    {
+      "question": "¿A qué altura deben quedar los monitores de estudio respecto a la mesa?",
+      "answer": "Los tweeters de tus monitores deben apuntar directamente a la altura de tus oídos cuando estás de pie en posición de mezcla, es decir, entre 150 y 170 cm del suelo. Apoyarlos directamente sobre el tablero a 90 cm dirige los agudos hacia tu pecho y provoca rebotes indeseados en la mesa."
+    },
+    {
+      "question": "¿Ayuda una alfombrilla antifatiga en cabinas de eventos largos?",
+      "answer": "Sí, especialmente en bodas o sesiones de 5 a 7 horas sobre suelos duros de mármol, cemento o tarima. Una alfombrilla de espuma densa de 1,5 a 2 cm reduce la carga en talones, rodillas y zona lumbar de forma notable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

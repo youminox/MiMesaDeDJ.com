@@ -1,0 +1,178 @@
+{
+  "id": 176,
+  "slug": "como-usar-modo-master-slave-en-focos-led-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cómo Conectar Focos LED en Modo Master/Slave sin Mesa DMX",
+  "metaDescription": "Sincroniza 2 o 4 cabezas móviles o focos PAR con un solo cable DMX para que actúen en espejo coordinado en menos de dos minutos.",
+  "primaryKeyword": "modo master slave luces led dj",
+  "secondaryKeywords": [
+    "modo master slave luces led dj guia",
+    "modo master slave luces led dj paso a paso",
+    "modo master slave luces led dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver modo master slave luces led dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Betopper Focos PAR LED 54x3W"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación LED DMX para Cabina y Eventos",
+    "connectivity": "XLR DMX de 3 pines (DMX IN / DMX OUT)",
+    "softwareOrFormat": "Protocolo Master/Slave sin controlador externo",
+    "idealVenue": "Bodas, fiestas privadas, bares y cabinas móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1322,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo Master/Slave enlaza varios focos LED o cabezas móviles mediante cables DMX XLR de 3 pines sin necesidad de mesa ni software. El primer aparato actúa como Maestro (Master) ejecutando un programa automático o rítmico, mientras los demás se configuran en modo Esclavo (Slave / SLnd) para replicar exactamente sus colores, estrobos y movimientos en tiempo real.",
+  "products": [
+    {
+      "name": "Betopper Focos PAR LED 54x3W RGBW (Pack)",
+      "badge": "Estándar económico para Master/Slave",
+      "bestFor": "DJs móviles que necesitan bañar paredes o pistas pequeñas en menos de cinco minutos",
+      "priceRange": "95–140 €",
+      "keySpecs": [
+        "54 LEDs de 3W RGBW con mezcla limpia de blanco y ámbar suave",
+        "Entradas y salidas DMX XLR de 3 pines para cadena Master/Slave",
+        "Modos Auto, Sound Active, DMX (4/8 canales) y Slave integrados",
+        "Doble asa metálica para apoyar en suelo o colgar en truss"
+      ],
+      "pros": [
+        "Configuración de pantalla de 4 dígitos muy directa en cabina",
+        "Suficiente potencia lumínica para salones de hasta 80 m²",
+        "Refrigeración por ventilador silencioso en entornos con música"
+      ],
+      "cons": [
+        "Carcasa de plástico ABS que requiere funda acolchada para bolos frecuentes",
+        "El micrófono interno es sensible; conviene ajustar la ganancia en modo Sound"
+      ],
+      "analysis": "Los focos PAR de Betopper de 54x3W son una solución práctica para montar iluminación sincronizada sin cargar con controladores DMX dedicados. Su menú trasero permite asignar un foco en modo rítmico o fade lento y encadenar hasta seis unidades adicionales en modo Slave mediante cables DMX estándar. Para bodas y eventos corporativos ofrecen colores saturados y un blanco aceptable gracias a la cuarta fila de LEDs blancos, evitando el clásico tono azulado de los focos RGB básicos.",
+      "queryES": "Betopper Focos PAR LED 54x3W",
+      "queryUS": "Betopper PAR LED 54x3W DJ lights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-cuando-conviene-master-slave",
+      "heading": "Qué es el modo Master/Slave y cuándo sustituye a una mesa DMX",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas una cabina móvil para un cumpleaños, una boda o una sesión en un bar pequeño, llevar una mesa DMX física o configurar una interfaz USB con software añade tiempo de montaje y cableado extra. El modo Master/Slave resuelve este problema utilizando el propio procesador interno de las luminarias: un foco toma el mando de la secuencia y envía órdenes digitales por el cable DMX al resto de unidades conectadas en cadena.",
+        "Este sistema funciona tanto con focos PAR estáticos como con barras LED, efectos derby o cabezas móviles del mismo modelo. Su mayor ventaja es la coherencia visual: en lugar de tener cuatro focos cambiando de color de forma caótica y desincronizada, toda la pista respira al mismo ritmo, ejecuta los mismos fundidos y responde de forma uniforme a los golpes de bombo."
+      ],
+      "bullets": [
+        "Cero programación previa: no necesitas crear escenas ni parchear direcciones DMX de 1 a 512.",
+        "Montaje rápido: basta con enlazar los focos en serie (daisy chain) con cables DMX de 3 pines.",
+        "Limitación clave: todos los focos deben ser idénticos o compartir exactamente el mismo mapa de canales internos."
+      ]
+    },
+    {
+      "id": "cableado-correcto-y-terminador-dmx",
+      "heading": "Cableado paso a paso: no uses cables de micrófono",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los conectores XLR de 3 pines parezcan idénticos a los de un micrófono balanceado, su impedancia eléctrica es distinta. Un cable de audio estándar trabaja alrededor de 600 ohmios o menos, mientras que la señal DMX512 exige cables de 110 ohmios (o 120 ohmios) apantallados para datos digitales. En tiradas cortas de dos focos un cable de micro puede llegar a funcionar de emergencia, pero en cuanto sumas tres o cuatro unidades aparecen parpadeos aleatorios y saltos de color.",
+        "Para realizar la conexión física, parte siempre desde el puerto DMX OUT del foco que hará de Maestro hasta el puerto DMX IN del primer Esclavo. Desde el DMX OUT de ese primer Esclavo salta al DMX IN del segundo, y así sucesivamente hasta cerrar la cadena. Nunca conectes dos salidas entre sí ni uses bifurcadores en Y pasivos."
+      ],
+      "callout": {
+        "label": "Truco de cabina: el terminador DMX de 120 ohmios",
+        "text": "Si notas que el último foco de la cadena tiembla, se queda congelado en verde o ignora los cambios de escena, coloca un tapón terminador DMX (una resistencia de 120 ohmios soldada entre los pines 2 y 3) en el puerto DMX OUT libre del último aparato. Elimina los rebotes de señal al instante."
+      }
+    },
+    {
+      "id": "configuracion-menu-pantalla-led",
+      "heading": "Cómo configurar el menú trasero en menos de dos minutos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al configurar Master/Slave es dejar los esclavos en dirección d001 pensando que así recibirán la señal del maestro. En la mayoría de focos LED económicos (Betopper, BeamZ, Ibiza, Cameo, Chauvet o ADJ), la dirección d001 espera órdenes de una mesa DMX externa, no de otro foco. Para que el esclavo obedezca al maestro debes buscar su modo específico en el display.",
+        "Primero enciende únicamente el foco Maestro, entra en el menú y selecciona un programa interno: por ejemplo Au01 (automático), So01 (activado por sonido) o un color fijo con estrobo. A continuación, configura cada unidad restante en el modo Slave, que suele figurar como SLnd, SL1, SL2 o SLAv según el fabricante. En cuanto conectes el cable DMX, el indicador LED de señal empezará a parpadear confirmando el enlace."
+      ],
+      "bullets": [
+        "En cabezas móviles, muchos modelos permiten elegir entre SL1 (copia exacta) y SL2 (movimiento invertido en espejo).",
+        "El modo SL2 es ideal cuando colocas dos cabezas móviles a los lados de la cabina: una barre hacia la izquierda y la otra hacia la derecha de forma simétrica.",
+        "Asegúrate de desactivar el micrófono interno en los esclavos si tienen botón físico de sensibilidad."
+      ]
+    },
+    {
+      "id": "tabla-codigos-menu-fabricantes",
+      "heading": "Códigos habituales en pantallas de 4 dígitos según marca",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante abrevia los modos del menú a su manera en las pantallas de cuatro segmentos. Tener clara la equivalencia evita perder minutos valiosos antes de abrir puertas cuando trabajas con equipos alquilados o de distintas gamas."
+      ],
+      "table": {
+        "caption": "Guía rápida de códigos de menú para modo Master/Slave en luminarias DJ",
+        "headers": [
+          "Fabricante / Gama",
+          "Código Master (Ejemplo)",
+          "Código Slave",
+          "Modo espejo (Invertido)"
+        ],
+        "rows": [
+          [
+            "Focos genéricos / Betopper / UKing",
+            "Au01–Au10 / So01–So04",
+            "SLnd / SLav",
+            "Invert Pan/Tilt en menú"
+          ],
+          [
+            "Chauvet DJ (SlimPAR / Intimidator)",
+            "Auto / Sound / C--",
+            "SLAv / d 1 (según modelo)",
+            "SL 2 (en cabezas móviles)"
+          ],
+          [
+            "ADJ (American DJ)",
+            "Auto / Sound",
+            "SLAv / SL 1",
+            "SL 2 (movimiento opuesto)"
+          ],
+          [
+            "Cameo / BeamZ",
+            "Auto / Soun",
+            "SLAv / SL01",
+            "SL02 / InvP"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mezclar-marcas-distintas-errores",
+      "heading": "Por qué no debes mezclar marcas distintas en Master/Slave",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la tentación de encadenar un foco PAR de una marca con una barra LED de otra sea grande, el protocolo Master/Slave no envía un lenguaje universal como haría una mesa DMX programada por ti. El Maestro simplemente transmite su propio mapa interno de valores por los primeros canales.",
+        "Si tu foco Maestro asigna el canal 1 al dimmer y el canal 2 al rojo, pero el Esclavo de otra marca tiene el estrobo en el canal 1 y el azul en el canal 2, el resultado será un parpadeo impredecible. Para combinar luminarias de distintos fabricantes de forma coherente, el salto obligatorio es utilizar una mesa DMX sencilla o una interfaz USB con software como Rekordbox Lighting, SoundSwitch o Daslight."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos focos LED puedo encadenar en modo Master/Slave?",
+      "answer": "El estándar DMX512 permite hasta 32 dispositivos en una sola línea eléctrica antes de necesitar un splitter amplificador. En la práctica de cabina móvil, encadenar entre 2 y 8 focos del mismo modelo funciona con total estabilidad siempre que utilices cables DMX de 110 ohmios y un terminador al final si la tirada supera los 15 metros."
+    },
+    {
+      "question": "¿Puedo controlar el brillo o apagar los focos en Master/Slave durante la cena?",
+      "answer": "No de forma remota salvo que el foco Maestro incluya mando a distancia por infrarrojos (IR). Si necesitas bajar la intensidad al 20% durante un cóctel y subir al 100% en el baile, un pequeño controlador DMX de 192 canales o un sistema con pedalera resulta mucho más cómodo que acercarte al trípode a tocar botones."
+    },
+    {
+      "question": "¿Qué hago si un foco Slave hace exactamente lo contrario que el Master?",
+      "answer": "Revisa si lo has dejado en modo SL2 o si tiene activada la inversión de Pan/Tilt (InvP / rPAn) en el menú avanzado. En cabezas móviles se usa a propósito para crear simetría en pareja, pero en focos normales o si buscas movimiento paralelo debes cambiarlo a SL1 o desactivar la inversión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ]
+}

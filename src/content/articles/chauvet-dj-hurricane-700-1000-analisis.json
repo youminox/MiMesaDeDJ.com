@@ -1,0 +1,224 @@
+{
+  "id": 194,
+  "slug": "chauvet-dj-hurricane-700-1000-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Chauvet DJ Hurricane 700 y 1000: Análisis de Máquinas de Humo",
+  "metaDescription": "Prueba de las máquinas de humo Chauvet DJ Hurricane: tiempo de calentamiento, caudal en pies cúbicos por minuto, mando inalámbrico y líquido base agua.",
+  "primaryKeyword": "chauvet dj hurricane 700 1000 analisis",
+  "secondaryKeywords": [
+    "chauvet dj hurricane 700 1000 analisis opiniones",
+    "chauvet dj hurricane 700 1000 analisis amazon",
+    "chauvet dj hurricane 700 1000 analisis precio",
+    "comprar chauvet dj hurricane 700 1000 analisis"
+  ],
+  "searchIntentSummary": "Intención comercial directa para chauvet dj hurricane 700 1000 analisis con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Chauvet DJ Hurricane 700",
+    "Chauvet DJ Hurricane 1000",
+    "BeamZ S700"
+  ],
+  "gearSpecBadge": {
+    "category": "Máquinas de Humo Compactas para DJ e Iluminación",
+    "connectivity": "Mando por cable FC-M / mando inalámbrico FC-W (Hurricane 1000)",
+    "softwareOrFormat": "Líquido de humo base agua (471 W / 805 W)",
+    "idealVenue": "Fiestas privadas, bares, salones medianos y realce de haces LED/láser"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1648,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Chauvet DJ Hurricane 1000 es la opción más práctica para DJs móviles gracias a su caudal de 10.000 pies cúbicos por minuto, depósito de 1 litro, calentamiento en 2 minutos y mando inalámbrico incluido de serie. Si solo necesitas humo puntual en salas pequeñas o habitaciones y buscas gastar menos, la Hurricane 700 (471 W y 1.500 cfm) ofrece la misma fiabilidad de Chauvet en un formato aún más compacto y económico.",
+  "comparisonTable": {
+    "caption": "Comparativa entre Chauvet DJ Hurricane 700, Hurricane 1000 y BeamZ S700",
+    "headers": [
+      "Modelo",
+      "Potencia y calentamiento",
+      "Caudal de salida",
+      "Depósito y control",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Chauvet DJ Hurricane 700",
+        "471 W / 2,5 minutos",
+        "1.500 cfm",
+        "0,6 L / Mando por cable incluido",
+        "Salas pequeñas, casa y bajo consumo eléctrico"
+      ],
+      [
+        "Chauvet DJ Hurricane 1000",
+        "805 W / 2 minutos",
+        "10.000 cfm",
+        "1,0 L / Mando cable + inalámbrico FC-W",
+        "Eventos móviles de hasta 150 personas y barras LED"
+      ],
+      [
+        "BeamZ S700",
+        "700 W / 3 minutos",
+        "~2.600 cfm",
+        "0,25 L / Mando por cable",
+        "Presupuesto mínimo para fiestas caseras puntuales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chauvet DJ Hurricane 1000",
+      "badge": "Ganadora para DJ Móvil",
+      "bestFor": "DJs de eventos que necesitan llenar pistas medianas rápido y disparar humo a distancia sin cables extra",
+      "priceRange": "115 - 139 € / $119 - $149",
+      "keySpecs": [
+        "Calentador de 805 W con tiempo de precalentamiento rápido de 2 minutos",
+        "Caudal potente de 10.000 pies cúbicos por minuto (cfm) para cubrir salones medianos",
+        "Incluye de serie tanto mando inalámbrico (FC-W) como mando por cable (FC-M)",
+        "Depósito de 1 litro con indicador visual iluminado por LED (rojo calentando, verde listo)",
+        "Usa líquido de humo estándar base agua sin residuos aceitosos"
+      ],
+      "pros": [
+        "Disparo inalámbrico desde la cabina sin tener que tirar otro cable de control por el suelo",
+        "Sube de temperatura en solo 2 minutos y recupera rápido entre ráfagas",
+        "Llena una pista de baile en pocos segundos para hacer visibles cabezas móviles y láseres"
+      ],
+      "cons": [
+        "Carece de entrada DMX (solo control manual por mando incluido)",
+        "El botón manual de disparo requiere pulsación continua mientras quieras emitir humo"
+      ],
+      "analysis": "La Chauvet DJ Hurricane 1000 da en el clavo con lo que necesita un DJ móvil que monta iluminación LED o cabezas móviles en salones y carpas. Mientras muchas máquinas económicas te obligan a estirar un cable fino desde el pie de luces hasta la mesa, la Hurricane 1000 trae de fábrica el transmisor inalámbrico FC-W junto al receptor enchufado en la trasera. Su salida de 10.000 cfm marca una diferencia abismal frente a modelos de 400–700 W: con dos o tres pulsaciones breves de 4 segundos ya tienes una nube uniforme donde los haces de luz cobran volumen tridimensional.",
+      "queryES": "Chauvet DJ Hurricane 1000",
+      "queryUS": "Chauvet DJ Hurricane 1000 fog machine"
+    },
+    {
+      "name": "Chauvet DJ Hurricane 700",
+      "badge": "Compacta y Bajo Consumo",
+      "bestFor": "Cabinas pequeñas, bares íntimos, streamings en casa y salones con instalación eléctrica limitada",
+      "priceRange": "55 - 75 € / $59 - $79",
+      "keySpecs": [
+        "Resistencia térmica eficiente de 471 W con consumo eléctrico muy contenido",
+        "Caudal de 1.500 cfm con tiempo de calentamiento de 2,5 minutos",
+        "Depósito de 0,6 litros con ventana indicadora de nivel de líquido",
+        "Peso ligero de apenas 1,8 kg con asa superior y soporte de montaje"
+      ],
+      "pros": [
+        "Consume menos de 500 W, ideal para no sobrecargar enchufes junto al equipo PA",
+        "Muy pequeña y ligera para meterla en cualquier bolsa de cables o accesorios"
+      ],
+      "cons": [
+        "Solo incluye mando por cable (sin control inalámbrico ni DMX)",
+        "Su caudal de 1.500 cfm se queda corto en salones grandes o exteriores con brisa"
+      ],
+      "analysis": "La Hurricane 700 es la hermana pequeña pensada para habitaciones, estudios de streaming y fiestas privadas pequeñas. Su punto fuerte es el equilibrio entre fiabilidad de bomba y bajo consumo eléctrico (471 W), aunque si trabajas en salones medianos o eventos con más de 60 personas notarás rápido la diferencia de caudal frente a los 10.000 cfm de la Hurricane 1000.",
+      "queryES": "Chauvet DJ Hurricane 700",
+      "queryUS": "Chauvet DJ Hurricane 700 fog machine"
+    },
+    {
+      "name": "BeamZ S700",
+      "badge": "Alternativa Económica de Entrada",
+      "bestFor": "Uso muy ocasional en cumpleaños domésticos o salas de menos de 25 m²",
+      "priceRange": "42 - 55 € / $49 - $59",
+      "keySpecs": [
+        "Elemento calefactor de 700 W con termostato integrado",
+        "Depósito compacto de 250 ml (0,25 litros) con visor de nivel",
+        "Mando por cable de 3 metros incluido"
+      ],
+      "pros": [
+        "Precio muy accesible para probar el efecto de humo con focos LED básicos",
+        "Chasis metálico ligero con soporte para colgar"
+      ],
+      "cons": [
+        "Depósito diminuto de 0,25 L que obliga a rellenar con frecuencia en sesiones largas",
+        "Menor consistencia de bomba y mayor tiempo de recuperación que las Chauvet DJ"
+      ],
+      "analysis": "La BeamZ S700 es una opción económica muy vendida en Amazon para fiestas caseras puntuales. Cumple si la enciendes un par de veces al mes en una habitación, pero su depósito de apenas 250 ml y su mando únicamente por cable la dejan por detrás de la serie Hurricane de Chauvet para trabajo frecuente.",
+      "queryES": "BeamZ S700 maquina humo",
+      "queryUS": "BeamZ S700 fog machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-hurricane-700-vs-1000",
+      "heading": "Chauvet DJ Hurricane 700 vs 1000: mucho más que 300 vatios de diferencia",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista parecen casi idénticas, pero sobre el terreno hay un abismo entre la Hurricane 700 y la Hurricane 1000. La cifra clave no está solo en los vatios de la resistencia (471 W frente a 805 W), sino en el caudal de aire y vapor expresado en pies cúbicos por minuto (cfm): 1.500 cfm en la 700 frente a unos impresionantes 10.000 cfm en la 1000.",
+        "Eso significa que la Hurricane 1000 empuja la nube de humo mucho más lejos y con mayor densidad en cada pulsación, reduciendo el tiempo que la máquina pasa soplando y permitiendo que la luz de tus cabezas móviles se vea nítida en todo el salón. Además, el depósito sube de 0,6 a 1 litro, suficiente para aguantar toda una noche sin rellenar."
+      ],
+      "bullets": [
+        "Hurricane 700: 1.500 cfm, 0,6 L, mando por cable, 1,8 kg.",
+        "Hurricane 1000: 10.000 cfm, 1,0 L, mando inalámbrico + cable, 2,6 kg.",
+        "Ambas cuentan con sensor de nivel bajo y apagado automático de la bomba para no quemarla en seco."
+      ]
+    },
+    {
+      "id": "liquido-base-agua-y-mantenimiento",
+      "heading": "Líquido de humo base agua: evita obstrucciones y manchas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Hurricane 700 como la Hurricane 1000 funcionan exclusivamente con líquido de humo formulado a base de agua y glicol de alta pureza (como el Chauvet DJ FJU o líquidos equivalentes de densidad media/alta). Nunca mezcles agua del grifo, perfumes ni líquidos aceitosos de máquinas antiguas: la cal y los aceites taponan el serpentín interno en cuestión de horas.",
+        "Si vas a guardar la máquina durante varias semanas sin usarla, conviene vaciar el depósito sobrante o hacer circular un poco de solución limpiadora específica (o agua destilada brevemente) para que el líquido estancado no cristalice dentro de la bomba."
+      ],
+      "callout": {
+        "label": "Precaución obligatoria con detectores de incendios",
+        "text": "Las máquinas de humo convencionales generan nubes densas que activan la mayoría de detectores ópticos de humo de hoteles y salones. Confirma siempre con el recinto si los sensores de la sala son térmicos o si deben desconectarse temporalmente en la zona de baile antes de disparar."
+      }
+    },
+    {
+      "id": "humo-convencional-vs-hazer-niebla",
+      "heading": "Máquina de humo convencional vs Hazer (niebla fina)",
+      "level": 2,
+      "paragraphs": [
+        "Es importante no confundir una máquina de humo estándar (fogger) como las Hurricane 700/1000 con una máquina de niebla fina (hazer o fazer). Una máquina de humo expulsa ráfagas visibles y densas con cierto ruido de soplido, ideales para momentos clave de un tema o drops.",
+        "Una hazer, en cambio, emite una bruma casi invisible y constante que flota durante mucho tiempo sin nublar la visión de las fotos de boda. Si trabajas en eventos corporativos o bodas elegantes donde los fotógrafos odian las nubes blancas espesas, dispara ráfagas muy cortas de 2 segundos apuntando hacia un ventilador pequeño o valora subir a una Chauvet Hurricane Haze."
+      ]
+    },
+    {
+      "id": "donde-colocar-la-maquina-y-seguridad-termica",
+      "heading": "Dónde colocar la máquina en cabina para máxima dispersión",
+      "level": 2,
+      "paragraphs": [
+        "No coloques la máquina de humo justo debajo de tu controladora ni apuntando hacia tus portátiles o mesas de mezclas: el vapor caliente condensa humedad cerca de la boquilla y deja una película ligeramente pegajosa con el tiempo. Sitúala en el suelo a un lado de la cabina, orientada hacia el centro de la pista o cerca de un trípode de luces.",
+        "Recuerda también que la boquilla frontal alcanza temperaturas elevadas durante su funcionamiento; deja siempre al menos 50 cm de espacio libre delante de ella lejos de cortinas, manteles o cables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo Hurricane comprar según tu uso real",
+    "paragraphs": [
+      "Si montas eventos móviles, bares o fiestas de más de 40 personas, ve directamente a por la Chauvet DJ Hurricane 1000. La diferencia de precio respecto a la 700 es pequeña, pero contar con mando inalámbrico de serie y un caudal seis veces superior te evita tener que colocar la máquina pegada a la mesa o esperar eternamente a que se vea el haz de tus luces.",
+      "Reserva la Chauvet DJ Hurricane 700 únicamente para habitaciones, sesiones de streaming en casa, locales muy pequeños o instalaciones eléctricas extremadamente justas donde esos 471 W de consumo bajo marquen la diferencia.",
+      "Al hacer tu pedido en Amazon, no olvides añadir una garrafa de 1 o 5 litros de líquido de humo base agua (preferiblemente Chauvet FJU o equivalente de densidad media), ya que ninguna máquina incluye líquido en la caja por normativa de transporte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las Chauvet DJ Hurricane 700 o 1000 incluyen líquido de humo en la caja?",
+      "answer": "No, de fábrica vienen con el depósito vacío. Debes comprar aparte un bidón de líquido para máquina de humo base agua (como el Chauvet DJ FJU) antes de poder estrenarla."
+    },
+    {
+      "question": "¿Se puede usar DMX con la Chauvet DJ Hurricane 1000?",
+      "answer": "No. Ni la Hurricane 700 ni la Hurricane 1000 disponen de conexión DMX512. La 700 se controla con su mando por cable y la 1000 incluye tanto mando por cable como mando inalámbrico FC-W. Para control DMX necesitarías subir a la Hurricane 1200 o 1600."
+    },
+    {
+      "question": "¿Cuánto tarda en calentar y cuánto dura una carga de 1 litro en la Hurricane 1000?",
+      "answer": "Tarda unos 2 minutos en alcanzar temperatura de trabajo al encenderla. Un depósito completo de 1 litro suele durar varias sesiones completas de 4–5 horas disparando ráfagas puntuales de 3 a 5 segundos."
+    },
+    {
+      "question": "¿El humo base agua mancha la ropa o deja olor fuerte?",
+      "answer": "Si utilizas líquido base agua de buena calidad, el vapor se disipa de forma limpia sin manchar la ropa ni dejar olor químico penetrante, aunque siempre conviene evitar disparar directamente sobre lentes de proyectores o equipos electrónicos a menos de un metro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "como-funciona-protocolo-dmx512-para-dj-guia-basica",
+    "donde-colocar-luces-dj-en-fiestas-y-bodas-pequenas",
+    "como-sincronizar-luces-con-rekordbox-lighting-y-ddj-flx10"
+  ]
+}

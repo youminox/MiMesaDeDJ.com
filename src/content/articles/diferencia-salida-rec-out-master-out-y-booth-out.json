@@ -1,0 +1,183 @@
+{
+  "id": 253,
+  "slug": "diferencia-salida-rec-out-master-out-y-booth-out",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Diferencia entre Master Out, Booth Out y Rec Out en tu Mezcladora DJ",
+  "metaDescription": "Por qué grabar desde Rec Out te protege de los cambios de volumen del potenciómetro Master durante una sesión en vivo.",
+  "primaryKeyword": "rec out vs master out vs booth out dj",
+  "secondaryKeywords": [
+    "rec out vs master out vs booth out dj guia",
+    "rec out vs master out vs booth out dj paso a paso",
+    "rec out vs master out vs booth out dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver rec out vs master out vs booth out dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Tascam DR-05X",
+    "Pioneer DJ DJM-450"
+  ],
+  "gearSpecBadge": {
+    "category": "Conexiones y Flujo de Señal en Cabina",
+    "connectivity": "Master Out (XLR/RCA), Booth Out (TRS 6,3 mm) y Rec Out (RCA no balanceado)",
+    "softwareOrFormat": "Grabación de sesiones, monitorización en cabina y envío a PA principal",
+    "idealVenue": "Clubes, estudios domésticos, streaming en directo y eventos móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ],
+  "directAnswer": "En una mezcladora DJ profesional, Master Out envía la mezcla principal hacia el equipo de sonido del público (PA) regulada por el potenciómetro Master; Booth Out alimenta los monitores cercanos de cabina con su propio control de volumen independiente; y Rec Out entrega una señal de nivel fijo previo al potenciómetro Master (pre-fader), diseñada para grabar sesiones o emitir en streaming sin que las subidas y bajadas de volumen de la sala alteren tu grabación.",
+  "products": [
+    {
+      "name": "Tascam DR-05X",
+      "badge": "Grabadora Ideal para Rec Out",
+      "bestFor": "DJs que graban sus sesiones directamente desde la salida Rec Out de mesas de club",
+      "priceRange": "105 - 125 € / $109 - $129",
+      "keySpecs": [
+        "Entrada de línea estéreo (minijack 3,5 mm) compatible con cable RCA a minijack desde Rec Out",
+        "Grabación en formato WAV sin pérdida (hasta 96 kHz / 24 bits) o MP3 en tarjeta microSD",
+        "Interfaz de audio USB 2x2 integrada para grabar directo en ordenador si lo prefieres",
+        "Autonomía de más de 17 horas con dos pilas AA estándar"
+      ],
+      "pros": [
+        "Cabe en el bolsillo y te permite grabar sesiones en cualquier club con mesa Pioneer o Xone",
+        "Incluye ajuste manual de nivel de entrada para evitar distorsión cuando la mesa entrega señal fuerte"
+      ],
+      "cons": [
+        "Al usar entrada minijack no balanceada, conviene usar un cable corto y bien apantallado"
+      ],
+      "analysis": "La Tascam DR-05X es la compañera inseparable de la salida Rec Out. Basta con conectarla mediante un cable doble RCA a minijack estéreo de 3,5 mm, bajar la sensibilidad de entrada de la grabadora para dejar unos 6 dB de margen y pulsar REC. Aunque el técnico del club o tú subáis y bajéis el Master durante la noche, tu archivo WAV quedará con un volumen constante y limpio.",
+      "queryES": "Tascam DR-05X grabadora",
+      "queryUS": "Tascam DR-05X recorder"
+    },
+    {
+      "name": "Pioneer DJ DJM-450",
+      "badge": "Mesa de 2 Canales con las 3 Salidas",
+      "bestFor": "Cabinas domésticas que necesitan salidas Master XLR, RCA y tarjeta USB (aunque sin Booth físico)",
+      "priceRange": "650 - 719 € / $699 - $729",
+      "keySpecs": [
+        "Salidas Master 1 en XLR balanceado y Master 2 en RCA no balanceado",
+        "Tarjeta de sonido USB integrada con envío directo de grabación por USB al móvil o PC (DJM-REC)",
+        "Ecualizador de 3 bandas, Sound Color FX y Beat FX heredados de la DJM-900NXS2",
+        "Compatible con Rekordbox DVS de serie sin licencias extra"
+      ],
+      "pros": [
+        "Permite grabar directamente en el iPhone por USB usando la app DJM-REC sin perder calidad",
+        "Salidas XLR balanceadas reales para conectar a equipos PA sin ruidos"
+      ],
+      "cons": [
+        "A diferencia de mesas de 4 canales como la DJM-750MK2 o Xone:23C, no tiene salida Booth independiente"
+      ],
+      "analysis": "La Pioneer DJ DJM-450 ejemplifica la evolución digital de la clásica salida Rec Out: además de sus dos salidas Master analógicas (XLR y RCA), integra una salida digital directa por USB compatible con la aplicación DJM-REC para grabar sesiones limpias sin depender del potenciómetro Master.",
+      "queryES": "Pioneer DJ DJM-450",
+      "queryUS": "Pioneer DJ DJM-450"
+    }
+  ],
+  "sections": [
+    {
+      "id": "master-out-la-salida-principal-al-publico",
+      "heading": "1. Master Out: la salida principal hacia el equipo de sonido del público",
+      "level": 2,
+      "paragraphs": [
+        "La salida Master Out es el corazón de tu mesa de mezclas: por aquí sale la suma final de todos los canales activos, los efectos y el micrófono hacia la etapa de potencia o los altavoces PA principales de la sala. En mesas y controladoras profesionales viene duplicada en dos formatos: Master 1 en conectores XLR balanceados (para tiradas largas de cable sin ruido hacia el sistema de sonido) y Master 2 en RCA no balanceado (para cables cortos domésticos).",
+        "Todo lo que pasa por el Master Out está controlado directamente por la perilla Master Level de tu mesa. Si subes el Master, sube el volumen en la pista; si lo bajas a cero, se hace el silencio en la sala."
+      ]
+    },
+    {
+      "id": "booth-out-control-independiente-para-tus-monitores",
+      "heading": "2. Booth Out: tu referencia en cabina sin molestar a la pista",
+      "level": 2,
+      "paragraphs": [
+        "En un club o evento grande, el sonido de los altavoces principales (PA) suele estar orientado hacia la pista de baile, lejos de ti y con un ligero retraso acústico por la distancia. Para poder cuadrar ritmos con precisión sin depender solo de los auriculares, el DJ necesita unos altavoces monitores colocados junto a la mesa apuntando a sus oídos.",
+        "Ahí entra en juego la salida Booth Out (normalmente en doble conector Jack TRS balanceado de 6,3 mm, aunque en mesas compactas como la Xone:23 puede ser RCA). Su gran ventaja es que tiene su propio potenciómetro 'Booth Monitor' independiente del Master: puedes subir o bajar tus monitores locales a tu gusto durante la noche sin alterar ni un milímetro el volumen que escucha el público en la pista. Además, en muchas mesas modernas (como la Xone:96 o la DJM-A9) puedes elegir si el micrófono sale o no por el Booth para evitar acoples en cabina."
+      ]
+    },
+    {
+      "id": "rec-out-el-secreto-para-grabar-y-hacer-streaming",
+      "heading": "3. Rec Out: por qué tiene volumen fijo y cómo te salva las grabaciones",
+      "level": 2,
+      "paragraphs": [
+        "La salida Rec Out (siempre en doble conector RCA estéreo) está diseñada específicamente para conectar una grabadora portátil (como una Tascam DR-05X o Zoom H4n) o una interfaz de streaming (como la iRig Stream o Scarlett 2i2). Su particularidad técnica fundamental es que toma la señal justo antes del potenciómetro Master Level (es una salida pre-Master).",
+        "Gracias a esto, el nivel de salida del Rec Out depende únicamente de la ganancia (Trim) de cada canal y de los faders de volumen individuales. Si durante la sesión tienes que bajar el Master de la sala porque entra el dueño a pedir menos volumen, o si lo subes un 20 % en la hora punta, tu grabación conectada al Rec Out mantendrá un volumen totalmente uniforme de principio a fin."
+      ],
+      "callout": {
+        "label": "Ojo si grabas usando Master 2 o Booth Out por error",
+        "text": "Si conectas tu grabadora a la salida Master 2 (RCA) o al Booth Out porque no encontrabas el Rec Out, cada vez que bajes el volumen de tus altavoces para hablar con alguien o subas el Master al final de la noche, tu archivo grabado sufrirá cambios bruscos de volumen o saturará por completo."
+      }
+    },
+    {
+      "id": "tabla-comparativa-tres-salidas",
+      "heading": "4. Tabla resumen: qué conectar en cada salida de tu mezcladora",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla aclara de un vistazo el tipo de conector, qué perilla controla cada salida y qué equipo debes enchufar en cada una."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre Master Out, Booth Out y Rec Out",
+        "headers": [
+          "Salida",
+          "Conector habitual",
+          "¿Le afecta el potenciómetro Master?",
+          "Qué debes conectar aquí"
+        ],
+        "rows": [
+          [
+            "Master Out (1 y 2)",
+            "XLR balanceado + RCA",
+            "Sí (control directo por Master Level)",
+            "Altavoces PA de sala o monitores principales en casa"
+          ],
+          [
+            "Booth Out",
+            "Jack TRS 6,3 mm balanceado (o RCA)",
+            "No (tiene su propia perilla Booth Level)",
+            "Monitores de cabina junto al DJ (o zona secundaria)"
+          ],
+          [
+            "Rec Out",
+            "Doble RCA no balanceado",
+            "No (nivel fijo pre-Master)",
+            "Grabadora externa (Tascam/Zoom) o interfaz de streaming"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-tu-controladora-solo-tiene-una-salida",
+      "heading": "5. Qué hacer si tu controladora básica no tiene Booth Out ni Rec Out",
+      "level": 2,
+      "paragraphs": [
+        "Las controladoras de iniciación (como la Pioneer DDJ-FLX4, AlphaTheta DDJ-FLX2 o Hercules Inpulse 200 MK2) suelen incluir únicamente una salida Master física para ahorrar costes. En ese caso, si quieres grabar tu sesión, la vía más limpia es usar el botón 'REC' interno de tu propio software (Rekordbox, Serato o DJUCED), que captura el audio digital internamente antes de salir por la tarjeta de sonido.",
+        "Si necesitas grabar o emitir por streaming externo desde una controladora con una sola salida Master RCA, utiliza un cable divisor pasivo RCA en Y de buena calidad (o pasa la señal primero por una interfaz con salidas de monitorización directa) para enviar una rama a tus altavoces y la otra a la interfaz de grabación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El micrófono sale por la salida Rec Out cuando grabo una sesión?",
+      "answer": "Depende del modelo de mesa. En la mayoría de mesas Pioneer DJM y controladoras actuales, el micrófono sí se envía a la salida Rec Out para que tus anuncios queden grabados, aunque algunas mesas profesionales permiten desactivarlo por software o interruptor interno."
+    },
+    {
+      "question": "¿Puedo conectar unos altavoces activos directamente al Rec Out?",
+      "answer": "No es recomendable porque el Rec Out no tiene control de volumen general: los altavoces sonarían siempre al máximo que marquen tus faders de canal y tendrías que regular el volumen desde la parte trasera de cada altavoz."
+    },
+    {
+      "question": "¿Por qué la salida Booth Out usa cables Jack TRS de 6,3 mm en vez de XLR?",
+      "answer": "Los fabricantes usan Jack TRS balanceado en el Booth Out para ahorrar espacio físico en el panel trasero respecto a otros dos conectores XLR grandes, manteniendo exactamente la misma transmisión balanceada libre de ruidos que un cable XLR."
+    }
+  ]
+}

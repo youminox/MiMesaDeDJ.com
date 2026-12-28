@@ -1,0 +1,260 @@
+{
+  "id": 25,
+  "slug": "giradiscos-dj-baratos-para-empezar-vinilo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Giradiscos DJ Económicos para Empezar a Pinchar con Vinilo",
+  "metaDescription": "Los platos de tracción directa más asequibles que mantienen estabilidad de pitch real: Pioneer PLX-500, Audio-Technica AT-LP140XP y Reloop RP-4000 MK2.",
+  "primaryKeyword": "giradiscos dj baratos para empezar",
+  "secondaryKeywords": [
+    "giradiscos dj baratos para empezar opiniones",
+    "giradiscos dj baratos para empezar amazon",
+    "giradiscos dj baratos para empezar precio",
+    "comprar giradiscos dj baratos para empezar"
+  ],
+  "searchIntentSummary": "Intención comercial directa para giradiscos dj baratos para empezar con modelos reales en Amazon.",
+  "amazonBrandsModels": [
+    "Pioneer DJ PLX-500",
+    "Audio-Technica AT-LP140XP",
+    "Reloop RP-4000 MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Giradiscos DJ Económicos Tracción Directa",
+    "connectivity": "Salida Phono/Line RCA (según modelo), USB en PLX-500",
+    "softwareOrFormat": "Vinilo analógico 33/45/78 rpm y sistemas DVS",
+    "idealVenue": "Cabina doméstica, aprendizaje de beatmatching y digitalización"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 2082,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Audio-Technica AT-LP140XP es el mejor giradiscos DJ económico para empezar a pinchar en serio con vinilo o DVS gracias a su par motor de 2,2 kgf·cm, su chasis de 10 kg y su cápsula incluida lista para usar. Si prefieres gastar menos de 370 euros y valoras el diseño Pioneer con salida USB para ripear vinilos, el Pioneer DJ PLX-500 es la alternativa más práctica, mientras que el Reloop RP-4000 MK2 destaca por su sólida relación precio-rendimiento.",
+  "comparisonTable": {
+    "caption": "Comparativa de giradiscos DJ económicos de tracción directa",
+    "headers": [
+      "Modelo",
+      "Par motor",
+      "Previo Phono / Line",
+      "Cápsula incluida",
+      "Peso"
+    ],
+    "rows": [
+      [
+        "Audio-Technica AT-LP140XP",
+        "2,2 kgf·cm",
+        "No (solo salida Phono)",
+        "Sí (AT-XP3 DJ)",
+        "10,0 kg"
+      ],
+      [
+        "Pioneer DJ PLX-500",
+        "1,6 kgf·cm",
+        "Sí (Phono / Line + USB)",
+        "Sí (PC-HS01S)",
+        "10,7 kg"
+      ],
+      [
+        "Reloop RP-4000 MK2",
+        "1,8 kgf·cm",
+        "No (solo salida Phono)",
+        "Sí (Ortofon OM Black)",
+        "9,8 kg"
+      ],
+      [
+        "Reloop RP-2000 MK2",
+        "1,0 kgf·cm",
+        "No (solo salida Phono)",
+        "Sí (Ortofon OM Black)",
+        "6,75 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Audio-Technica AT-LP140XP",
+      "badge": "Mejor Opción para Aprender Técnica Real",
+      "bestFor": "Principiantes serios que quieren buen par motor y estabilidad de pitch sin gastar 700 €",
+      "priceRange": "420 - 470 € / $449 - $499",
+      "keySpecs": [
+        "Motor de tracción directa de alto par con 2,2 kgf·cm de fuerza de arranque",
+        "Control de pitch seleccionable entre ±8%, ±16% y ±24% con bloqueo de cuarzo",
+        "Incluye cápsula DJ Audio-Technica AT-XP3 premontada en portacápsulas AT-HS6",
+        "Plato de aluminio fundido antirresonancia y botón de giro inverso (Reverse)",
+        "Chasis de 10 kg con patas amortiguadoras y luz estroboscópica"
+      ],
+      "pros": [
+        "El par motor más alto del segmento económico: responde bien al cue manual",
+        "Incluye una cápsula DJ real con aguja cónica resistente al retroceso",
+        "No se queda corto si decides dar el salto a sistemas DVS con Serato o Rekordbox"
+      ],
+      "cons": [
+        "No integra previo Phono/Line ni salida USB para digitalizar discos",
+        "Cables RCA soldados al chasis de forma permanente"
+      ],
+      "analysis": "Aunque supera ligeramente la barrera psicológica de los 400 euros, el Audio-Technica AT-LP140XP representa el punto dulce donde un giradiscos económico deja de parecer un juguete y ofrece sensaciones reales de cabina. Su motor de 2,2 kgf·cm supera claramente al de platos de iniciación más baratos, permitiendo frenar el vinilo con la mano para buscar el primer golpe y soltarlo sin que el motor tarde en recuperar las revoluciones. Además, la inclusión de serie de la cápsula AT-XP3 de perfil cónico evita que tengas que desembolsar dinero extra el primer día. Su única limitación práctica es la ausencia de preamplificador interno, por lo que necesitarás conectarlo obligatoriamente a una mesa de mezclas DJ con entradas Phono o a una tarjeta de sonido DVS.",
+      "queryES": "Audio-Technica AT-LP140XP giradiscos",
+      "queryUS": "Audio-Technica AT-LP140XP turntable"
+    },
+    {
+      "name": "Pioneer DJ PLX-500",
+      "badge": "Más Versátil con USB y Previo Integrado",
+      "bestFor": "Principiantes que quieren estética Pioneer, salida USB para grabar discos y previo Line",
+      "priceRange": "340 - 379 € / $369 - $399",
+      "keySpecs": [
+        "Motor de tracción directa con 1,6 kgf·cm de par inicial",
+        "Selector trasero Phono / Line y puerto USB-B para digitalizar vinilos en Rekordbox",
+        "Rango de pitch estándar de ±8% con fader suave",
+        "Incluye cápsula básica con portacápsulas y cubierta antipolvo con soporte para carátulas",
+        "Peso sólido de 10,7 kg con patas de goma aislantes"
+      ],
+      "pros": [
+        "Permite conectarlo a altavoces activos o mesas sin entrada Phono gracias al previo interno",
+        "Puerto USB integrado para grabar tus vinilos en WAV o MP3 fácilmente",
+        "Chasis sorprendentemente pesado (10,7 kg) que absorbe bien vibraciones domésticas"
+      ],
+      "cons": [
+        "Rango de pitch limitado únicamente a ±8%",
+        "La cápsula incluida es básica y conviene actualizarla si haces cueing intenso"
+      ],
+      "analysis": "El Pioneer DJ PLX-500 es uno de los platos de entrada más vendidos por una razón clara: combina un peso superior a los diez kilos con una versatilidad de conexiones que facilita la vida en casa. Al incorporar previo Phono/Line conmutable, puedes usarlo tanto con una mezcladora DJ tradicional como conectado directamente a unos monitores de estudio autoamplificados. Su puerto USB trasero permite digitalizar tus vinilos directamente desde Rekordbox sin interfaces externas. Con 1,6 kgf·cm de par motor, ofrece una experiencia muy cercana a la fuerza clásica de un Technics antiguo para mezcla de house, techno o disco, aunque si buscas hacer scratch rápido notarás que necesita un toque más suave sobre el vinilo.",
+      "queryES": "Pioneer DJ PLX-500",
+      "queryUS": "Pioneer DJ PLX-500 turntable"
+    },
+    {
+      "name": "Reloop RP-4000 MK2",
+      "badge": "Equilibrio Económico para Mezcla Clásica",
+      "bestFor": "Quienes buscan un plato fiable bajo 350 € con pitch de ±8% y ±16% y cápsula Ortofon",
+      "priceRange": "310 - 349 € / $329 - $349",
+      "keySpecs": [
+        "Motor de tracción directa con par inicial de 1,8 kgf·cm",
+        "Rango de tempo seleccionable entre ±8% y ±16% con botón Quartz Lock",
+        "Incluye cápsula Ortofon OM Black preinstalada en portacápsulas",
+        "Panel superior metálico resistente con botones táctiles mejorados",
+        "Tres velocidades de reproducción (33⅓, 45 y 78 rpm) y función Reverse"
+      ],
+      "pros": [
+        "Mejor par motor (1,8 kgf·cm) que el PLX-500 por un precio ligeramente inferior",
+        "Incluye cápsula Ortofon OM Black fiable para empezar a mezclar desde el primer día",
+        "Incluye rango de pitch de ±16% muy útil para mezclar temas con mayor diferencia de BPM"
+      ],
+      "cons": [
+        "No incluye previo Phono integrado ni conexión USB",
+        "Menor masa total que el PLX-500 y el AT-LP140XP"
+      ],
+      "analysis": "El Reloop RP-4000 MK2 ocupa un terreno intermedio muy inteligente para quien quiere montar una pareja de platos sin superar los 700 euros en total. Frente al Pioneer PLX-500, aporta un motor ligeramente más enérgico de 1,8 kgf·cm y añade un segundo rango de pitch de ±16% que se agradece cuando intentas cuadrar discos de épocas o estilos distintos. Además, Reloop monta de fábrica una cápsula Ortofon OM Black sobre el portacápsulas, lo que garantiza una lectura limpia y estable desde el primer minuto. Su enfoque es puramente de cabina: prescinde de salidas USB y previos internos, concentrando el coste en la mecánica del plato y un panel superior metálico muy robusto.",
+      "queryES": "Reloop RP-4000 MK2",
+      "queryUS": "Reloop RP-4000 MK2"
+    },
+    {
+      "name": "Reloop RP-2000 MK2",
+      "badge": "Mínimo Imprescindible (Solo Presupuestos Muy Ajustados)",
+      "bestFor": "Iniciación estricta de bajo presupuesto para escuchar vinilos y practicar transiciones suaves",
+      "priceRange": "240 - 275 € / $249 - $279",
+      "keySpecs": [
+        "Motor de tracción directa básico con 1,0 kgf·cm de par inicial",
+        "Rango de pitch estándar de ±8%",
+        "Incluye cápsula Ortofon OM Black montada",
+        "Brazo en S equilibrado estáticamente con elevación hidráulica",
+        "Peso ligero de 6,75 kg"
+      ],
+      "pros": [
+        "Es el plato más barato con tracción directa real y cápsula Ortofon incluida",
+        "Suficiente para aprender a cuadrar ritmos en casa sin hacer scratch"
+      ],
+      "cons": [
+        "Par motor bajo (1,0 kgf·cm): se frena con facilidad si apoyas demasiado peso al hacer cue",
+        "Chasis ligero de 6,75 kg sensible a golpes en la mesa o vibraciones"
+      ],
+      "analysis": "El Reloop RP-2000 MK2 marca la frontera mínima aceptable para empezar a pinchar con vinilo. Aunque es un plato de tracción directa y evita los problemas de elasticidad de los modelos de tracción por correa, su par motor de 1,0 kgf·cm y su peso de apenas 6,75 kg exigen mucha delicadeza al manipular el disco. Si apoyas los dedos con fuerza para hacer cue o retroceder un compás, notarás que el plato pierde velocidad momentáneamente. Es una opción válida si tu presupuesto máximo ronda los 250 euros por unidad y solo quieres mezclar transiciones largas en tu dormitorio, pero si puedes estirar cien euros más hacia el RP-4000 MK2 o el PLX-500, evitarás quedarte corto en pocos meses.",
+      "queryES": "Reloop RP-2000 MK2",
+      "queryUS": "Reloop RP-2000 MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-evitar-correa",
+      "heading": "Por qué nunca debes comprar un plato de tracción por correa para pinchar",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar giradiscos baratos aparecen decenas de modelos por debajo de 180 euros que funcionan mediante tracción por correa (belt-drive). Aunque sirven perfectamente para escuchar música en el salón, son inutilizables para aprender técnica DJ: la goma elástica que une el motor con el plato patina y se deforma en cuanto intentas frenar o acelerar el vinilo con la mano.",
+        "Para cuadrar dos canciones a oído necesitas tracción directa (direct-drive), donde el eje del plato forma parte del propio motor magnético. Así, cuando sueltas el disco tras buscar el bombo inicial, la pista arranca de forma instantánea y mantiene una velocidad constante sin fluctuaciones."
+      ],
+      "bullets": [
+        "Tracción por correa: retardo al arrancar, fluctuación de tempo (wow & flutter) al tocar el disco.",
+        "Tracción directa: respuesta inmediata al soltar el vinilo y estabilidad firme en mezclas largas.",
+        "Evita también los platos tipo maleta o USB domésticos sin fader de pitch dedicado."
+      ]
+    },
+    {
+      "id": "cuanto-par-motor-necesitas",
+      "heading": "Par motor (Torque): la cifra que determina la respuesta real",
+      "level": 2,
+      "paragraphs": [
+        "El par motor se mide en kgf·cm e indica cuánta fuerza ejerce el rotor para girar el plato de aluminio y resistir el frenado de tu mano. Por debajo de 1,5 kgf·cm (como en el RP-2000 MK2), tienes que acariciar el borde del plato o usar los dedos con suavidad extrema para no parar la música por accidente.",
+        "A partir de 1,6 a 2,2 kgf·cm (PLX-500, RP-4000 MK2 y AT-LP140XP), el giradiscos ya responde con naturalidad a las técnicas clásicas de mezcla, empujando el vinilo con firmeza debajo del slipmat. Si quieres hacer turntablism o scratch rápido profesional, entonces conviene ahorrar directamente para platos de 4,5 kgf·cm."
+      ],
+      "callout": {
+        "label": "Consejo de cabina",
+        "text": "Si compras un giradiscos económico y notas que el disco se frena demasiado cuando sujetas el vinilo, sustituye el patinador de goma o fieltro grueso que viene de fábrica por unos slipmats finos de baja fricción (como Dr. Suzuki o Butter Rugs); notarás una mejora inmediata sin gastar apenas dinero."
+      }
+    },
+    {
+      "id": "importancia-del-peso-y-capsula",
+      "heading": "El peso del chasis y la cápsula que viene en la caja",
+      "level": 2,
+      "paragraphs": [
+        "Un buen truco para evaluar un plato económico es mirar su ficha técnica de peso. Cuanto más pesado sea el chasis (idealmente por encima de los 9,5 kg), mejor absorberá las vibraciones de tus monitores de estudio y los golpes involuntarios en la mesa de tu habitación.",
+        "También debes comprobar qué aguja viene montada. Los modelos analizados aquí ya incluyen cápsula con aguja de punta esférica (cónica), que es la única recomendable para DJ porque permite mover el disco hacia atrás sin dañar el surco ni saltar fácilmente, a diferencia de las agujas elípticas diseñadas solo para escucha Hi-Fi."
+      ]
+    },
+    {
+      "id": "que-mas-necesitas-para-empezar",
+      "heading": "Qué más necesitas en tu cabina además de los dos platos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una controladora DJ todo en uno, dos giradiscos no pueden mezclarse entre sí por sí solos. Necesitarás obligatoriamente una mesa de mezclas DJ de al menos 2 canales que cuente con dos entradas Phono reales (y sus bornes de toma de tierra GND si los platos no tienen previo interno).",
+        "Si además quieres pinchar archivos digitales de tu ordenador usando vinilos de código de tiempo (DVS), asegúrate de elegir una mezcladora con tarjeta de sonido USB compatible (como una Pioneer DJM-250MK2 o una Numark Scratch) o añadir una interfaz DVS externa entre los platos y el mezclador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu primer par de giradiscos sin malgastar presupuesto",
+    "paragraphs": [
+      "Al montar tu primera cabina de vinilo, el error más común es comprar dos platos demasiado baratos y descubrir a los tres meses que su motor se queda corto para hacer cue con soltura. Por eso, si tu presupuesto lo permite, el Audio-Technica AT-LP140XP es la recomendación más sólida: su par de 2,2 kgf·cm y su chasis de diez kilos te acompañarán durante años sin obligarte a cambiar de equipo.",
+      "Si prefieres mantenerte por debajo de los 370 euros por unidad y necesitas conectar el plato ocasionalmente a altavoces autoamplificados o ripear tu colección de discos al ordenador, el Pioneer DJ PLX-500 gana por versatilidad gracias a su previo Phono/Line y su puerto USB.",
+      "Por último, para quienes buscan puramente pinchar vinilo con una mesa DJ dedicada gastando lo mínimo recomendable, el Reloop RP-4000 MK2 ofrece mejor fuerza de motor y rango de pitch de ±16% con cápsula Ortofon de serie, dejando al RP-2000 MK2 únicamente para presupuestos extremadamente ajustados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo empezar comprando un solo giradiscos en lugar de dos?",
+      "answer": "Sí, es una estrategia muy inteligente si ya tienes una controladora DJ que permita conectar entradas externas (como una DDJ-FLX6 o mesas superiores) o una mezcladora de 2 canales. Puedes practicar el beatmatching conectando un plato físico en el canal 1 y un reproductor digital en el canal 2 antes de comprar el segundo giradiscos."
+    },
+    {
+      "question": "¿Sirven estos giradiscos baratos para usar con Rekordbox DVS o Serato?",
+      "answer": "Sí. Cualquier plato de tracción directa con estabilidad de pitch como el AT-LP140XP, el PLX-500 o el RP-4000 MK2 funciona perfectamente con vinilos de código de tiempo DVS, siempre que los conectes a una mesa de mezclas o tarjeta de sonido compatible con el software."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una aguja elíptica y una esférica para DJ?",
+      "answer": "La aguja esférica (o cónica) tiene la punta redondeada, se asienta con mayor estabilidad en el surco y soporta el movimiento hacia atrás (backcueing y scratch) sin desgastar en exceso el vinilo. Las elípticas ofrecen más detalle agudo para escucha Hi-Fi, pero saltan con facilidad y dañan el disco si las mueves en sentido contrario."
+    },
+    {
+      "question": "¿Necesito calibrar el brazo y el contrapeso nada más sacar el plato de la caja?",
+      "answer": "Sí, siempre. Debes equilibrar el brazo horizontalmente hasta que flote paralelo al plato, poner el anillo del contrapeso a cero y luego aplicar la fuerza de apoyo recomendada por el fabricante de tu cápsula (normalmente entre 2,5 y 3,5 gramos para uso DJ)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "como-calibrar-brazo-giradiscos-dj-contrapeso-antiskating",
+    "traccion-directa-vs-correa-giradiscos-dj"
+  ]
+}

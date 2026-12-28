@@ -1,0 +1,182 @@
+{
+  "id": 66,
+  "slug": "como-ajustar-buffer-size-latencia-audio-asio-coreaudio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Cómo Ajustar el Buffer Size (Latencia) para Eliminar Chasquidos y Cortes",
+  "metaDescription": "Encuentra el punto exacto entre 128 y 512 samples en Windows ASIO y macOS CoreAudio según la potencia de tu portátil y uso de Stems.",
+  "primaryKeyword": "ajustar buffer size latencia dj",
+  "secondaryKeywords": [
+    "ajustar buffer size latencia dj guia",
+    "ajustar buffer size latencia dj paso a paso",
+    "ajustar buffer size latencia dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver ajustar buffer size latencia dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4"
+  ],
+  "gearSpecBadge": {
+    "category": "Optimización de Software y Audio",
+    "connectivity": "USB Audio Class 2.0, ASIO (Windows), CoreAudio (macOS)",
+    "softwareOrFormat": "Rekordbox, Serato DJ Pro, Traktor Pro, VirtualDJ",
+    "idealVenue": "Desde práctica en casa hasta sets en directo con Stems"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1262,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño de búfer (Buffer Size) recomendado para pinchar sin chasquidos ni retardo perceptible se sitúa entre 128 y 256 samples (equivalente a 2,9–5,8 ms a 44,1 kHz). Si haces scratch o cueing rápido, apunta a 128 samples; si activas separación de Stems en tiempo real o usas un portátil modesto, sube a 256 o 512 samples para dar margen a la CPU.",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Estabilidad USB-C Plug & Play",
+      "bestFor": "DJs que buscan una controladora con drivers ASIO/CoreAudio ligeros para Rekordbox y Serato",
+      "priceRange": "299 - 329 € / $299 - $319",
+      "keySpecs": [
+        "Interfaz de audio USB 24 bits / 44,1 kHz y 48 kHz nativa",
+        "Compatible con CoreAudio sin drivers en macOS y driver ASIO oficial en Windows",
+        "Puerto USB-C independiente para datos y alimentación externa PD",
+        "Desbloqueo por hardware de Rekordbox Performance y Serato DJ Lite"
+      ],
+      "pros": [
+        "Drivers muy estables que mantienen 128–256 samples sin picos de CPU innecesarios",
+        "Doble toma USB-C para separar alimentación y transmisión de audio digital"
+      ],
+      "cons": [
+        "No incluye salidas balanceadas XLR para tiradas largas en eventos grandes"
+      ],
+      "analysis": "A la hora de lograr una latencia baja sin microcortes, la calidad del controlador USB de la mesa importa tanto como el procesador del ordenador. La Pioneer DJ DDJ-FLX4 destaca en su gama porque utiliza una interfaz de audio USB Class Compliant muy depurada en macOS CoreAudio y un driver ASIO dedicado en Windows que responde con solidez en valores de 128 a 256 samples. Incluso al activar Stems básicos en Rekordbox o Serato, la comunicación USB mantiene un flujo constante si conectas un cargador USB-C independiente en su toma de alimentación dedicada.",
+      "queryES": "Pioneer DJ DDJ-FLX4",
+      "queryUS": "Pioneer DJ DDJ-FLX4"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-buffer-size-latencia",
+      "heading": "1. Qué es el Buffer Size y por qué provoca chasquidos o retardo",
+      "level": 2,
+      "paragraphs": [
+        "El Buffer Size (tamaño de búfer), medido en muestras o samples, define el bloque de audio temporal que el procesador de tu ordenador reserva para calcular efectos, ecualización, cambio de tono (Master Tempo) y mezcla antes de enviarlo a la tarjeta de sonido de la controladora. Es un equilibrio constante entre velocidad de respuesta y estabilidad.",
+        "Cuando el búfer es muy pequeño (por ejemplo, 32 o 64 samples), el sistema entrega el audio casi al instante, pero exige a la CPU procesar paquetes diminutos a toda velocidad. Si un proceso en segundo plano interrumpe al procesador aunque sea medio milisegundo, el búfer se vacía (buffer underrun) y escuchas un chasquido metálico, un clic o un corte seco en la pista."
+      ],
+      "bullets": [
+        "Latencia demasiado baja: respuesta inmediata del jog wheel, pero riesgo alto de crujidos y distorsión robótica.",
+        "Latencia demasiado alta (1024 o 2048 samples): audio limpio sin cortes, pero notas un retraso molesto entre pulsar Play o soltar el plato y oír el sonido."
+      ]
+    },
+    {
+      "id": "como-calcular-latencia-en-milisegundos",
+      "heading": "2. Tabla de conversión: de samples a milisegundos según frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de programas de DJ trabajan por defecto a 44,1 kHz (el estándar de CD y archivos MP3/WAV habituales) o a 48 kHz. Para saber cuántos milisegundos de latencia añade realmente tu ajuste de búfer, basta con dividir el número de samples entre la frecuencia de muestreo en kilohercios. Ten en cuenta que la latencia total de ida y vuelta (Round-Trip Latency) incluye además un pequeño margen de los conversores y del bus USB."
+      ],
+      "table": {
+        "caption": "Relación entre Buffer Size, latencia aproximada y uso recomendado en cabina",
+        "headers": [
+          "Buffer Size (Samples)",
+          "Latencia base (44,1 kHz)",
+          "Latencia base (48 kHz)",
+          "Carga de CPU",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "64 samples",
+            "1,45 ms",
+            "1,33 ms",
+            "Muy alta",
+            "Solo scratch extremo en ordenadores muy potentes"
+          ],
+          [
+            "128 samples",
+            "2,90 ms",
+            "2,67 ms",
+            "Media-alta",
+            "Estándar ideal para mezcla rápida, cueing y DVS"
+          ],
+          [
+            "256 samples",
+            "5,80 ms",
+            "5,33 ms",
+            "Equilibrada",
+            "Punto dulce para sesiones largas, efectos y Stems ligeros"
+          ],
+          [
+            "512 samples",
+            "11,61 ms",
+            "10,67 ms",
+            "Baja",
+            "Portátiles antiguos, uso intensivo de Stems o eventos largos"
+          ],
+          [
+            "1024 samples",
+            "23,22 ms",
+            "21,33 ms",
+            "Muy baja",
+            "Emergencias por saturación de CPU (retardo perceptible al tacto)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "asio-windows-vs-coreaudio-macos",
+      "heading": "3. Windows (ASIO) frente a macOS (CoreAudio): cómo configurarlos bien",
+      "level": 2,
+      "paragraphs": [
+        "En macOS, el sistema operativo gestiona el audio a través de CoreAudio, una arquitectura nativa de baja latencia que rara vez requiere instalar controladores externos para controladoras USB Class Compliant. Dentro de Rekordbox, Serato o Traktor, basta con seleccionar tu mesa en la pestaña de Audio y mover el deslizador de tamaño de búfer directamente desde el software.",
+        "En Windows, el escenario cambia por completo. Los controladores genéricos de sistema (WASAPI o DirectSound) añaden demasiada latencia y mezclan sonidos de notificaciones con tu sesión. Por eso es obligatorio instalar el driver ASIO oficial del fabricante de tu controladora o mesa. Una vez instalado, selecciona siempre la opción ASIO dentro de tu software de DJ y abre el panel de control propio del driver para fijar el Buffer Size."
+      ],
+      "callout": {
+        "label": "Error frecuente en Windows",
+        "text": "Si el deslizador de Buffer Size aparece bloqueado dentro de Rekordbox o Serato en Windows, no es un fallo del programa: debes pulsar el botón de configuración del driver ASIO para abrir la ventana externa del fabricante y cambiar ahí los samples."
+      }
+    },
+    {
+      "id": "impacto-stems-y-frecuencia-muestreo",
+      "heading": "4. Cómo afectan los Stems y la frecuencia de muestreo al búfer",
+      "level": 2,
+      "paragraphs": [
+        "La separación de pistas en Stems (aislar voces, batería, bajo y melodía en tiempo real) multiplica la carga sobre el procesador y la memoria RAM respecto a una mezcla convencional de dos canales. Si tu portátil funcionaba perfecto a 128 samples mezclando archivos MP3 o FLAC normales, es habitual que empiece a chisporrotear en cuanto analizas o activas Stems en dos decks simultáneos.",
+        "Otro ajuste que dispara el consumo sin aportar mejoras audibles en una pista de baile es subir la frecuencia de muestreo a 96 kHz. Trabajar a 96 kHz obliga al ordenador a procesar más del doble de datos por segundo que a 44,1 kHz. Mantén el proyecto a 44,1 kHz (o 48 kHz si haces streaming de vídeo simultáneo) y reserva el margen del procesador para unos 256 samples estables."
+      ]
+    },
+    {
+      "id": "protocolo-prueba-antes-de-sesion",
+      "heading": "5. Protocolo rápido de prueba antes de pinchar en directo",
+      "level": 2,
+      "paragraphs": [
+        "Nunca estrenes un ajuste de latencia delante del público. Antes de salir de casa o durante la prueba de sonido, carga cuatro pistas simultáneas (o dos pistas con Stems activos), activa el Master Tempo en ambos decks, dispara varios Hot Cues seguidos y aplica un efecto de eco o filtro mientras mueves el jog wheel rápidamente. Observa el medidor de carga de CPU del software.",
+        "Si en algún momento escuchas un ligero clic o la barra de CPU supera el 70 % con picos rojos, sube un escalón el Buffer Size (de 128 a 256, o de 256 a 512) y repite la prueba durante cinco minutos seguidos. Es preferible tener 11 milisegundos de latencia completamente limpios que arriesgar un corte de audio en mitad de una transición."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la latencia máxima antes de que un DJ note retardo al mezclar?",
+      "answer": "La mayoría de DJs no perciben retardo molesto por debajo de los 10 milisegundos totales (alrededor de 256 samples). A partir de 15 a 20 milisegundos (512–1024 samples), quienes hacen scratch rápido o lanzan Hot Cues rítmicos empiezan a notar una ligera sensación de goma entre la mano y el altavoz."
+    },
+    {
+      "question": "¿Debo usar ASIO4ALL si mi controladora tiene driver ASIO oficial?",
+      "answer": "No. ASIO4ALL es un puente genérico pensado para tarjetas de sonido integradas que carecen de soporte ASIO nativo. Si tu controladora Pioneer DJ, Denon, Numark, Allen & Heath o Hercules ofrece un driver ASIO oficial en su web, úsalo siempre porque gestiona mucho mejor las interrupciones USB."
+    },
+    {
+      "question": "¿Subir el Buffer Size empeora la calidad del sonido?",
+      "answer": "En absoluto. El Buffer Size no comprime el audio ni recorta frecuencias; únicamente modifica el tamaño del paquete de memoria temporal antes de enviarlo a los altavoces. Un búfer más grande suena exactamente igual de nítido, pero con unos milisegundos extra de margen frente a cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": 173,
+  "slug": "como-usar-filtros-paso-alto-hpf-y-paso-bajo-lpf",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mezcladoras-audio-conexiones",
+  "title": "Cómo Usar los Filtros HPF y LPF y la Resonancia sin Vaciar la Pista",
+  "metaDescription": "Domina el barrido de filtro en subidas, cortes de tensión y salidas limpias evitando picos agudos molestos con demasiada resonancia.",
+  "primaryKeyword": "filtros paso alto hpf paso bajo lpf dj",
+  "secondaryKeywords": [
+    "filtros paso alto hpf paso bajo lpf dj guia",
+    "filtros paso alto hpf paso bajo lpf dj paso a paso",
+    "filtros paso alto hpf paso bajo lpf dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver filtros paso alto hpf paso bajo lpf dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Allen & Heath Xone:23",
+    "Pioneer DJ DJM-250MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Técnica de Filtros HPF, LPF y Resonancia",
+    "connectivity": "Filtro bipolar por canal (Color FX) o VCF asignable",
+    "softwareOrFormat": "Mesas analógicas, digitales y controladoras",
+    "idealVenue": "Clubs, sesiones de house/techno/urbano y cabinas de práctica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El filtro paso alto (HPF, girar a la derecha) deja pasar solo los agudos eliminando graves para crear tensión en subidas o sacar temas suavemente, mientras el filtro paso bajo (LPF, girar a la izquierda) deja pasar solo los graves apagando los brillos para crear una sensación subacuática. Mantén la resonancia (Resonance) entre el 15 % y el 35 % para dar carácter al barrido sin generar pitidos estridentes en la frecuencia de corte.",
+  "products": [
+    {
+      "name": "Allen & Heath Xone:23",
+      "badge": "Filtro Analógico VCF Referencia",
+      "bestFor": "DJs que quieren experimentar la calidez real de un filtro analógico con control físico de resonancia",
+      "priceRange": "349 - 389 € / $399",
+      "keySpecs": [
+        "Filtro VCF analógico con modos HPF y LPF seleccionables y botones de activación por canal",
+        "Control dedicado de frecuencia de corte (20 Hz – 20 kHz) y perilla de resonancia (Mild a Wild)",
+        "Arquitectura 2+2 canales analógicos con EQ de 3 bandas Full Kill",
+        "Salidas XLR balanceadas y bucle Send/Return para efectos externos"
+      ],
+      "pros": [
+        "La resonancia analógica añade armónicos cálidos sin sonar digital ni agresiva al oído",
+        "Permite asignar el filtro a un canal u otro con un clic manteniendo el barrido preparado"
+      ],
+      "cons": [
+        "Solo hay un filtro VCF compartido para los canales (no una perilla bipolar independiente por canal)"
+      ],
+      "analysis": "El filtro VCF de la Allen & Heath Xone:23 es la mejor escuela para entender qué hace exactamente un filtro. Al separar el selector HPF/LPF, la frecuencia de corte y el control de resonancia, aprendes enseguida cómo cambia la energía de la pista según cuánto énfasis añadas justo en el punto de corte.",
+      "queryES": "Allen Heath Xone 23",
+      "queryUS": "Allen Heath Xone:23"
+    },
+    {
+      "name": "Pioneer DJ DJM-250MK2",
+      "badge": "Filtro Bipolar Estilo Club",
+      "bestFor": "Quienes practican en casa para saltar a cabinas Pioneer DJM-900NXS2 o DJM-A9",
+      "priceRange": "349 - 379 € / $369",
+      "keySpecs": [
+        "Filtro Sound Color FX bipolar independiente en cada canal (LPF izquierda / HPF derecha)",
+        "Perilla Parameter dedicada en el centro para ajustar la resonancia del filtro",
+        "Tarjeta de sonido integrada con desbloqueo de Rekordbox DVS",
+        "Crossfader Magvel sin contacto de alta durabilidad"
+      ],
+      "pros": [
+        "Misma ergonomía de filtro rápido por canal que las mesas estándar de discoteca",
+        "Permite regular la resonancia global con la perilla Parameter para evitar picos agudos"
+      ],
+      "cons": [
+        "No incluye efectos Beat FX digitales (Echo, Reverb) integrados en la mesa"
+      ],
+      "analysis": "La Pioneer DJ DJM-250MK2 replica el comportamiento exacto del filtro bipolar de las mesas de club Pioneer. Su gran ventaja frente a muchas controladoras económicas es incluir la perilla física Parameter para domar la resonancia antes de lanzar el barrido.",
+      "queryES": "Pioneer DJ DJM 250MK2",
+      "queryUS": "Pioneer DJ DJM-250MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-practica-hpf-y-lpf",
+      "heading": "1. Qué hace realmente un filtro HPF frente a un LPF",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de mesas y controladoras modernas, la perilla de filtro de cada canal es bipolar y descansa en el centro (12 en punto, filtro desactivado). Si la giras hacia la derecha activas el filtro paso alto (HPF, High-Pass Filter): el circuito recorta progresivamente las frecuencias graves y medias-graves, dejando pasar únicamente lo que está por encima del punto de corte.",
+        "Si la giras hacia la izquierda activas el filtro paso bajo (LPF, Low-Pass Filter): ocurre lo inverso, se atenúan los agudos y los medios-altos, dejando pasar solo los graves y subgraves. El oído percibe el HPF como una sensación de ligereza, tensión ascendente o lejanía, mientras el LPF suena cálido, profundo y contenido, como si escucharas la música desde fuera de la sala."
+      ],
+      "bullets": [
+        "HPF (derecha): ideal para limpiar bombos en entradas, crear tensión antes de un drop y sacar temas suavemente.",
+        "LPF (izquierda): ideal para suavizar vocales estridentes, crear intros oscuras y acompañar cambios de género.",
+        "Nunca olvides devolver la perilla exactamente al centro (clic mecánico) tras soltar la transición."
+      ]
+    },
+    {
+      "id": "el-peligro-de-la-resonancia-excesiva",
+      "heading": "2. El papel de la resonancia (Q): por qué a veces suena un pitido molesto",
+      "level": 2,
+      "paragraphs": [
+        "Cerca del punto donde el filtro empieza a cortar frecuencias, existe un parámetro llamado resonancia (Resonance o Q). La resonancia crea un pequeño pico de ganancia justo en esa frecuencia límite antes de que el sonido caiga. Con un ajuste moderado (entre las 9 y las 11 en punto), ese pico le da un carácter musical y sintético muy atractivo al barrido.",
+        "El problema surge cuando el DJ sube la resonancia al 70 % o al 100 % (muy típico en mesas de club donde alguien la dejó al máximo). Al barrer un HPF hacia los 3 o 5 kHz con resonancia extrema, el pico de ganancia genera un silbido agudo penetrante que hace daño al oído del público y puede disparar el limitador de los tweeters."
+      ],
+      "callout": {
+        "label": "Regla de seguridad antes de empezar tu set",
+        "text": "Al llegar a cualquier cabina de club o encender tu software (Rekordbox, Serato, Traktor), comprueba siempre dónde está la perilla de Resonance / Parameter del filtro. Déjala por defecto entre el 15 % y el 30 % para tener barridos con cuerpo sin riesgo de pitidos."
+      }
+    },
+    {
+      "id": "como-no-vaciar-la-pista-al-filtrar",
+      "heading": "3. Cómo aplicar HPF y LPF sin dejar la pista de baile sin energía",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual con el filtro paso alto es aplicarlo demasiado tiempo o demasiado lejos sobre el único tema que está sonando en la pista. Si giras el HPF hasta las 3 en punto durante ocho compases sin tener otro bombo sonando en otro canal, eliminas por completo el peso subgrave y la gente deja de bailar porque pierde la referencia rítmica.",
+        "Para evitar vaciar la pista, usa el HPF largo en tres contextos seguros: sobre el tema entrante (mientras el tema actual conserva sus graves), durante los últimos 4 u 8 tiempos antes de un drop para multiplicar el impacto cuando devuelves los graves al centro, o acompañado de un ligero toque de Echo/Reverb que rellene el hueco mientras retiras el tema saliente."
+      ]
+    },
+    {
+      "id": "tabla-aplicaciones-creativas-filtros",
+      "heading": "4. Cuatro usos prácticos de los filtros en mezcla real",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume los movimientos más efectivos con HPF y LPF según el momento de la transición y el estilo musical."
+      ],
+      "table": {
+        "caption": "Guía rápida de aplicación de filtros HPF y LPF en cabina DJ",
+        "headers": [
+          "Técnica",
+          "Tipo de filtro y giro",
+          "Duración ideal",
+          "Efecto en la pista"
+        ],
+        "rows": [
+          [
+            "Entrada limpia sin choque de bajos",
+            "HPF a las 13h–14h en canal entrante",
+            "16 a 32 tiempos",
+            "Entran percusiones y melodía sin doblar bombos"
+          ],
+          [
+            "Subida de tensión antes del drop",
+            "HPF progresivo de 12h a 14:30h y vuelta rápida a 12h",
+            "4 u 8 tiempos",
+            "El regreso del subgrave golpea con el doble de fuerza"
+          ],
+          [
+            "Salida suave tras la mezcla",
+            "HPF suave a 13h mientras bajas fader",
+            "8 a 16 tiempos",
+            "El tema saliente se disuelve en el aire sin cortes"
+          ],
+          [
+            "Transición oscura / cambio de BPM",
+            "LPF de 12h hacia 9h en tema saliente",
+            "4 u 8 tiempos",
+            "Apaga los brillos dejando un pulso grave envolvente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-filtro-y-ecualizador",
+      "heading": "5. Cuándo usar el filtro frente al ecualizador tradicional de 3 bandas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tanto el ecualizador Low como el filtro HPF pueden quitar graves, trabajan de forma distinta. El ecualizador de graves actúa sobre una banda fija (normalmente por debajo de 200–300 Hz) y deja intacto todo el rango medio y agudo; es la herramienta perfecta para intercambiar bajos limpiamente sin alterar el timbre de las voces o sintetizadores.",
+        "El filtro HPF, en cambio, es dinámico: conforme giras la perilla hacia la derecha, la frecuencia de corte va barriendo desde los 20 Hz hasta los 2.000 Hz o más, produciendo un cambio de color evidente y cinematográfico. Combina ambos: usa la EQ para mezclas transparentes donde no quieras que se note la mano del DJ, y usa los filtros cuando busques un movimiento expresivo y audible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué al girar la perilla de filtro de mi controladora suena más fuerte justo antes de cortarse?",
+      "answer": "Eso se debe a la resonancia (Q), que añade un realce de volumen justo en la frecuencia de corte. Si te resulta molesto, entra en los ajustes de tu software (Rekordbox o Serato) o gira la perilla Resonance/Parameter de tu mesa hacia la izquierda."
+    },
+    {
+      "question": "¿Puedo usar el filtro HPF en lugar de bajar el potenciómetro de graves (Low) al mezclar?",
+      "answer": "Puedes hacerlo para entradas rápidas de 8 o 16 tiempos, pero ten en cuenta que el HPF también adelgaza los medios-graves y da un sonido más fino. Para mezclas largas de 32 o 64 tiempos en house y techno, bajar el potenciómetro Low sigue sonando más natural."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un filtro de 2 polos (12 dB/oct) y uno de 4 polos (24 dB/oct)?",
+      "answer": "Indica la pendiente de corte: un filtro de 12 dB/octava atenúa de forma más suave y gradual (ideal para mezclas sutiles), mientras uno de 24 dB/octava corta de manera mucho más drástica y marcada, muy típico en efectos creativos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-de-mezclas-dj",
+    "allen-heath-xone-96-analisis",
+    "pioneer-djm-250mk2-analisis",
+    "mezcladoras-dj-2-canales-casa-dvs"
+  ]
+}

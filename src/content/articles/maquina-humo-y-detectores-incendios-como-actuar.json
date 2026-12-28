@@ -1,0 +1,173 @@
+{
+  "id": 208,
+  "slug": "maquina-humo-y-detectores-incendios-como-actuar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Máquinas de Humo y Detectores de Incendios en Salones: Cómo Evitar Sustos",
+  "metaDescription": "Diferencia entre sensores térmicos y ópticos, por qué preguntar siempre al responsable del recinto y alternativas cuando no se permite humo.",
+  "primaryKeyword": "maquina humo detectores incendios eventos",
+  "secondaryKeywords": [
+    "maquina humo detectores incendios eventos guia",
+    "maquina humo detectores incendios eventos paso a paso",
+    "maquina humo detectores incendios eventos dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver maquina humo detectores incendios eventos en cabina DJ.",
+  "amazonBrandsModels": [
+    "Chauvet DJ Hurricane 700"
+  ],
+  "gearSpecBadge": {
+    "category": "Seguridad y Efectos Atmosféricos en Eventos",
+    "connectivity": "Detectores ópticos/fotoeléctricos vs Detectores térmicos",
+    "softwareOrFormat": "Humo denso (Fog), Neblina fina (Haze) y Hielo seco (CO2)",
+    "idealVenue": "Hoteles, salones de bodas, fincas cerradas y discotecas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1265,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las máquinas de humo convencionales (fog) y las de neblina (haze) disparan con mucha facilidad los detectores de incendios ópticos o fotoeléctricos presentes en la mayoría de hoteles y salones modernos, ya que sus partículas en suspensión dispersan el haz infrarrojo igual que el humo de un fuego real. Pregunta siempre por escrito al responsable del recinto antes de enchufarla y nunca tapes o manipules un sensor.",
+  "products": [
+    {
+      "name": "Chauvet DJ Hurricane 700 Máquina de Humo Compacta",
+      "badge": "Humo Ligero Controlado",
+      "bestFor": "Salones autorizados, carpas ventiladas y fiestas privadas donde quieres resaltar haces LED o láser con ráfagas cortas",
+      "priceRange": "55 - 70 € / $59 - $75",
+      "keySpecs": [
+        "Calentador de 470 W con tiempo de calentamiento rápido de 2,5 minutos",
+        "Salida de 1.500 cfm (pies cúbicos por minuto) ideal para espacios pequeños y medianos sin saturar",
+        "Depósito de 0,6 litros con indicador LED de nivel y mando a distancia con cable incluido",
+        "Compatible exclusivamente con líquido de humo a base de agua no tóxico y sin residuos aceitosos"
+      ],
+      "pros": [
+        "Caudal moderado y fácil de dosificar mediante ráfagas breves de 2 segundos",
+        "Muy ligera (1,8 kg) y compacta para transportar en cualquier maleta de iluminación"
+      ],
+      "cons": [
+        "Al ser humo estándar (fog) de base agua, si la usas en techo bajo con detector óptico saltará igual que una grande"
+      ],
+      "analysis": "La Chauvet DJ Hurricane 700 es una máquina fiable y económica para eventos donde el recinto sí autoriza el uso de humo atmosférico. Su caudal contenido de 1.500 cfm evita convertir la pista en una nube opaca en tres segundos, permitiendo lanzar pequeños disparos de un segundo solo para dar volumen a las cabezas móviles o focos LED sin molestar a los invitados.",
+      "queryES": "Chauvet DJ Hurricane 700",
+      "queryUS": "Chauvet DJ Hurricane 700"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-saltan-detectores-opticos-con-humo-dj",
+      "heading": "1. Por qué las máquinas de humo activan las alarmas de incendio (aunque sea vapor)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos DJs piensan erróneamente que, como el líquido de las máquinas de humo modernas es a base de agua y glicol (sin combustión ni calor real), los detectores del techo no deberían activarse. Sin embargo, la inmensa mayoría de edificios públicos, hoteles y salones de bodas utilizan detectores ópticos (fotoeléctricos).",
+        "En el interior de un detector óptico hay un pequeño emisor de luz infrarroja y un receptor colocado en ángulo. Cuando el aire está limpio, el haz pasa de largo y no llega al receptor. En el momento en que la nube de glicerina y agua sube hacia el techo y entra en la cámara del sensor, las microgotas dispersan la luz hacia el receptor y la centralita interpreta exactamente lo mismo que si hubiera un incendio, disparando las sirenas de evacuación o llamando automáticamente a los bomberos."
+      ],
+      "bullets": [
+        "El humo ascendente tarda entre 15 y 45 segundos en llegar al techo y activar la alarma.",
+        "En hoteles conectados a centralita de bomberos, una falsa alarma puede conllevar sanciones económicas muy elevadas."
+      ]
+    },
+    {
+      "id": "tabla-tipos-detectores-y-maquinas",
+      "heading": "2. Tipos de detectores de incendios y su reacción frente a humo, haze y hielo seco",
+      "level": 2,
+      "paragraphs": [
+        "Antes de montar tus luces, conviene saber distinguir qué tecnología hay instalada en el techo del salón y cómo responde ante cada tipo de efecto atmosférico."
+      ],
+      "table": {
+        "caption": "Comportamiento de los distintos sensores frente a efectos atmosféricos DJ",
+        "headers": [
+          "Tipo de detector / efecto",
+          "Cómo funciona",
+          "¿Salta con máquina de humo (Fog)?",
+          "¿Salta con Fazer / Hazer o Hielo Seco?"
+        ],
+        "rows": [
+          [
+            "Detector Óptico (Fotoeléctrico)",
+            "Mide dispersión de luz por partículas en aire",
+            "SÍ, casi siempre (muy sensible)",
+            "Hazer: SÍ si hay concentración. Hielo seco: NO suele subir al techo"
+          ],
+          [
+            "Detector Iónico",
+            "Mide alteración eléctrica por partículas microscópicas",
+            "SÍ, con facilidad",
+            "Hazer: SÍ en ráfagas continuas"
+          ],
+          [
+            "Detector Térmico (Termovelocimétrico)",
+            "Solo salta por subida brusca de temperatura (> 57 °C)",
+            "NO (el humo DJ sale templado y se enfría rápido)",
+            "NO (seguro para humo y haze)"
+          ],
+          [
+            "Hielo Seco / Humo Bajo (Low Fog)",
+            "Enfría el humo para que se quede a ras de suelo",
+            "N/A",
+            "Bajo riesgo si se usa en pistas amplias lejos de rejillas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-antes-de-cada-evento",
+      "heading": "3. Protocolo obligatorio antes de encender la máquina en un salón",
+      "level": 2,
+      "paragraphs": [
+        "La regla número uno es no dar nada por supuesto ni probar a ver qué pasa durante la prueba de sonido. Habla siempre con el metre, el coordinador del hotel o el encargado de mantenimiento antes de descargar la máquina del coche. Muchos recintos disponen de un sistema sectorizado que permite al técnico del edificio anular temporalmente los sensores ópticos de la zona de baile dejando activos los detectores térmicos o los de pasillos y cocinas.",
+        "Si el responsable del lugar te confirma que no es posible desconectar la zona o que está prohibido por normativa del seguro del edificio, acepta el no sin discutir y deja la máquina guardada en el coche. Ningún efecto de luz compensa evacuar una boda entera a medianoche."
+      ],
+      "callout": {
+        "label": "Prohibición absoluta: nunca tapes los detectores",
+        "text": "Jamás coloques bolsas de plástico, vasos desechables o cinta americana tapando los detectores del techo. Es ilegal en la mayoría de normativas contra incendios, anula la cobertura del seguro del evento ante cualquier accidente real y suele quedar registrado como fallo o sabotaje en la centralita."
+      }
+    },
+    {
+      "id": "alternativas-cuando-esta-prohibido-el-humo",
+      "heading": "4. Alternativas visuales cuando el recinto prohíbe máquinas de humo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una cabeza móvil o un láser pierden parte de su haz aéreo sin humo en la sala, tu iluminación puede lucir espectacular cambiando el enfoque. En lugar de proyectar haces estrechos al vacío, apuesta por bañadores LED (Wash / Focos PAR RGBW) apuntando hacia paredes, columnas, cortinas o el techo para teñir de color toda la arquitectura del salón.",
+        "Para el momento especial del primer baile en bodas, las máquinas de chispas frías (Cold Spark, si el recinto las autoriza) o el humo bajo con hielo seco real (CO2 sólido en agua caliente, que se disipa a menos de 40 cm del suelo sin elevarse hacia el techo) ofrecen un impacto visual enorme sin disparar los sensores ópticos superiores."
+      ],
+      "bullets": [
+        "Usa focos PAR LED inalámbricos (uplighting) en las esquinas para crear atmósfera sin depender del humo.",
+        "Proyecta gobos de tus cabezas móviles directamente sobre la pista de baile o sobre la pared trasera."
+      ]
+    },
+    {
+      "id": "que-hacer-si-salta-la-alarma-por-accidente",
+      "heading": "5. Qué hacer de inmediato si la alarma empieza a sonar",
+      "level": 2,
+      "paragraphs": [
+        "Si a pesar de las precauciones una ráfaga alcanza un sensor no avisado y suena la sirena, apaga o desconecta la máquina de humo al instante y baja el volumen de la música para que el personal del salón pueda comunicarse con claridad. Abre puertas exteriores o ventanas cercanas a la cabina para ventilar rápidamente la nube superior —sin dirigir ventiladores directamente hacia el techo si eso empuja el humo hacia otros sensores— y avisa enseguida al responsable del edificio para que confirme la falsa alarma en el panel antes de que acudan los servicios de emergencia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las máquinas de neblina fina (Hazer) también hacen saltar los detectores de incendios?",
+      "answer": "Sí. Aunque la neblina de un hazer es casi invisible comparada con una nube densa de humo fog, sigue estando formada por microgotas en suspensión que dispersan el haz infrarrojo de los sensores ópticos si se acumulan cerca del techo."
+    },
+    {
+      "question": "¿Una máquina de humo bajo con hielo o agua hace saltar las alarmas?",
+      "answer": "Las máquinas de humo bajo de verdad con hielo seco (CO2) o nitrógeno mantienen el vapor frío pegado al suelo (por debajo de la cintura) y se disipan antes de subir al techo, por lo que rara vez activan detectores altos. En cambio, las máquinas económicas de hielo normal mezclado con líquido de humo estándar sí acaban dejando escapar algo de humo caliente hacia arriba."
+    },
+    {
+      "question": "¿Dónde suele estar permitido usar máquina de humo sin restricciones?",
+      "answer": "En discotecas con detectores térmicos configurados para ello, carpas abiertas o semiabiertas en jardines, eventos al aire libre y salones privados donde el personal técnico desconecta por escrito la zona óptica de la pista durante el horario de barra libre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ]
+}

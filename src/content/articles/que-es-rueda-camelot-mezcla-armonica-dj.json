@@ -1,0 +1,220 @@
+{
+  "id": 59,
+  "slug": "que-es-rueda-camelot-mezcla-armonica-dj",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cabina-streaming-software",
+  "title": "Qué Es la Rueda Camelot y Cómo Hacer Mezcla Armónica Paso a Paso",
+  "metaDescription": "Tabla completa de códigos 1A–12B, saltos de energía (+1, -1, +2, cambio A/B) y cómo evitar disonancias vocales en tus transiciones.",
+  "primaryKeyword": "rueda camelot mezcla armonica dj",
+  "secondaryKeywords": [
+    "rueda camelot mezcla armonica dj guia",
+    "rueda camelot mezcla armonica dj paso a paso",
+    "rueda camelot mezcla armonica dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver rueda camelot mezcla armonica dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ DDJ-FLX4"
+  ],
+  "gearSpecBadge": {
+    "category": "Teoría Musical Aplicada y Mezcla Armónica",
+    "connectivity": "Key Lock / Master Tempo + Key Sync",
+    "softwareOrFormat": "Notación Alfanumérica 1A–12B (Equivalente al Círculo de Quintas)",
+    "idealVenue": "Sesiones de Progressive, Melodic Techno, House, Pop y Mashups"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Rueda Camelot es un sistema visual basado en el círculo de quintas que traduce las 24 tonalidades musicales a códigos simples del 1 al 12 acompañados de las letras A (menor) y B (mayor). Para lograr una mezcla armónica limpia sin choques entre melodías o voces, pasa de una canción a otra manteniendo el mismo código, sumando o restando 1 número (ej. 8A a 9A o 7A) o cambiando entre A y B del mismo número (8A a 8B).",
+  "products": [
+    {
+      "name": "Pioneer DJ DDJ-FLX4",
+      "badge": "Controladora con Key Lock y Visualización Camelot",
+      "bestFor": "Practicar mezcla armónica manteniendo la tonalidad intacta al variar el BPM",
+      "priceRange": "295 - 329 € / $299 - $319",
+      "keySpecs": [
+        "Activación directa de Master Tempo (Key Lock) para evitar que la voz se vuelva aguda o grave al mover el pitch",
+        "Visualización directa de códigos Camelot (Alfanumérico) en Rekordbox y Serato",
+        "Funciones Smart Fader y compatibilidad con Key Shift por software"
+      ],
+      "pros": [
+        "Permite ordenar tus listas por columna Key en código Camelot al instante",
+        "Facilita transiciones largas melódicas sin disonancias en graves ni sintetizadores"
+      ],
+      "cons": [
+        "Los botones físicos de Key Shift directo están reservados a gamas superiores o se mapean en los pads"
+      ],
+      "analysis": "Para aplicar la Rueda Camelot de verdad en tus sesiones necesitas dos herramientas: una biblioteca analizada en notación alfanumérica (1A–12B) y la función Master Tempo / Key Lock activada en tu equipo. Con la Pioneer DJ DDJ-FLX4 y Rekordbox puedes configurar el software para que muestre los códigos Camelot junto a cada pista y bloquee el tono original aunque subas o bajes el BPM varios puntos.",
+      "queryES": "Pioneer DJ DDJ-FLX4 controladora",
+      "queryUS": "Pioneer DJ DDJ-FLX4 controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existe-la-rueda-camelot",
+      "heading": "1. Por qué se inventó la Rueda Camelot (y qué evita en cabina)",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando dos canciones están perfectamente cuadradas al mismo BPM, pueden sonar terribles juntas si sus melodías, líneas de bajo o vocales están en tonalidades incompatibles. Ese choque estridente se conoce como disonancia armónica y arruina al instante la magia de una transición larga en géneros como el melodic techno, el progressive house o el pop.",
+        "La Rueda Camelot, popularizada por el software Mixed In Key, resuelve este problema sin obligarte a estudiar solfeo. Sustituye nombres complejos como La menor, Fa sostenido menor o Mi bemol mayor por un reloj de doce horas fácil de recordar en medio de una cabina oscura: del 1 al 12, con la letra A para acordes menores (habituales en electrónica más oscura o emotiva) y la letra B para acordes mayores (más luminosos o alegres)."
+      ],
+      "table": {
+        "caption": "Tabla completa de equivalencias de la Rueda Camelot (1A–12B)",
+        "headers": [
+          "Código Menor (A)",
+          "Tonalidad Musical (A)",
+          "Código Mayor (B)",
+          "Tonalidad Musical (B)"
+        ],
+        "rows": [
+          [
+            "1A",
+            "La♭ menor (A♭m)",
+            "1B",
+            "Si mayor (B)"
+          ],
+          [
+            "2A",
+            "Mi♭ menor (E♭m)",
+            "2B",
+            "Fa♯ mayor (F♯)"
+          ],
+          [
+            "3A",
+            "Si♭ menor (B♭m)",
+            "3B",
+            "Re♭ mayor (D♭)"
+          ],
+          [
+            "4A",
+            "Fa menor (Fm)",
+            "4B",
+            "La♭ mayor (A♭)"
+          ],
+          [
+            "5A",
+            "Do menor (Cm)",
+            "5B",
+            "Mi♭ mayor (E♭)"
+          ],
+          [
+            "6A",
+            "Sol menor (Gm)",
+            "6B",
+            "Si♭ mayor (B♭)"
+          ],
+          [
+            "7A",
+            "Re menor (Dm)",
+            "7B",
+            "Fa mayor (F)"
+          ],
+          [
+            "8A",
+            "La menor (Am)",
+            "8B",
+            "Do mayor (C)"
+          ],
+          [
+            "9A",
+            "Mi menor (Em)",
+            "9B",
+            "Sol mayor (G)"
+          ],
+          [
+            "10A",
+            "Si menor (Bm)",
+            "10B",
+            "Re mayor (D)"
+          ],
+          [
+            "11A",
+            "Fa♯ menor (F♯m)",
+            "11B",
+            "La mayor (A)"
+          ],
+          [
+            "12A",
+            "Re♭ menor (D♭m)",
+            "12B",
+            "Mi mayor (E)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "movimientos-basicos-compatibles",
+      "heading": "2. Los cuatro movimientos básicos que siempre suenan bien",
+      "level": 2,
+      "paragraphs": [
+        "Imagina que estás reproduciendo un tema en 8A (La menor). Para mantener una transición suave y musical sin choques armónicos, tienes cuatro salidas inmediatas alrededor de tu posición en el reloj. La más obvia es quedarte en el mismo código (8A -> 8A): las notas coinciden al 100 % y puedes superponer vocales sobre bases instrumentales durante dos minutos si quieres.",
+        "Las otras tres rutas consisten en moverte un paso en el reloj: subir un número (8A -> 9A) aporta una sensación sutil de elevación y apertura; bajar un número (8A -> 7A) relaja ligeramente la tensión o profundiza el ambiente; y cambiar de anillo manteniendo el número (8A -> 8B) pasa de menor a su relativo mayor, iluminando la pista de baile sin disonancias."
+      ],
+      "bullets": [
+        "Mismo código (8A -> 8A): compatibilidad total, ideal para mashups en directo.",
+        "Subir +1 hora (8A -> 9A): transición limpia con ligero empuje de energía.",
+        "Bajar -1 hora (8A -> 7A): transición suave para bajar intensidad o profundizar.",
+        "Cambio de letra (8A -> 8B): mismo grupo de notas cambiando de humor oscuro (A) a alegre (B)."
+      ]
+    },
+    {
+      "id": "saltos-de-energia-avanzados",
+      "heading": "3. Saltos avanzados de energía: +2, +7 y cambios diagonales",
+      "level": 2,
+      "paragraphs": [
+        "Si pasas toda la noche moviéndote solo de uno en uno, la sesión puede volverse predecible. Cuando quieres provocar un subidón notable en la pista (un Energy Boost), existe un truco infalible: saltar +2 horas hacia adelante en la rueda (por ejemplo, de 8A a 10A) o +7 horas (de 8A a 3A).",
+        "Un salto de +2 equivale a subir un tono completo (dos semitonos) respecto a la canción anterior, generando una sensación inmediata de euforia muy usada en sesiones de festival. Eso sí, en saltos de +2 conviene hacer la mezcla más corta (de 8 a 16 compases en lugar de una mezcla larga de un minuto) para que las melodías no compitan demasiado tiempo juntas."
+      ],
+      "callout": {
+        "label": "No olvides activar Master Tempo / Key Lock",
+        "text": "Si mueves el pitch fader más de un 3 % sin tener activado el botón Master Tempo (en Pioneer/Rekordbox) o Key Lock (en Serato/Traktor), el tono real de la canción sube o baja medio semitono y el código Camelot que ves en pantalla dejará de ser real."
+      }
+    },
+    {
+      "id": "como-activar-notacion-camelot-en-rekordbox-y-serato",
+      "heading": "4. Cómo activar los códigos Camelot en Rekordbox, Serato y Traktor",
+      "level": 2,
+      "paragraphs": [
+        "Por defecto, algunos programas muestran la tonalidad en formato clásico musical (Am, C, F#m) o en formato Open Key (1m, 8d), que usa un orden numérico distinto al Camelot original. Asegúrate de seleccionar la opción correcta para no confundir las tablas.",
+        "En Rekordbox, entra en Preferencias > Vista > Explorador y en Formato de visualización de clave selecciona Alfanumérico (1A, 1B...). En Serato DJ Pro, ve a Setup > Library + Display y marca Show Key As: Camelot. En Traktor Pro 4, abre Preferences > Analyze Options y selecciona Key Text Display: Camelot."
+      ]
+    },
+    {
+      "id": "cuando-romper-las-reglas-de-la-rueda",
+      "heading": "5. Cuándo ignorar la Rueda Camelot sin miedo",
+      "level": 2,
+      "paragraphs": [
+        "La Rueda Camelot es una brújula excelente, pero nunca debe convertirse en una cárcel creativa que te impida poner el temazo que pide el público. En mezclas rápidas de corte limpio (slam mix, backspin o transición sobre un loop de pura percusión sin melodía), la armonía apenas importa porque las dos partes tonales no llegan a sonar superpuestas.",
+        "Además, ten en cuenta que los analizadores automáticos de software aciertan alrededor del 75 % al 85 % de las veces. Si dos temas supuestamente compatibles en 8A y 9A suenan mal en tus auriculares durante la preescucha, confía siempre en tu oído por encima del número en pantalla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre el código Camelot (1A–12B) y Open Key (1m–12d)?",
+      "answer": "Ambos representan el círculo de quintas, pero están rotados entre sí: el 8A de Camelot (La menor) equivale al 1m de Open Key. No mezcles códigos de un sistema con los del otro."
+    },
+    {
+      "question": "¿Qué hago si necesito pasar de 12A al principio de la rueda?",
+      "answer": "La rueda es circular como un reloj de 12 horas: después de 12A sigue 1A (+1), y antes de 1A está 12A (-1). Ambos son 100 % compatibles entre sí."
+    },
+    {
+      "question": "¿Es mejor usar el análisis de Rekordbox/Serato o comprar Mixed In Key?",
+      "answer": "Para el 90 % de sesiones, el análisis nativo de Rekordbox o Serato es más que suficiente y gratuito. Mixed In Key sigue ofreciendo un pequeño plus de precisión en música acústica o remixes complejos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mesas-cabinas-portatiles-dj",
+    "mejores-pendrives-usb-rekordbox-cdj",
+    "tascam-dr-05x-grabar-sesiones-dj-analisis",
+    "mejores-fundas-maletas-eva-decksaver-controladora-dj"
+  ]
+}

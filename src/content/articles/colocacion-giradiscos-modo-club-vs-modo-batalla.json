@@ -1,0 +1,173 @@
+{
+  "id": 184,
+  "slug": "colocacion-giradiscos-modo-club-vs-modo-batalla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Colocación de Giradiscos: Posición Club vs Posición Batalla (90 Grados)",
+  "metaDescription": "Por qué los turntablistas giran el plato 90 grados para apartar el brazo de la mano del scratch y qué cambia en el acceso al pitch.",
+  "primaryKeyword": "giradiscos modo club vs modo batalla",
+  "secondaryKeywords": [
+    "giradiscos modo club vs modo batalla guia",
+    "giradiscos modo club vs modo batalla paso a paso",
+    "giradiscos modo club vs modo batalla dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver giradiscos modo club vs modo batalla en cabina DJ.",
+  "amazonBrandsModels": [
+    "Reloop RP-7000 MK2"
+  ],
+  "gearSpecBadge": {
+    "category": "Ergonomía de Cabina de Vinilo y Turntablism",
+    "connectivity": "Phono / Line RCA con toma de tierra hacia mixer de 2 o 4 canales",
+    "softwareOrFormat": "Vinilo tradicional, Serato DVS, Rekordbox DVS y Traktor Scratch",
+    "idealVenue": "Cabinas de hip-hop, scratch, clubs de house/techno y home studios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En posición Club (estándar horizontal), los giradiscos se colocan con el brazo a la derecha y el pitch en vertical junto a la mano derecha, ideal para mezclas largas de house o techno. En posición Batalla (girados 90 grados en sentido antihorario), el brazo queda arriba paralelo al mixer, despejando por completo la zona inferior del plato para hacer scratch y beat juggling sin golpear la aguja ni perder el equilibrio del disco.",
+  "products": [
+    {
+      "name": "Reloop RP-7000 MK2",
+      "badge": "Diseñado para ambas posiciones",
+      "bestFor": "DJs que combinan sesiones de club con práctica de scratch o DVS gracias a su doble botón Start/Stop",
+      "priceRange": "499–549 €",
+      "keySpecs": [
+        "Motor de tracción directa con par de arranque ajustable (2,8 a 4,5 kg/cm)",
+        "Dos botones Start/Stop en las esquinas para alternar entre modo Club y Batalla",
+        "Brazo en S equilibrado estáticamente con elevación hidráulica y anti-skating",
+        "Salida Phono/Line conmutable con conectores RCA empotrados en la base"
+      ],
+      "pros": [
+        "El segundo botón Start/Stop evita estirar el brazo por encima del plato en posición Batalla",
+        "Chasis muy pesado (11,7 kg) que absorbe golpes de mano al hacer backspin",
+        "Fader de pitch sin clic central y rango conmutable (±8%, ±16%, ±50%)"
+      ],
+      "cons": [
+        "No incluye cápsula ni aguja de serie; hay que sumar una Ortofon o similar",
+        "El acabado negro mate marca huellas si se manipula mucho en verano"
+      ],
+      "analysis": "El Reloop RP-7000 MK2 es uno de los platos mejor pensados para quienes dudan entre montar su cabina en modo Club o modo Batalla. A diferencia de un Technics SL-1200 clásico donde al girar el plato 90 grados el botón Start/Stop queda alejado en la esquina superior izquierda, el RP-7000 MK2 duplica el botón de arranque junto al brazo y bajo el fader de pitch. Sumado a sus conectores RCA empotrados en el lateral trasero —que no chocan contra el flight case ni la mesa al girarlos—, permite cambiar de orientación en segundos.",
+      "queryES": "Reloop RP-7000 MK2",
+      "queryUS": "Reloop RP-7000 MK2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-posicion-club-estandar",
+      "heading": "Posición Club (horizontal): comodidad para el pitch y sesiones largas",
+      "level": 2,
+      "paragraphs": [
+        "La posición Club es la orientación original para la que fueron diseñados los giradiscos domésticos y profesionales de los años 70. El plato se sitúa en horizontal frente al DJ, con el botón Start/Stop en la esquina inferior izquierda, el brazo de lectura en el lateral derecho y el fader de pitch en vertical justo al lado del borde derecho.",
+        "Esta disposición reina en cabinas de house, techno, disco y electrónica de club por una razón puramente ergonómica: el control de pitch queda exactamente paralelo a la dirección natural de tu mano derecha al empujar o frenar el tempo. Cuando realizas transiciones largas de dos o tres minutos haciendo microcorrecciones constantes con el pitch rider, tener el deslizador en vertical a la derecha resulta mucho más intuitivo y preciso."
+      ],
+      "bullets": [
+        "Ancho necesario en mesa: dos platos en horizontal más una mesa de mezclas de 4 canales requieren unos 125–130 cm de anchura.",
+        "Protección del brazo: al no hacer movimientos bruscos de scratch, el riesgo de golpear la aguja con el antebrazo es mínimo.",
+        "Lectura visual: el estroboscopio de puntos y las marcas de la cápsula se ven de frente sin girar la cabeza."
+      ]
+    },
+    {
+      "id": "que-es-la-posicion-batalla-90-grados",
+      "heading": "Posición Batalla (90 grados): por qué nació en el hip-hop",
+      "level": 2,
+      "paragraphs": [
+        "A finales de los años 80 y principios de los 90, los DJs de hip-hop y turntablism se encontraron con un obstáculo físico evidente al acelerar el ritmo de sus rutinas de scratch y beat juggling. En la posición horizontal tradicional, la mano que manipula el disco (habitualmente entre las 6 y las 9 en punto del vinilo) pasa muy cerca del contrapeso y del brazo metálico. Un movimiento rápido hacia atrás o un cruce de manos en beat juggling acababa inevitablemente golpeando el brazo y haciendo saltar la aguja.",
+        "La solución fue tan sencilla como genial: girar ambos giradiscos 90 grados en sentido contrario a las agujas del reloj. Al rotar el chasis, el brazo queda desplazado hacia la parte superior trasera, completamente paralelo a la parte alta de la mesa de mezclas y fuera de la zona de trabajo de las muñecas."
+      ],
+      "callout": {
+        "label": "Ahorro de espacio en cabinas estrechas",
+        "text": "Un giradiscos estándar tipo Technics mide unos 45 cm de ancho por 35 cm de fondo. Si los giras 90 grados a posición Batalla, ahorras 20 cm de anchura total en la mesa (10 cm por cada plato), algo decisivo si tu mueble de casa o flight case mide menos de 115 cm de largo."
+      }
+    },
+    {
+      "id": "que-cambia-en-el-pitch-y-los-cables",
+      "heading": "Qué cambia realmente en el fader de pitch y el cableado",
+      "level": 2,
+      "paragraphs": [
+        "Al girar el giradiscos 90 grados en sentido antihorario, el fader de pitch pasa de estar vertical a la derecha a quedar horizontal en la parte superior del plato, justo encima del disco. Para un DJ acostumbrado a mezclar house, esto exige un breve periodo de adaptación mental: empujar hacia la derecha acelera o frena dependiendo de si el +8% queda a la izquierda o a la derecha, aunque en rutinas de hip-hop y scratch se toca mucho menos el pitch una vez cuadrado el beat.",
+        "También conviene vigilar la profundidad de la mesa y la salida de los cables RCA y de alimentación. En platos clásicos con cables fijos saliendo por detrás, al girarlos 90 grados los cables quedan saliendo hacia el lateral exterior o hacia la mesa de mezclas. Si usas un mixer muy ancho o un flight case ajustado, necesitarás conectores RCA en ángulo recto para no forzar las soldaduras internas."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-club-vs-batalla",
+      "heading": "Comparativa directa: Posición Club frente a Posición Batalla",
+      "level": 2,
+      "paragraphs": [
+        "No existe una orientación 'mejor' en términos absolutos; la elección depende de tu estilo musical, del espacio disponible en tu mesa y de cuánto utilices el plato para manipular el vinilo de forma agresiva."
+      ],
+      "table": {
+        "caption": "Diferencias ergonómicas y prácticas entre montaje Club y montaje Batalla",
+        "headers": [
+          "Aspecto de cabina",
+          "Posición Club (0°)",
+          "Posición Batalla (90° antihorario)"
+        ],
+        "rows": [
+          [
+            "Ubicación del brazo",
+            "Lateral derecho (cerca de la mano en plato izquierdo)",
+            "Parte superior trasera (lejos de las manos)"
+          ],
+          [
+            "Orientación del pitch",
+            "Vertical en el lado derecho",
+            "Horizontal en la parte superior"
+          ],
+          [
+            "Ancho total (2 platos + mixer 2ch)",
+            "~115–120 cm",
+            "~95–100 cm (ahorra ~20 cm)"
+          ],
+          [
+            "Fondo mínimo requerido",
+            "~36–40 cm",
+            "~46–50 cm (por los 45 cm de largo del plato)"
+          ],
+          [
+            "Estilos recomendados",
+            "House, Techno, Trance, Disco, Soul",
+            "Hip-Hop, Scratch, Turntablism, Open Format"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-pasa-con-el-modo-batalla-invertido-o-hibrido",
+      "heading": "Errores comunes al colocar los platos en modo Batalla",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo habitual entre principiantes es girar el plato izquierdo en sentido antihorario y el plato derecho en sentido horario buscando simetría estética. Si haces eso, el brazo del plato derecho quedará apuntando hacia abajo o hacia el mixer en una postura incómoda para apoyar la mano. Ambos giradiscos deben girarse siempre en sentido antihorario (90 grados a la izquierda) para que ambos brazos queden arriba.",
+        "También es importante revisar la altura de la mesa antes de decidirte. En posición Batalla, como el cuerpo del plato es más profundo (45 cm), el centro del vinilo queda ligeramente más alejado de tu cintura si tu mesa tiene mucho fondo, obligándote a inclinar más la espalda. Coloca los platos lo más cerca posible del borde frontal que te permita el mueble."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer scratch con los giradiscos en posición Club?",
+      "answer": "Sí, especialmente si eres diestro y haces scratch principalmente con el plato izquierdo, aunque tendrás que cuidar la postura del brazo para no golpear el portacápsulas al soltar el vinilo. En cuanto empiezas a cruzar manos entre ambos platos (beat juggling), la posición Batalla se vuelve casi obligatoria por seguridad de la aguja."
+    },
+    {
+      "question": "¿La posición Batalla desgasta más el brazo o afecta al anti-skating?",
+      "answer": "No afecta en absoluto al funcionamiento mecánico ni al anti-skating. La gravedad actúa hacia abajo respecto a la base nivelada del plato independientemente de hacia qué pared apunte el chasis. Solo asegúrate de nivelar correctamente las patas del giradiscos con un nivel de burbuja tras girarlo."
+    },
+    {
+      "question": "¿Puedo girar 90 grados unos platos antiguos tipo Technics SL-1200?",
+      "answer": "Sí, de hecho el modo Batalla nació precisamente sobre los Technics SL-1200MK2. La única incomodidad respecto a platos modernos como el Reloop RP-7000 MK2 o Pioneer PLX-1000 es que el SL-1200 solo tiene un botón Start/Stop que quedará arriba a la izquierda, y sus cables RCA fijos pueden requerir algo de margen lateral en muebles estrechos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}

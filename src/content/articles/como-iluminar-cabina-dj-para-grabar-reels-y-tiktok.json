@@ -1,0 +1,165 @@
+{
+  "id": 240,
+  "slug": "como-iluminar-cabina-dj-para-grabar-reels-y-tiktok",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cómo Iluminar tu Cabina DJ en Casa para Grabar Reels, YouTube y TikTok",
+  "metaDescription": "Esquema sencillo de luz principal suave + contraluz de color detrás del DJ para que se vean tus manos en los jogs sin ruido digital en la cámara.",
+  "primaryKeyword": "iluminar cabina dj grabar reels tiktok",
+  "secondaryKeywords": [
+    "iluminar cabina dj grabar reels tiktok guia",
+    "iluminar cabina dj grabar reels tiktok paso a paso",
+    "iluminar cabina dj grabar reels tiktok dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver iluminar cabina dj grabar reels tiktok en cabina DJ.",
+  "amazonBrandsModels": [
+    "Govee barras LED RGBIC"
+  ],
+  "gearSpecBadge": {
+    "category": "Iluminación de Cabina para Vídeo y Streaming",
+    "connectivity": "USB-C / Corriente AC con control por app Wi-Fi o Bluetooth (sin parpadeo)",
+    "softwareOrFormat": "Iluminación continua LED de alto CRI (luz principal + acento RGBIC)",
+    "idealVenue": "Cabinas domésticas, estudios de streaming, Reels, TikTok y sesiones en YouTube"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ],
+  "readTime": "6 min de lectura",
+  "wordCount": 1152,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para grabar Reels, TikToks o sesiones de YouTube en tu cabina DJ sin ruido digital en el sensor de la cámara, aplica un esquema de dos capas: una luz principal blanca y suave (Key Light de 4500K–5600K) colocada en ángulo de 45° para iluminar tu rostro y tus manos sobre los jogs, combinada con una luz trasera de color RGBIC (como barras LED Govee) que separe tu silueta del fondo y bañe la pared sin deslumbrar el objetivo.",
+  "products": [
+    {
+      "name": "Govee Barras LED RGBIC Inteligentes (Flow Pro / Lyra)",
+      "badge": "Mejor Acento RGB de Fondo",
+      "bestFor": "Bañar la pared detrás de tu cabina DJ con degradados de color sin parpadeos en vídeo",
+      "priceRange": "55 - 89 € / $59 - $89",
+      "keySpecs": [
+        "Tecnología RGBIC que permite mostrar varios colores simultáneos en una misma barra",
+        "Control completo desde la app Govee Home con modos musicales y escenas fijas",
+        "Soportes incluidos para colocarlas en vertical sobre la mesa o tras un monitor",
+        "Alimentación estable DC sin parpadeo visible a 24, 30 o 60 fps"
+      ],
+      "pros": [
+        "Crean profundidad visual profesional en la pared trasera en menos de dos minutos",
+        "Modo música integrado para que los colores reaccionen al ritmo sin cables DMX"
+      ],
+      "cons": [
+        "No sirven como luz principal para tu cara ni para iluminar los botones de la mesa (teñirían tu piel de azul o morado)"
+      ],
+      "analysis": "Las barras LED RGBIC de Govee son la forma más rápida y limpia de dar estética de club a un dormitorio o estudio sin llenar la habitación de trípodes pesados. Colocadas detrás del escritorio apuntando hacia la pared, eliminan las sombras planas y generan ese contraste cinematográfico entre fondo de color y primer plano nítido que tan bien funciona en formato vertical.",
+      "queryES": "Govee barras LED RGBIC",
+      "queryUS": "Govee RGBIC light bars"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-tipico-solo-luces-de-colores",
+      "heading": "1. El error más común: grabar solo con luces LED de discoteca o RGB",
+      "level": 2,
+      "paragraphs": [
+        "Cuando montas tu primera sesión para redes sociales, la tentación inmediata es apagar la luz del techo y encender únicamente un foco PAR LED morado o unas tiras RGB. El resultado en cámara casi siempre decepciona: el sensor del móvil sube el ISO al máximo, la imagen se llena de grano digital y tu piel adquiere un tono irreal en el que apenas se distinguen tus manos sobre los faders.",
+        "Las cámaras necesitan luz blanca de espectro continuo (alto índice CRI, idealmente > 90) sobre el sujeto principal para enfocar rápido y mantener colores naturales. El truco de los sets profesionales de Boiler Room o estudios de YouTube consiste en mantener la escena oscura en el ambiente, pero iluminar selectivamente la mesa y al DJ con una fuente blanca suave y controlada."
+      ],
+      "bullets": [
+        "Nunca grabes solo con luz azul o roja pura: los sensores digitales saturan esos canales y pierden nitidez.",
+        "Evita la lámpara del techo justo encima de tu cabeza: crea ojeras marcadas y reflejos blancos en el portátil."
+      ]
+    },
+    {
+      "id": "esquema-tres-puntos-adaptado-cabina",
+      "heading": "2. Esquema práctico en 2 pasos: Luz Principal + Contraluz de Color",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un estudio de cine para conseguir una imagen limpia. Coloca una luz principal suave (un panel LED pequeño con difusor o un aro de luz con tela difusora) a unos 45 grados lateralmente respecto a tu mesa y ligeramente por encima de tu cabeza, apuntando hacia tus manos y tu pecho.",
+        "Detrás de ti o escondidas tras los monitores de estudio, sitúa las barras LED RGBIC o un foco de acento apuntando a la pared trasera en un color complementario (ámbar cálido, cian o magenta suave). Esa segunda capa crea un contorno luminoso alrededor de tus hombros que te separa del fondo y aporta profundidad tridimensional al plano."
+      ],
+      "callout": {
+        "label": "Evita reflejos en los jogs y pantallas",
+        "text": "Si grabas un plano cenital o picado donde se vea la controladora, nunca pongas la luz principal justo enfrente de la pantalla del portátil o del espejo acrílico de los jog wheels. Muévela 35–45° hacia un lado para que la mesa quede iluminada sin deslumbramientos blancos."
+      }
+    },
+    {
+      "id": "tabla-configuracion-luz-y-camara",
+      "heading": "3. Ajustes recomendados de iluminación y cámara para 30 y 60 fps",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla te ayuda a coordinar la temperatura de color y la exposición de tu móvil o cámara para evitar bandas negras parpadeantes (flicker) en tus vídeos."
+      ],
+      "table": {
+        "caption": "Parámetros ideales de iluminación y vídeo para grabar sets DJ en casa",
+        "headers": [
+          "Elemento",
+          "Ajuste recomendado",
+          "Por qué funciona en cabina"
+        ],
+        "rows": [
+          [
+            "Luz Principal (Key Light)",
+            "4500K – 5600K al 30–50 % con difusor",
+            "Ilumina manos y rostro con tono natural sin quemar reflejos"
+          ],
+          [
+            "Luz de Fondo (RGBIC)",
+            "Cian, ámbar o magenta fijo / transición lenta",
+            "Separa al DJ del fondo sin distraer ni confundir el enfoque"
+          ],
+          [
+            "Velocidad de obturación",
+            "1/50 s (a 25 fps) o 1/60 s (a 30 fps)",
+            "Evita parpadeos de pantallas LED de controladoras y tiras baratas"
+          ],
+          [
+            "Exposición en móvil",
+            "Bloqueada manual (-0,3 a -0,7 EV)",
+            "Mantiene negros profundos de club sin ruido digital en sombras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evitar-parpadeos-flicker-de-leds",
+      "heading": "4. Cómo eliminar las bandas negras parpadeantes en el vídeo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tiras LED económicas regulan su brillo mediante modulación PWM de baja frecuencia. Al ojo humano parecen fijas, pero la cámara de tu teléfono capta líneas horizontales oscuras cruzando toda la pantalla en cuanto bajas la intensidad de la luz.",
+        "Para evitarlo, utiliza barras LED de corriente continua estable (como las Govee o paneles de vídeo con etiqueta Flicker-Free) y bloquea la velocidad de obturación de tu app de cámara a 1/50 s (en Europa, red de 50 Hz) o 1/60 s (en América, red de 60 Hz). Si usas luces de fiesta DMX, evita apuntar haces estroboscópicos directos a la lente del móvil."
+      ]
+    },
+    {
+      "id": "encuadre-vertical-reels-vs-youtube",
+      "heading": "5. Encuadre para Reels/TikTok frente a YouTube horizontal",
+      "level": 2,
+      "paragraphs": [
+        "En formato vertical (9:16), el espectador decide en los dos primeros segundos si se queda viendo tu transición. Sitúa el trípode en un ángulo tres cuartos frontal-lateral de modo que en la mitad inferior del encuadre se vean con total claridad tus manos tocando el EQ, los faders y el jog wheel, y en la mitad superior tu expresión y los hombros.",
+        "Si grabas en 4K horizontal para YouTube y luego recortas clips verticales, deja siempre un margen amplio alrededor de la mesa para que al reencuadrar en 9:16 no cortes la mitad de la controladora ni tu cabeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un aro de luz básico de escritorio para iluminar mi cabina?",
+      "answer": "Sí, es un buen punto de partida siempre que bajes su intensidad al 30–40 % y lo coloques a un lado a 45° en lugar de pegado de frente, para no crear el reflejo circular artificial en tus gafas o en las pantallas de la controladora."
+    },
+    {
+      "question": "¿Es mejor dejar las luces RGB fijas o en modo audiorítmico para Reels?",
+      "answer": "Para grabaciones de vídeo suelen quedar mucho más profesionales los degradados lentos o colores fijos de fondo. Los cambios bruscos y destellos rápidos audiorítmicos obligan al sensor del móvil a reajustar la exposición constantemente y generan artefactos de compresión al subir el vídeo a Instagram o TikTok."
+    },
+    {
+      "question": "¿Qué temperatura de color pongo en la luz principal si tengo luces azules detrás?",
+      "answer": "Un blanco neutro entre 4500K y 5200K funciona muy bien: contrasta con elegancia frente a fondos fríos (cian o azul) sin dejar la piel pálida ni demasiado naranja."
+    }
+  ]
+}

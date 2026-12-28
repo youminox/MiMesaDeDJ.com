@@ -1,0 +1,198 @@
+{
+  "id": 192,
+  "slug": "cuanta-potencia-electrica-consume-cabina-dj-luces-pa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "iluminacion-efectos-eventos",
+  "title": "Cuánto Consume en Vatios y Amperios una Cabina DJ con PA e Iluminación",
+  "metaDescription": "Cálculo simple para no hacer saltar el interruptor térmico del salón al enchufar altavoces PA, luces LED y una máquina de humo de 700–1000 W.",
+  "primaryKeyword": "consumo electrico amperios cabina dj",
+  "secondaryKeywords": [
+    "consumo electrico amperios cabina dj guia",
+    "consumo electrico amperios cabina dj paso a paso",
+    "consumo electrico amperios cabina dj dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver consumo electrico amperios cabina dj en cabina DJ.",
+  "amazonBrandsModels": [
+    "Chauvet DJ Hurricane 700",
+    "Brennenstuhl regleta proteccion"
+  ],
+  "gearSpecBadge": {
+    "category": "Electricidad y Seguridad en Cabina DJ",
+    "connectivity": "Tomas Schuko 230V (Europa) / NEMA 120V (América), regletas protegidas",
+    "softwareOrFormat": "Cálculo de amperaje real: Vatios (W) / Voltios (V)",
+    "idealVenue": "Salones de bodas, fincas rurales, bares, carpas y eventos móviles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una cabina DJ estándar con controladora, portátil, dos altavoces PA activos de 12 pulgadas, un subwoofer y cuatro focos LED consume en realidad entre 600 W y 1.100 W de media (unos 3 a 5 amperios a 230 V, o 6 a 9 amperios a 120 V). El verdadero peligro de que salte el interruptor térmico aparece al conectar resistencias térmicas como una máquina de humo de 700–1.000 W en el mismo enchufe.",
+  "products": [
+    {
+      "name": "Brennenstuhl regleta proteccion",
+      "badge": "Seguridad Eléctrica en Cabina",
+      "bestFor": "Proteger controladoras, portátiles y altavoces frente a picos de tensión en fincas o generadores",
+      "priceRange": "28 - 45 € / $30 - $49",
+      "keySpecs": [
+        "Protección contra sobretensiones de hasta 19.500 A o 30.000 A según modelo",
+        "Cable de sección gruesa (3x 1,5 mm²) apto para cargas continuas de hasta 3.500 W",
+        "Interruptor bipolar iluminado y tomas giradas a 45° para transformadores anchos"
+      ],
+      "pros": [
+        "Evita que un pico al arrancar un generador o aire acondicionado queme tu mesa DJ",
+        "Construcción robusta que soporta pisotones y montaje diario en eventos"
+      ],
+      "cons": [
+        "No regula caídas de voltaje sostenidas (para eso necesitarías un estabilizador/SAI)"
+      ],
+      "analysis": "En eventos móviles solemos invertir miles de euros en altavoces y controladoras, pero luego lo enchufamos todo a una regleta de plástico barato. Las regletas Brennenstuhl con cable de 1,5 mm² y varistores de protección ofrecen margen de seguridad real para una cabina completa y absorben picos transitorios peligrosos.",
+      "queryES": "Brennenstuhl regleta proteccion sobretensiones",
+      "queryUS": "surge protector heavy duty power strip"
+    },
+    {
+      "name": "Chauvet DJ Hurricane 700",
+      "badge": "Máquina de Humo Compacta (471 W)",
+      "bestFor": "Salones pequeños y medianos donde necesitas humo sin sobrecargar un circuito eléctrico justo",
+      "priceRange": "55 - 75 € / $59 - $79",
+      "keySpecs": [
+        "Calentador de 471 W con consumo moderado (aprox. 2 A a 230 V / 4 A a 120 V)",
+        "Caudal de 1.500 cfm con tiempo de calentamiento rápido de 2,5 minutos",
+        "Depósito de 0,6 litros y mando por cable incluido"
+      ],
+      "pros": [
+        "Consume menos de la mitad que máquinas grandes de 1.200–1.500 W",
+        "Calienta rápido sin provocar caídas de tensión notables en la iluminación"
+      ],
+      "cons": [
+        "No incluye control DMX (pensada para uso puntual con mando)"
+      ],
+      "analysis": "La Chauvet DJ Hurricane 700 demuestra por qué conviene vigilar los vatios de las máquinas de humo. Con menos de 500 W de consumo real, puedes usarla en salones con instalación eléctrica antigua sin el miedo constante a dejar a oscuras la barra o la pista de baile.",
+      "queryES": "Chauvet DJ Hurricane 700",
+      "queryUS": "Chauvet DJ Hurricane 700 fog machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vatios-pico-vs-consumo-real-altavoces-pa",
+      "heading": "1. El mito de los 2.000 W en altavoces PA: potencia pico vs consumo real",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees en la ficha de dos altavoces activos que cada uno entrega 2.000 W pico y un subwoofer otros 2.000 W, es fácil pensar que necesitas 6.000 W en el enchufe y que harás saltar los plomos nada más encenderlos. En realidad, los fabricantes anuncian vatios de pico instantáneo de audio, no consumo eléctrico continuo de la red.",
+        "Los amplificadores modernos de Clase D tienen una eficiencia cercana al 85–90 %, y la música electrónica o comercial tiene un factor de cresta alto (picos breves de bombo seguidos de valles). Por ello, una pareja de altavoces PA de 12 pulgadas trabajando a volumen alto de fiesta consume de media entre 150 W y 300 W cada uno de la toma de pared."
+      ],
+      "bullets": [
+        "Portátil + controladora DJ: apenas 60 W a 110 W en total.",
+        "Pareja de altavoces PA de 12\" (Clase D) a buen volumen: 300 W a 550 W entre ambos.",
+        "Subwoofer activo de 18\" trabajando fuerte: 250 W a 450 W de media (con picos breves mayores)."
+      ]
+    },
+    {
+      "id": "formula-facil-para-calcular-amperios",
+      "heading": "2. La fórmula de tres segundos: Amperios = Vatios / Voltios",
+      "level": 2,
+      "paragraphs": [
+        "Los interruptores magnetotérmicos de los cuadros eléctricos no saltan por los vatios, sino por los amperios (A) que circulan por el cable. Para saber cuánto consumes, suma los vatios reales de tus equipos y divide entre el voltaje de tu país: 230 V en España y Europa, o 120 V en Estados Unidos, México y gran parte de América.",
+        "En Europa, un enchufe doméstico estándar suele estar protegido por un térmico de 16 A (máximo 3.680 W teóricos, recomendable no pasar de 2.800 W continuos). En países de 120 V, un circuito típico de 15 A aguanta 1.800 W teóricos (1.440 W seguros en uso continuo)."
+      ],
+      "callout": {
+        "label": "Regla práctica para evitar saltos en fincas y salones",
+        "text": "Pregunta siempre al encargado del salón si el enchufe donde vas a montar comparte circuito con las neveras del catering, cafeteras o focos halógenos del jardín. Si puedes, conecta el sonido a una toma y la máquina de humo o iluminación potente a un circuito independiente."
+      }
+    },
+    {
+      "id": "el-verdadero-culpable-maquinas-de-humo",
+      "heading": "3. Por qué las luces LED apenas gastan pero la máquina de humo sí",
+      "level": 2,
+      "paragraphs": [
+        "La iluminación LED moderna ha sido una bendición para el DJ móvil. Una barra todo-en-uno como la GigBAR Move o cuatro focos PAR LED consumen entre 40 W y 120 W en total, menos que una bombilla antigua. Incluso dos cabezas móviles compactas apenas suman otros 150 W.",
+        "El problema llega con las máquinas de humo o niebla convencionales. Para vaporizar el líquido utilizan una resistencia térmica similar a la de una plancha o secador de pelo, lo que supone un pico sostenido de 700 W a 1.500 W cada vez que el termostato entra a calentar el bloque."
+      ]
+    },
+    {
+      "id": "tabla-consumo-real-cabina-dj-completa",
+      "heading": "4. Tabla de consumo real estimado para una cabina DJ móvil",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla recoge valores reales medidos en enchufe (no vatios comerciales de pico) para ayudarte a dimensionar tu regleta y saber cuántos amperios estás pidiendo a la pared."
+      ],
+      "table": {
+        "caption": "Consumo eléctrico real aproximado de equipos de cabina DJ, PA e iluminación",
+        "headers": [
+          "Equipo",
+          "Consumo real medio",
+          "Amperios (230 V)",
+          "Amperios (120 V)"
+        ],
+        "rows": [
+          [
+            "Portátil + Controladora DJ (o 2x CDJ + Mesa)",
+            "70 W – 130 W",
+            "0,3 – 0,6 A",
+            "0,6 – 1,1 A"
+          ],
+          [
+            "2x Altavoces PA activos de 12\" (a volumen fiesta)",
+            "300 W – 550 W",
+            "1,3 – 2,4 A",
+            "2,5 – 4,6 A"
+          ],
+          [
+            "1x Subwoofer activo de 18\"",
+            "250 W – 450 W",
+            "1,1 – 2,0 A",
+            "2,1 – 3,8 A"
+          ],
+          [
+            "Pack iluminación LED (4 PAR + barra efectos)",
+            "80 W – 180 W",
+            "0,3 – 0,8 A",
+            "0,7 – 1,5 A"
+          ],
+          [
+            "Máquina de humo 700–1.000 W (calentando)",
+            "700 W – 1.000 W",
+            "3,0 – 4,3 A",
+            "5,8 – 8,3 A"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cables-alargadores-y-peligro-de-enrollador",
+      "heading": "5. Desenrolla el carrete alargador y usa sección de 1,5 mm² o 2,5 mm²",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas tirar un alargador de 15 o 25 metros hasta la cabina, nunca lo dejes enrollado en el carrete mientras tienes enchufados el PA y la máquina de humo. Un cable enrollado actúa como una bobina que acumula calor y puede derretir el aislamiento plástico.",
+        "Desenrolla siempre el alargador por completo y utiliza cables con conductores de al menos 1,5 mm² (16 AWG) para cargas normales, o 2,5 mm² (14 AWG) si vas a alimentar dos subwoofers grandes y varias máquinas de efectos desde una tirada larga."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios soporta una regleta doméstica normal sin quemarse?",
+      "answer": "Una regleta homologada con cable de 1,5 mm² suele soportar hasta 3.500–3.680 W a 230 V (unos 1.800 W en países de 120 V). Aun así, por seguridad en eventos es recomendable no superar el 75 % de su capacidad máxima."
+    },
+    {
+      "question": "¿Por qué salta el diferencial o térmico justo cuando enciendo el equipo de sonido?",
+      "answer": "Muchos altavoces activos y fuentes conmutadas tienen un pico de corriente de arranque (inrush current) durante una fracción de segundo al cargar sus condensadores. Enciende primero la mesa, luego los altavoces de uno en uno dejando dos segundos entre cada uno."
+    },
+    {
+      "question": "¿Puedo conectar toda mi cabina a un generador eléctrico en el campo?",
+      "answer": "Sí, siempre que sea un generador Inverter de onda senoidal pura con potencia holgada (al menos el doble de tu consumo medio). Los generadores de obra convencionales tienen fluctuaciones de voltaje que pueden dañar fuentes de alimentación sensibles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-luces-iluminacion-led-dj-fiestas",
+    "chauvet-dj-gigbar-move-ils-analisis",
+    "betopper-cabeza-movil-led-dj-analisis",
+    "mejores-focos-par-led-rgbw-uplighting-eventos"
+  ]
+}

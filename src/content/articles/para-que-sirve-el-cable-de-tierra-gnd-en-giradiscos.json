@@ -1,0 +1,165 @@
+{
+  "id": 200,
+  "slug": "para-que-sirve-el-cable-de-tierra-gnd-en-giradiscos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "giradiscos-vinilo-dvs",
+  "title": "Para Qué Sirve el Cable de Tierra (GND) y Cómo Quitar el Zumbido Phono",
+  "metaDescription": "Explicación eléctrica clara de la señal Phono de bajo voltaje, el tornillo GND en la mezcladora y qué hacer si tu giradiscos tiene tierra interna.",
+  "primaryKeyword": "cable tierra gnd giradiscos zumbido",
+  "secondaryKeywords": [
+    "cable tierra gnd giradiscos zumbido guia",
+    "cable tierra gnd giradiscos zumbido paso a paso",
+    "cable tierra gnd giradiscos zumbido dj"
+  ],
+  "searchIntentSummary": "Intención informativa/técnica para resolver cable tierra gnd giradiscos zumbido en cabina DJ.",
+  "amazonBrandsModels": [
+    "Pioneer DJ PLX-500"
+  ],
+  "gearSpecBadge": {
+    "category": "Conexión Phono y Toma de Tierra (GND)",
+    "connectivity": "RCA Phono + Terminal de horquilla al tornillo GND del mixer",
+    "softwareOrFormat": "Señal Phono (~5 mV) vs Señal Line (~1000 mV)",
+    "idealVenue": "Cabinas de vinilo, sistemas DVS y home studio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1255,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cable de tierra (GND) del giradiscos iguala el potencial eléctrico de referencia entre el chasis metálico del plato, el brazo fonocaptor y la mesa de mezclas, eliminando el zumbido grave de 50/60 Hz provocado por la bajísima tensión de la señal Phono (apenas 5 mV). Sin esta conexión a masa, el ruido electromagnético se amplifica junto con la música generando un zumbido continuo.",
+  "products": [
+    {
+      "name": "Pioneer DJ PLX-500 Giradiscos Tracción Directa",
+      "badge": "Sin Cable de Tierra Externo",
+      "bestFor": "DJs que empiezan en vinilo o DVS y quieren evitar cables GND sueltos gracias a su preamplificador conmutable",
+      "priceRange": "349 - 389 € / $369 - $399",
+      "keySpecs": [
+        "Preamplificador Phono interno conmutable a salida Line directa (sin necesidad de cable GND externo)",
+        "Tracción directa de par alto (1,6 kgf·cm) ideal para mezcla de club y scratch básico",
+        "Puerto USB trasero para digitalizar vinilos directamente a Rekordbox o Audacity",
+        "Incluye cápsula y aguja preinstaladas, patinador y tapa antipolvo con soporte"
+      ],
+      "pros": [
+        "Tierra interna conectada a través del blindaje RCA: cero cables finos propensos a romperse",
+        "Puede conectarse tanto a entradas Phono como a entradas Line de cualquier controladora"
+      ],
+      "cons": [
+        "Menos torque y aislamiento frente a vibraciones que un PLX-1000 o Technics SL-1200"
+      ],
+      "analysis": "El Pioneer DJ PLX-500 simplifica la instalación clásica de vinilo eliminando el cable fino de tierra independiente que tantos quebraderos de cabeza da en las cabinas portátiles. Al integrar un circuito de masa interna y un preamplificador Phono/Line conmutable, puedes enchufar sus cables RCA directamente a la entrada Line de una controladora o a la entrada Phono de una mezcladora sin lidiar con horquillas rotas ni zumbidos de 50 Hz.",
+      "queryES": "Pioneer DJ PLX-500",
+      "queryUS": "Pioneer DJ PLX-500"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-senal-phono-es-tan-sensible",
+      "heading": "1. Por qué la señal Phono es tan débil y capta zumbidos fácilmente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la aguja recorre el surco de un disco de vinilo, los imanes y bobinas microscópicas del interior de la cápsula generan una corriente eléctrica diminuta, normalmente entre 3 y 8 milivoltios (mV). En comparación, la salida de un reproductor CDJ o de un teléfono móvil ronda los 1.000 a 2.000 mV, es decir, entre 200 y 400 veces más fuerte.",
+        "Para que esa señal microscópica pueda escucharse por los altavoces, el preamplificador Phono de tu mesa de mezclas tiene que multiplicarla brutalmente (hasta 40 dB de ganancia) y aplicar además la curva de ecualización RIAA. Si existe la más mínima diferencia de voltaje estático o interferencia de la red eléctrica entre el chasis metálico del giradiscos y el chasis de la mesa, el previo Phono amplificará ese ruido al mismo nivel que la música, produciendo ese zumbido grave y constante a 50 Hz (en Europa) o 60 Hz (en América)."
+      ],
+      "bullets": [
+        "Una señal Phono sin referencia de masa común actúa como un micrófono captando la frecuencia de la red eléctrica.",
+        "Incluso tocar el portacápsulas con los dedos puede hacer que el zumbido suba o baje bruscamente cuando falta el cable GND."
+      ]
+    },
+    {
+      "id": "como-conectar-cable-gnd-paso-a-paso",
+      "heading": "2. Cómo conectar correctamente el cable GND al tornillo de la mezcladora",
+      "level": 2,
+      "paragraphs": [
+        "En giradiscos clásicos como los Technics SL-1200, Audio-Technica AT-LP120X/140XP o Pioneer PLX-1000, junto al par de conectores RCA sale un tercer cable fino rematado en una horquilla metálica en forma de U. Su función es unir eléctricamente el brazo metálico y el chasis del plato con el tornillo metálico etiquetado como GND o SIGNAL GND en la parte trasera de la mesa de mezclas.",
+        "Para conectarlo sin falsos contactos, desenrosca el terminal GND de la mezcladora dos o tres vueltas (no hace falta sacarlo del todo), desliza la horquilla metálica alrededor del eje roscado y aprieta el tornillo con firmeza usando los dedos. Si el extremo del cable se ha partido y solo queda cobre pelado, pela medio centímetro de funda, retuerce los filamentos y enróllalos en el sentido de las agujas del reloj alrededor del tornillo antes de apretar."
+      ],
+      "callout": {
+        "label": "Precaución con el tornillo GND",
+        "text": "Nunca conectes el cable de tierra de un giradiscos a la toma de tierra de un enchufe de pared ni a la carcasa de un radiador. El terminal GND es una masa de referencia de señal (Signal Ground), no una tierra de protección eléctrica de 230 V."
+      }
+    },
+    {
+      "id": "tabla-diagnostico-zumbido-giradiscos",
+      "heading": "3. Tabla de diagnóstico rápido cuando el zumbido no desaparece",
+      "level": 2,
+      "paragraphs": [
+        "Si ya has apretado el cable GND y el ruido continúa en uno o ambos canales, utiliza esta tabla para localizar el fallo exacto en menos de dos minutos."
+      ],
+      "table": {
+        "caption": "Guía de solución de zumbidos y ruidos en cabinas con giradiscos",
+        "headers": [
+          "Síntoma audible",
+          "Causa más probable",
+          "Solución directa"
+        ],
+        "rows": [
+          [
+            "Zumbido grave constante en ambos canales al subir fader",
+            "Cable GND suelto, partido por dentro o sin apretar",
+            "Comprobar continuidad del cable y apretar horquilla en tornillo GND"
+          ],
+          [
+            "Solo suena un canal o zumba un solo lado (L o R)",
+            "Pines sucios entre el portacápsulas (headshell) y el brazo",
+            "Desenroscar portacápsulas y limpiar los 4 contactos con alcohol isopropílico"
+          ],
+          [
+            "Zumbido agudo o distorsión brutal al pinchar DVS",
+            "Selector trasero del plato en Line conectado a entrada Phono (o viceversa)",
+            "Alinear selector: salida Phono a entrada Phono; salida Line a entrada Line"
+          ],
+          [
+            "Zumbido que desaparece al desenchufar el cargador del portátil",
+            "Bucle de masa (ground loop) por fuente de alimentación conmutada",
+            "Usar regleta común para toda la cabina o aislador de masa RCA"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "giradiscos-con-tierra-interna-sin-cable",
+      "heading": "4. Qué hacer si tu giradiscos moderno no trae cable de tierra",
+      "level": 2,
+      "paragraphs": [
+        "Muchos giradiscos diseñados en los últimos años —como los Reloop RP-7000 MK2, Pioneer PLX-500 o Numark NTX1000— prescinden del cable fino GND externo porque realizan la conexión de masa internamente a través de la malla negativa de los propios conectores RCA. Es una solución muy práctica para evitar tirones y cables rotos al montar la cabina.",
+        "Si tienes uno de estos modelos y escuchas un ligero zumbido de fondo, verifica primero que no hayas colocado un cable RCA de muy baja calidad con blindaje insuficiente junto a regletas de corriente. También asegúrate de que el conmutador trasero del plato (Phono / Line) coincida exactamente con la entrada donde lo estás conectando en la mezcladora."
+      ]
+    },
+    {
+      "id": "cables-rca-y-portacapsulas-limpieza",
+      "heading": "5. El falso culpable habitual: pines del portacápsulas oxidados",
+      "level": 2,
+      "paragraphs": [
+        "En más de la mitad de las cabinas con giradiscos de segunda mano, el culpable de un zumbido intermitente no es el cable GND, sino la suciedad acumulada en los cuatro contactos dorados donde el portacápsulas (o una cápsula tipo Ortofon Concorde) se enrosca al brazo en S.",
+        "Evita la vieja costumbre de lamer los contactos con saliva: la humedad acelera la corrosión y daña los muelles internos del brazo. En su lugar, utiliza un bastoncillo de algodón humedecido con alcohol isopropílico o un limpiador de contactos electrónicos de residuo cero, deja secar diez segundos y vuelve a enroscar el cabezal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo conectar dos cables de tierra (de dos platos) al mismo tornillo GND de la mesa?",
+      "answer": "Sí, sin ningún problema. La mayoría de mezcladoras de 2 o 4 canales incluyen un único tornillo GND pensado precisamente para sujetar las horquillas de ambos giradiscos a la vez, manteniendo los dos platos y la mesa al mismo potencial de masa."
+    },
+    {
+      "question": "¿Necesito conectar el cable GND si uso el giradiscos en modo Line con su previo interno?",
+      "answer": "En la mayoría de platos con preamplificador integrado (como el Audio-Technica AT-LP120X), al activar la salida Line la señal ya sale amplificada a ~200 mV y con la tierra referenciada por el RCA, por lo que no suele hacer falta el GND. Si notas un zumbido residual, conéctalo igualmente al tornillo GND del mixer."
+    },
+    {
+      "question": "¿Qué pasa si no conecto el cable de tierra en un giradiscos Technics SL-1200?",
+      "answer": "No se rompe ningún componente electrónico ni hay riesgo de descarga, pero escucharás un zumbido grave constante muy molesto a 50 o 60 Hz en cuanto subas el volumen del canal, arruinando los pasajes suaves y las grabaciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-giradiscos-traccion-directa-dj",
+    "audio-technica-at-lp140xp-analisis",
+    "pioneer-plx-1000-analisis",
+    "giradiscos-dj-baratos-para-empezar-vinilo"
+  ]
+}
