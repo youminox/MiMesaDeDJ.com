@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelDjScrollFilm from "@/components/home/RavelDjScrollFilm";
 import RavelDjCabinasSection from "@/components/home/RavelDjCabinasSection";
 import DJBoothConfigurator from "@/components/DJBoothConfigurator";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 
 export const revalidate = 86400;
 
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive DJ Booth Budget & Gear Configurator */}
       <DJBoothConfigurator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Creators ES Flagship DJ Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
