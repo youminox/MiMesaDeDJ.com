@@ -14,7 +14,8 @@ export const metadata: Metadata = {
 export default function AvisoAfiliadosPage() {
   return (
     <section className="pb-20 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-7 sm:p-10">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-5 sm:p-10 break-words">
         <h1 className="text-3xl font-black tracking-tight text-[#100d0c] sm:text-4xl">
           Aviso de Afiliados de Amazon
         </h1>
@@ -45,6 +46,7 @@ export default function AvisoAfiliadosPage() {
           </a>
           .
         </p>
+      </div>
       </div>
     </section>
   );
